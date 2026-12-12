@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timelines</title>
+<meta name="description" content="An index of history timelines: monarchs of England and Britain since 1066, and the French Revolution week by week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131113);--ink:light-dark(#1a1517,#f2eded);--mute:light-dark(#625a5c,#b2a9ab);--line:light-dark(#e6e1e2,#2f2829);--soft:light-dark(#f6f3f3,#1d191a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1100px;margin:0 auto;padding-inline:max(4vw,16px)}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #c79a12;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding-block:clamp(36px,6vw,72px) 20px}
+header h1{font-size:clamp(40px,6vw,60px)}
+header p{color:var(--mute);margin:10px 0 0;max-width:60ch}
+</style>
+<header class="in">
+<h1>Timelines</h1>
+<p>History, laid out against time. Each bar below shows the stretch of years a timeline covers; open one by its title.</p>
+</header>
+
+<style>
+#axis{position:relative;height:30px;border-bottom:2px solid var(--ink);margin-top:28px}
+#axis span{position:absolute;bottom:4px;transform:translateX(-50%);font-size:14px;color:var(--mute);white-space:nowrap}#axis span:first-child{transform:none}#axis span:first-child::after{left:0}
+#axis span::after{content:"";position:absolute;left:50%;top:22px;height:6px;border-left:2px solid var(--ink)}
+.tl{display:block;text-decoration:none;padding:22px 0 24px;border-bottom:1px solid var(--line)}
+.tl:hover .t{text-decoration:underline;text-underline-offset:4px}
+.track{position:relative;height:16px;margin-bottom:14px;background:var(--soft);border-radius:2px}
+.track i{position:absolute;top:0;bottom:0;border-radius:2px;min-width:4px}
+.track i.pre{opacity:.35}
+.t{font-family:Cinzel,Georgia,serif;font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.1}
+.span{font-weight:700;margin-top:4px}
+.d{margin:6px 0 0;max-width:68ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:15px;color:var(--mute)}
+.meta a{color:var(--ink);font-weight:600}
+.lang a{display:inline-block;min-width:44px;min-height:32px;line-height:32px;text-align:center;border:1px solid var(--line);border-radius:99px;margin-right:4px;text-decoration:none}
+#more h2{font-size:22px;margin:36px 0 4px}
+footer{color:var(--mute);font-size:15px;padding-block:40px}
+</style>
+<main class="in">
+<div id="axis" aria-hidden="true"></div>
+<div id="list"></div>
+<div id="more"></div>
+</main>
+<footer class="in" id="foot">This list also picks up any new timeline published to the same GitHub account.</footer>
+
+<script>
+{
+const U='juanjuanvalencia-commits';
+const K=[
+ {repo:'monarchs',title:'Monarchs since 1066',from:1066,to:new Date().getFullYear(),c:'#a3141c',
+  d:'Every monarch of England, Great Britain and the United Kingdom on a true-to-scale timeline: how each took the crown, how each lost it, and the laws and battles that moved it.',
+  span:'1066 – today',langs:null},
+ {repo:'french-revolution',title:'French Revolution week by week',from:1789,to:1799,pre:1774,c:'#1d3f9a',
+  d:'The Revolution week by week, May 1789 to November 1799, with its causes and the run-up from 1774.',
+  span:'1789 – 1799, run-up from 1774',langs:[['EN',''],['ES','#es'],['FR','#fr']]}
+];
+const MIN=1000,MAX=new Date().getFullYear()+20;
+const pc=y=>(y-MIN)/(MAX-MIN)*100;
+document.getElementById('axis').innerHTML=[1000,1250,1500,1750,2000].map(y=>`<span style="left:${pc(y)}%">${y} CE</span>`).join('');
+const url=r=>`https://${U}.github.io/${r}/`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML=K.map(t=>`<div class="tl">
+<a href="${url(t.repo)}" style="text-decoration:none;display:block">
+<div class="track">${t.pre?`<i class="pre" style="left:${pc(t.pre)}%;width:${pc(t.from)-pc(t.pre)}%;background:${t.c}"></i>`:''}<i style="left:${pc(t.from)}%;width:${pc(t.to)-pc(t.from)}%;background:${t.c}"></i></div>
+<div class="t">${t.title}</div><div class="span">${t.span}</div><p class="d">${t.d}</p></a>
+<div class="meta"><span>${url(t.repo).replace('https://','')}</span>${t.langs?`<span class="lang">${t.langs.map(([l,h])=>`<a href="${url(t.repo)}${h}" aria-label="Open in ${l}">${l}</a>`).join('')}</span>`:''}<a href="https://github.com/${U}/${t.repo}">Source</a></div>
+</div>`).join('');
+fetch(`https://api.github.com/users/${U}/repos?per_page=100`).then(r=>r.ok?r.json():[]).then(rs=>{
+ const known=new Set(K.map(t=>t.repo).concat([`${U}.github.io`]));
+ const extra=rs.filter(r=>r.has_pages&&!known.has(r.name));
+ if(!extra.length)return;
+ document.getElementById('more').innerHTML='<h2>Also published</h2>'+extra.map(r=>`<div class="tl"><a href="${url(esc(r.name))}" style="text-decoration:none;display:block"><div class="t">${esc(r.name.replace(/-/g,' '))}</div><p class="d">${esc(r.description)}</p></a><div class="meta"><span>${esc(url(r.name).replace('https://',''))}</span></div></div>`).join('');
+}).catch(()=>{});
+}
+</script>
+</body>
+</html>
