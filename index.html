@@ -27,18 +27,22 @@ header p{color:var(--mute);margin:10px 0 0;max-width:60ch}
 </style>
 <header class="in">
 <h1>Timelines</h1>
-<p>History, laid out against time. Each bar below shows the stretch of years a timeline covers; open one by its title.</p>
+<p>History, laid out against time. The strip below places every timeline in the last thousand years; each card then draws its own span to a closer scale. Open one by its title.</p>
 </header>
 
 <style>
-#axis{position:relative;height:30px;border-bottom:2px solid var(--ink);margin-top:28px}
-#axis span{position:absolute;bottom:4px;transform:translateX(-50%);font-size:14px;color:var(--mute);white-space:nowrap}#axis span:first-child{transform:none}#axis span:first-child::after{left:0}
+#ovw{position:relative;margin-top:28px}
+#ovw i{position:absolute;height:6px;min-width:6px;border-radius:2px}
+#axis{position:relative;height:30px;border-bottom:2px solid var(--ink);margin-top:4px}
+#axis span{position:absolute;bottom:4px;transform:translateX(-50%);font-size:14px;color:var(--mute);white-space:nowrap}#axis span:first-child{transform:none}#axis span:first-child::after{left:0}#axis span:last-child{transform:translateX(-100%)}#axis span:last-child::after{left:auto;right:0}
 #axis span::after{content:"";position:absolute;left:50%;top:22px;height:6px;border-left:2px solid var(--ink)}
 .tl{display:block;text-decoration:none;padding:22px 0 24px;border-bottom:1px solid var(--line)}
 .tl:hover .t{text-decoration:underline;text-underline-offset:4px}
 .track{position:relative;height:16px;margin-bottom:14px;background:var(--soft);border-radius:2px}
 .track i{position:absolute;top:0;bottom:0;border-radius:2px;min-width:4px}
 .track i.pre{opacity:.35}
+.ticks{position:relative;height:18px;margin:-10px 0 10px;font-size:13px;color:var(--mute)}
+.ticks span{position:absolute;white-space:nowrap}
 .t{font-family:Cinzel,Georgia,serif;font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.1}
 .span{font-weight:700;margin-top:4px}
 .d{margin:6px 0 0;max-width:68ch}
@@ -49,6 +53,7 @@ header p{color:var(--mute);margin:10px 0 0;max-width:60ch}
 footer{color:var(--mute);font-size:15px;padding-block:40px}
 </style>
 <main class="in">
+<div id="ovw" aria-hidden="true"></div>
 <div id="axis" aria-hidden="true"></div>
 <div id="list"></div>
 <div id="more"></div>
@@ -61,22 +66,25 @@ const U='juanjuanvalencia-commits';
 const K=[
  {repo:'monarchs',title:'Monarchs since 1066',from:1066,to:new Date().getFullYear(),c:'#a3141c',
   d:'Every monarch of England, Great Britain and the United Kingdom on a true-to-scale timeline: how each took the crown, how each lost it, and the laws and battles that moved it.',
-  span:'1066 – today',langs:null},
+  span:'1066 – today',ticks:[1066,1300,1500,1700,'today'],langs:null},
  {repo:'french-revolution',title:'French Revolution week by week',from:1789,to:1799,pre:1774,c:'#1d3f9a',
   d:'The Revolution week by week, May 1789 to November 1799, with its causes and the run-up from 1774.',
-  span:'1789 – 1799, run-up from 1774',langs:[['EN',''],['ES','#es'],['FR','#fr']]},
+  span:'1789 – 1799, run-up from 1774',ticks:[1774,1780,1789,1794,1799],langs:[['EN','#en'],['ES','#es'],['FR','#fr']]},
  {repo:'world-war-ii',title:'The War Week by Week',from:1939.67,to:1945.7,c:'#3a5a40',
-  d:'Every week of the Second World War, from the invasion of Poland to the last surrender ceremonies in Asia: 316 weeks, 704 events, seven theatres.',
-  span:'1 September 1939 – 12 September 1945',langs:[['EN',''],['ES','es.html']]}
+  d:'Every week of the Second World War, from the invasion of Poland to the Japanese surrender at Singapore: 316 weeks, 704 events, seven theatres.',
+  span:'1 September 1939 – 12 September 1945',ticks:[1940,1941,1942,1943,1944,1945],langs:[['EN','#en'],['ES','#es']]}
 ];
-const MIN=1000,MAX=new Date().getFullYear()+20;
+const NOW=new Date().getFullYear()+new Date().getMonth()/12,MIN=1000,MAX=NOW;
 const pc=y=>(y-MIN)/(MAX-MIN)*100;
-document.getElementById('axis').innerHTML=[1000,1250,1500,1750,2000].map(y=>`<span style="left:${pc(y)}%">${y} CE</span>`).join('');
+document.getElementById('axis').innerHTML=[[1000,'1000 CE'],[1250,'1250'],[1500,'1500'],[1750,'1750'],[MAX,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');
+document.getElementById('ovw').style.height=K.length*10+'px';
+document.getElementById('ovw').innerHTML=K.map((t,n)=>`<i style="top:${n*10+2}px;left:${pc(t.pre||t.from)}%;width:${pc(t.to)-pc(t.pre||t.from)}%;background:${t.c}"></i>`).join('');
+const zoom=t=>{const lo=t.pre||t.from,hi=t.to,z=y=>((y=='today'?NOW:y)-lo)/(hi-lo)*100;return {z,lo}};
 const url=r=>`https://${U}.github.io/${r}/`;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('list').innerHTML=K.map(t=>`<div class="tl">
 <a href="${url(t.repo)}" style="text-decoration:none;display:block">
-<div class="track">${t.pre?`<i class="pre" style="left:${pc(t.pre)}%;width:${pc(t.from)-pc(t.pre)}%;background:${t.c}"></i>`:''}<i style="left:${pc(t.from)}%;width:${pc(t.to)-pc(t.from)}%;background:${t.c}"></i></div>
+${(({z})=>`<div class="track">${t.pre?`<i class="pre" style="left:0;width:${z(t.from)}%;background:${t.c}"></i>`:''}<i style="left:${z(t.from)}%;right:0;background:${t.c}"></i></div><div class="ticks" aria-hidden="true">${t.ticks.map(y=>{const x=Math.max(0,Math.min(100,z(y)));return `<span style="left:${x}%;transform:translateX(${x<4?0:x>96?-100:-50}%)">${y}</span>`}).join('')}</div>`)(zoom(t))}
 <div class="t">${t.title}</div><div class="span">${t.span}</div><p class="d">${t.d}</p></a>
 <div class="meta"><span>${url(t.repo).replace('https://','')}</span>${t.langs?`<span class="lang">${t.langs.map(([l,h])=>`<a href="${url(t.repo)}${h}" aria-label="Open in ${l}">${l}</a>`).join('')}</span>`:''}<a href="https://github.com/${U}/${t.repo}">Source</a></div>
 </div>`).join('');
