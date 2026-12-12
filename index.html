@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timelines</title>
-<meta name="description" content="An index of history timelines: monarchs of England and Britain since 1066, and the French Revolution week by week.">
+<meta name="description" content="An index of history timelines: monarchs of England and Britain since 1066, the French Revolution week by week, and the Second World War week by week.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,7 +64,10 @@ const K=[
   span:'1066 – today',langs:null},
  {repo:'french-revolution',title:'French Revolution week by week',from:1789,to:1799,pre:1774,c:'#1d3f9a',
   d:'The Revolution week by week, May 1789 to November 1799, with its causes and the run-up from 1774.',
-  span:'1789 – 1799, run-up from 1774',langs:[['EN',''],['ES','#es'],['FR','#fr']]}
+  span:'1789 – 1799, run-up from 1774',langs:[['EN',''],['ES','#es'],['FR','#fr']]},
+ {repo:'world-war-ii',title:'The War Week by Week',from:1939.67,to:1945.7,c:'#3a5a40',
+  d:'Every week of the Second World War, from the invasion of Poland to the last surrender ceremonies in Asia: 316 weeks, 704 events, seven theatres.',
+  span:'1 September 1939 – 12 September 1945',langs:[['EN',''],['ES','es.html']]}
 ];
 const MIN=1000,MAX=new Date().getFullYear()+20;
 const pc=y=>(y-MIN)/(MAX-MIN)*100;
