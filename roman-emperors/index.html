@@ -48,7 +48,7 @@ header .src{font-size:14px;opacity:.88}
 <h1>Roman emperors, Augustus to Constantine XI</h1>
 <p id="find"></p>
 <div id="hs"></div>
-<p class="src">One column of emperors from Augustus in 27 BC to Constantine XI in 1453: the unified empire to Theodosius I, then the emperors at Constantinople. Co-emperors, rivals and usurpers sit beside them; the last western emperors are shown faintly. Reign dates checked against Wikipedia's list of Roman emperors*; third-century dates are often approximate and marked c. The timeline below stretches its scale where reigns crowd together, as in the third century, so follow the year marks; the strip under this text is the whole period to true scale. Tap it to jump.</p>
+<p class="src">One column of emperors from Augustus in 27 BC to Constantine XI in 1453: the unified empire to Theodosius I, then the emperors at Constantinople. Co-emperors, rivals and usurpers sit beside them; the last western emperors are shown faintly. Reign dates checked against Wikipedia's list of Roman emperors*; third-century dates are often approximate and marked c. The timeline below is to true scale, ten pixels to a year: the length of each bar is the length of the reign. Where reigns crowd together, co-rulers and rivals are named in the label of the reign they began in. The strip under this text is the whole period; tap it to jump.</p>
 <div id="ov" role="img" aria-label="All reigns from Augustus to Constantine XI, coloured by dynasty"></div>
 <div id="ovx"></div>
 </div></header>
@@ -84,22 +84,24 @@ header .src{font-size:14px;opacity:.88}
 .blk.side{left:calc(var(--ev) + var(--tk) + var(--mw) + 12px + var(--ln,0) * var(--lp));width:var(--lw)}
 .blk.k{background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.5) 4px 8px)}
 .blk.int{background:repeating-linear-gradient(45deg,var(--line) 0 5px,transparent 5px 10px);cursor:default}
-.lb{position:absolute;left:calc(var(--ev) + var(--tk) + var(--mw) + 18px + var(--nl) * var(--lp));right:0;border:0;background:none;text-align:left;padding:2px 6px;border-radius:4px;cursor:pointer;line-height:1.25;transition:opacity .2s}
-.lb b{font-size:17px}
-.lb.sd b{font-size:15px;font-weight:600}
-.lb.sd small{font-size:13px;display:inline;margin-left:6px}
+.lb{position:absolute;left:calc(var(--ev) + var(--tk) + var(--mw) + 18px + var(--nl) * var(--lp));right:0;padding:2px 6px;border-radius:4px;line-height:1.25}
 .lb small{display:block;font-size:14px;color:var(--mute)}
-.lb.k b{font-style:italic;font-weight:600}
-.lb.int{cursor:default;color:var(--mute)}
-.lb:hover,.lb.sel{background:var(--soft)}
+.lb .nm{font-size:17px;font-weight:700;border:0;background:none;padding:0;cursor:pointer;text-align:left}
+.lb .sn{font-size:inherit;font-weight:600;color:var(--ink);border:0;background:none;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
+.lb .sn.k{font-style:italic}
+.lb .wl{font-size:13px}
+.lb.m1 .yd,.lb.m2 .yd{display:inline;margin-left:4px;font-size:13px}
+.lb.m1 .rl,.lb.m2 .rl,.lb.m2 .wy{display:none}
+.lb.int{color:var(--mute)}.lb.int b{font-weight:600}.lb.int .yd{display:inline;font-size:13px}
+.lb:hover{background:var(--soft)}
+.nm.sel,.sn.sel{background:var(--soft);outline:2px solid var(--gold);border-radius:3px}
 .w{opacity:.45}
 .blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2;opacity:1}
-.lb.sel{opacity:1}
 .dim{opacity:.15}
 .ev{position:absolute;left:0;width:calc(var(--ev) - 12px);text-align:right;font-size:14px;line-height:1.25;color:var(--mute);display:none}
 .ev b{color:var(--ink);font-weight:700}
 @media(min-width:760px){.ev{display:block}}
-@media(max-width:599px){.lb b{font-size:16px}.lb small{font-size:13px}.lb.sd b{font-size:14px}.lb.sd small{font-size:12px}}
+@media(max-width:599px){.lb.m2 .du{display:none}.lb .nm{font-size:16px}.lb small{font-size:13px}.lb .wl{font-size:12.5px}}
 </style>
 <div class="wrap">
 <div id="river" aria-label="Timeline of reigns, earliest at the top"></div>
@@ -159,7 +161,7 @@ header .src{font-size:14px;opacity:.88}
 <h3>Which empire</h3>
 <p>The emperors of the whole empire from Augustus to Theodosius I, who died in January 395, and from then the emperors who ruled from Constantinople (from 1204 to 1261 from Nicaea), to the fall of the city on 29 May 1453. The western emperors after 395 are drawn faintly in the side column for context and are not counted. The Latin emperors of Constantinople (1204–1261), the rival Greek emperors of Thessalonica and Trebizond, and the western emperors from Charlemagne on are left out.</p>
 <h3>The main column</h3>
-<p>Power was often shared, so the main column follows one emperor at a time: the senior emperor while the empire was ruled as one, and where seniority was in dispute, the one who reunited it (Constantine I from Galerius's death in 311, Constantius II from 337). From Theodosius I in 379 it follows the emperor of the East. Everyone else who held the rank of Augustus at the same time sits in the side column, solid and tagged co-ruler, and is not counted. Where a main-column emperor was crowned co-emperor before ruling, a habit that became routine at Constantinople, that stretch sits in the side column beside him and is shown in the panel as time counting co-rule; the reign length beside each name is time as sole or senior emperor. Interruptions show as separate blocks: Zeno, Justinian II, Isaac II and John V all lost the throne and came back.</p>
+<p>Power was often shared, so the main column follows one emperor at a time: the senior emperor while the empire was ruled as one, and where seniority was in dispute, the one who reunited it (Constantine I from Galerius's death in 311, Constantius II from 337). From Theodosius I in 379 it follows the emperor of the East. Everyone else who held the rank of Augustus at the same time sits in the side column, solid and tagged co-ruler, and is not counted. Where a main-column emperor was crowned co-emperor before ruling, a habit that became routine at Constantinople, that stretch sits in the side column beside him and is shown in the panel as time counting co-rule; the reign length beside each name is time as sole or senior emperor. Side-column rulers are named in the label of the main-column reign in which their own rule began. Interruptions show as separate blocks: Zeno, Justinian II, Isaac II and John V all lost the throne and came back.</p>
 <h3>Rivals and usurpers</h3>
 <p>Contested rulers are striped and not counted: claimants who never held Rome or Constantinople, or who were never recognised by the other emperors, such as Pescennius Niger, Maxentius, Magnentius, Procopius and Artabasdos; and the breakaway emperors of Gaul (Postumus, Victorinus, Tetricus I), Palmyra (Vaballathus) and Britain (Carausius, Allectus). Smaller usurpers who held a province for weeks, of whom the third century had dozens, are left out. The years 69 and 193 had four and five emperors each; all of them who held Rome are in the main column.</p>
 <h3>Dynasties and colours</h3>
@@ -406,10 +408,10 @@ const EV=[
 ['1453','Fall of Constantinople','29 May']
 ];
 
-const PX=7,TOP=14;
+const PX=10,TOP=14;
 const cum=[0,31,59,90,120,151,181,212,243,273,304,334];
 const P=d=>{const m=d.match(/^([~^%]?)(-?\d+)-(\d+)-(\d+)$/);return {p:m[1],y:+m[2],m:+m[3],d:+m[4]}};
-const fy=d=>{const o=P(d);return o.y+(cum[o.m-1]+o.d-1)/365.25};
+const fy=window.fy_=d=>{const o=P(d);return o.y+(cum[o.m-1]+o.d-1)/365.25};
 const Y0=-30,Y1=1456;
 const utc=d=>{const o=P(d);const t=new Date(0);t.setUTCFullYear(o.y,o.m-1,o.d);t.setUTCHours(0,0,0,0);return t.getTime()};
 const YT=y=>y<=0?(1-y)+' BC':y<100?'AD '+y:''+y;
@@ -432,6 +434,7 @@ const st={a:'all',e:'all',sel:-1};
 const ok=m=>(st.a=='all'||m.a==st.a)&&(st.e=='all'||m.e==st.e);
 const tag=m=>m.k?' · contested':m.w?' · western emperor':m.co?' · co-ruler':'';
 
+window.M_=M;
 /* succession set */
 const core=M.filter(m=>!m.side).map(m=>({m,t:fy(m.s.find(isMain).a)})).sort((a,b)=>a.t-b.t).map(o=>o.m),succ=core.slice(1);
 const cnt=(set,f)=>set.filter(f).length;
@@ -451,64 +454,71 @@ let cur=Y0,ovh='';
 segs.forEach(([a,b,h])=>{const fa=fy(a),fb=fy(b);if(fa>cur)ovh+=`<i style="width:${(fa-cur)/(Y1-Y0)*100}%;background:transparent"></i>`;if(fb>cur){ovh+=`<i style="width:${(fb-Math.max(fa,cur))/(Y1-Y0)*100}%;background:${h?H[h][1]:'transparent'}"></i>`;cur=fb}});
 ov.innerHTML=ovh;
 document.getElementById('ovx').innerHTML=[[-26,'27 BC'],[250,'250'],[500,'500'],[750,'750'],[1000,'1000'],[1250,'1250'],[1453,'1453']].map(([y,l])=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${l}</span>`).join('');
-ov.addEventListener('click',ev=>{const r=ov.getBoundingClientRect();const y=Y0+(ev.clientX-r.left)/r.width*(Y1-Y0);const rv=document.getElementById('river');window.scrollTo({top:rv.getBoundingClientRect().top+scrollY+Ym(y)-80,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+ov.addEventListener('click',ev=>{const r=ov.getBoundingClientRect();const y=Y0+(ev.clientX-r.left)/r.width*(Y1-Y0);const rv=document.getElementById('river');window.scrollTo({top:rv.getBoundingClientRect().top+scrollY+Y(y)-80,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 
 const used=new Set(M.map(m=>m.h));
 document.getElementById('keys').innerHTML=Object.entries(H).filter(([k])=>used.has(k)).map(([k,[n,c]])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')+'<span><i style="background:repeating-linear-gradient(45deg,#999 0 3px,transparent 3px 6px)"></i>Contested</span>';
 
-/* river: an elastic scale. Each year gets at least PX pixels; where reigns crowd together the scale stretches so every label sits beside its block. */
+/* river: a true, proportional scale (PX pixels per year everywhere). Labels sit beside their reign; where reigns crowd, a label drops to a shorter form, and co-rulers and rivals are named inside the label of the reign they began in. */
 const river=document.getElementById('river');
+const Y=t=>TOP+(t-Y0)*PX;window.PX_=PX;
 let html='<svg id="lines"></svg>';
-const TK=[];for(let y=10;y<Y1;y+=10)TK.push([y,y%100?(y%50?'':y):y,y%100?0:1]);TK.push([1,'AD 1',1]);
-html+=TK.map(([y,l,c],n)=>`<div class="ck${c?' c':''}" data-t="${n}">${l}</div>`).join('');
-html+=EV.map(([y,t,d],i)=>`<div class="ev" data-e="${i}"><b>${y} ${t}</b>${d?'<br>'+d:''}</div>`).join('');
+for(let y=10;y<Y1;y+=10){if(y%100)html+=`<div class="ck" style="top:${Y(y)}px">${y%50?'':y}</div>`}
+html+=`<div class="ck c" style="top:${Y(1)}px">AD 1</div>`;
+for(let y=100;y<Y1;y+=100)html+=`<div class="ck c" style="top:${Y(y)}px">${y}</div>`;
+html+=EV.map(([y,t,d],i)=>`<div class="ev" data-e="${i}" style="top:${Y(+y)}px"><b>${y} ${t}</b>${d?'<br>'+d:''}</div>`).join('');
 // side lanes
 const sides=[];M.forEach((m,i)=>m.s.forEach((s,j)=>{if(s.x.s)sides.push({i,j,a:fy(s.a),b:Math.max(fy(s.b),fy(s.a)+.6)})}));
 sides.sort((p,q)=>p.a-q.a);const laneEnd=[];
 sides.forEach(o=>{let l=laneEnd.findIndex(e=>e<=o.a+1e-6);if(l<0){l=laneEnd.length;laneEnd.push(0)}laneEnd[l]=o.b;M[o.i].s[o.j].ln=l});
 document.documentElement.style.setProperty('--nl',laneEnd.length);
-const items=[],blks=[];
-M.forEach((m,i)=>m.s.forEach((s,j)=>{const id=`b${i}_${j}`,t=fy(s.a);
- blks.push({id,a:t,b:fy(s.b)});
- html+=`<button id="${id}" class="blk${s.x.s?' side':''}${s.x.k?' k':''}${m.w?' w':''}" data-i="${i}" style="background-color:${H[m.h][1]}${s.x.s?';--ln:'+s.ln:''}" aria-label="${m.n}, ${yr(s)}${s.x.l?', '+s.x.l:''}"></button>`;
- const firstMain=m.side?0:m.s.findIndex(isMain);
- if(s.x.s&&!m.side)items.push({i,j,id,t,side:1,sub:`${yr(s)} · ${s.x.l}`});
- else if(j==firstMain)items.push({i,j,id,t,side:m.side?1:0,sub:m.side?`${m.s.map(yr).join(', ')}${tag(m)}`:`${mainSpans(m).map(yr).join(', ')} · ${dur(m)}<br>${m.rn.replace(/\.$/,'')}`});
- else if(j>firstMain)items.push({i,j,id,t,side:m.side?1:0,sub:m.side?`again ${yr(s)}`:`Back on the throne ${yr(s)}`});
+const items=[];
+M.forEach((m,i)=>m.s.forEach((s,j)=>{const t=fy(s.a),top=Y(t),h=Math.max(3,Y(fy(s.b))-top);
+ html+=`<button id="b${i}_${j}" class="blk${s.x.s?' side':''}${s.x.k?' k':''}${m.w?' w':''}" data-i="${i}" style="top:${top}px;height:${h}px;background-color:${H[m.h][1]}${s.x.s?';--ln:'+s.ln:''}" aria-label="${m.n}, ${yr(s)}${s.x.l?', '+s.x.l:''}${tag(m)}"></button>`;
+ if(!s.x.s){const firstMain=m.s.findIndex(isMain);items.push({i,j,t,id:`b${i}_${j}`,ret:j!=firstMain,with:[]})}
 }));
-GAP.forEach(([a,b,t,d],g)=>{const id='g'+g;blks.push({id,a:fy(a),b:fy(b)});html+=`<div id="${id}" class="blk int"></div>`;items.push({int:1,id,t:fy(a),tt:t,d:`${y4(a)}${y4(b)==y4(a)?'':'–'+y4(b)}${d?' · '+d:''}`})});
-items.sort((a,b)=>a.t-b.t||(a.side?1:0)-(b.side?1:0));
-html+=items.map((o,n)=>{if(o.int)return `<div class="lb int sd" data-n="${n}"><b>${o.tt}</b><small>${o.d}</small></div>`;
- const m=M[o.i];
- return `<button class="lb${m.k||m.s[o.j].x.k?' k':''}${o.side?' sd':''}${m.w?' w':''}" data-i="${o.i}" data-n="${n}"><b>${m.n}</b><small>${o.sub}</small></button>`}).join('');
+items.sort((a,b)=>a.t-b.t);
+// attach every side span to the main reign it began in
+M.forEach((m,i)=>m.s.forEach((s,j)=>{if(!s.x.s)return;const t=fy(s.a);let k=0;for(let n=0;n<items.length;n++)if(items[n].t<=t+1e-9)k=n;items[k].with.push({i,j,t,g:s.x.k?'k':m.w?'w':'c'})}));
+GAP.forEach(([a,b,t,d],g)=>{const g0=Y(fy(a)),g1=Y(fy(b));html+=`<div id="g${g}" class="blk int" style="top:${g0}px;height:${Math.max(3,g1-g0)}px"></div>`;items.push({int:1,t:fy(a),id:'g'+g,tt:t,d:`${y4(a)}${y4(b)==y4(a)?'':'–'+y4(b)}${d?' · '+d:''}`})});
+items.sort((a,b)=>a.t-b.t);
+const GN={c:'With',k:'Rivals',w:'In the West'};
+const wl=o=>{const by={c:[],k:[],w:[]};o.with.sort((p,q)=>p.t-q.t).forEach(w=>by[w.g].push(w));return Object.entries(by).filter(([g,a])=>a.length).map(([g,a])=>`<span class="g${g}">${GN[g]}: ${a.map(w=>{const m=M[w.i],s=m.s[w.j];return `<button class="sn${w.g=='k'?' k':''}${m.w?' w':''}" data-i="${w.i}" data-b="b${w.i}_${w.j}">${m.n}</button><span class="wy"> ${yr(s)}</span>`}).join(', ')}</span>`).join(' · ')};
+html+=items.map((o,n)=>{if(o.int)return `<div class="lb int" data-n="${n}"><b>${o.tt}</b> <small class="yd">${o.d}</small></div>`;
+ const m=M[o.i],s=m.s[o.j],w=wl(o);
+ const yd=o.ret?`back on the throne ${yr(s)}`:`${mainSpans(m).map(yr).join(', ')}<span class="du"> · ${dur(m)}</span>`;
+ return `<div class="lb" data-n="${n}"><button class="nm" data-i="${o.i}">${m.n}</button> <small class="yd">${yd}</small>${o.ret?'':`<small class="rl">${m.rn.replace(/\.$/,'')}</small>`}${w?`<small class="wl">${w}</small>`:''}</div>`}).join('');
 river.innerHTML=html;
 const lbs=[...river.querySelectorAll('.lb')];
 const evs=[...river.querySelectorAll('.ev')];
-const cks=[...river.querySelectorAll('.ck')];
 const svg=document.getElementById('lines');
-let KN=[[Y0,TOP]];
-const Ym=window.Ym_=t=>{let lo=0,hi=KN.length-1;if(t>=KN[hi][0])return KN[hi][1]+(t-KN[hi][0])*PX;if(t<=KN[0][0])return KN[0][1];while(hi-lo>1){const md=(lo+hi)>>1;if(KN[md][0]<=t)lo=md;else hi=md}const[t0,y0]=KN[lo],[t1,y1]=KN[hi];return y0+(t-t0)/(t1-t0)*(y1-y0)};
-
+const H1=Y(Y1)+60;
+let maxDrift=0;window.__d=()=>maxDrift;
 function layout(){
- const hs=lbs.map(l=>l.offsetHeight);
- // knots: one per distinct start time; the gap after it must hold all labels starting then
- KN=[[Y0,TOP]];let pt=Y0,py=TOP,need=0,n=0;
- while(n<items.length){const t=items[n].t;let h=0;while(n<items.length&&items[n].t==t){h+=hs[n]+2;n++}
-  const y=Math.max(py+(t-pt)*PX,py+need);KN.push([t,y]);pt=t;py=y;need=h;}
- // make sure the stretch after the last knot also holds its labels
- const H1=Math.max(Ym(Y1),py+need)+40;
- let last=-1e9;
- lbs.forEach((l,k)=>{const o=items[l.dataset.n];const y=Math.max(Ym(o.t)-3,last+2);l.style.top=y+'px';last=y+hs[k]});
+ const hs=[0,1,2].map(md=>{lbs.forEach(l=>{l.classList.remove('m1','m2');if(md)l.classList.add('m'+md)});return lbs.map(l=>l.offsetHeight)});
+ const T=lbs.map(l=>Y(items[l.dataset.n].t)-3);
+ let last=-1e9;maxDrift=0;
+ const MD=[];
+ lbs.forEach((l,k)=>{const y=Math.max(T[k],last+2);const next=k+1<lbs.length?T[k+1]:1e9;
+  let md=2;for(const c of [0,1])if(y+hs[c][k]+2<=next+14){md=c;break}
+  MD[k]=md;l.classList.remove('m1','m2');if(md)l.classList.add('m'+md);last=y+hs[md][k]});
+ // place labels in groups centred on their reigns, so crowding spreads up as well as down
+ const G=[];
+ lbs.forEach((l,k)=>{const h=hs[MD[k]][k]+2;let g={top:T[k],h,ks:[k],off:[0]};
+  while(G.length){const p=G[G.length-1];if(p.top+p.h<=g.top)break;G.pop();
+   const ks=p.ks.concat(g.ks),off=p.off.concat(g.off.map(o=>o+p.h));
+   const top=ks.reduce((a,kk,n)=>a+T[kk]-off[n],0)/ks.length;g={top,h:p.h+g.h,ks,off}}
+  G.push(g)});
+ last=-1e9;maxDrift=0;
+ G.forEach(g=>{g.ks.forEach((k,n)=>{const y=Math.max(0,g.top)+g.off[n];lbs[k].style.top=y+'px';maxDrift=Math.max(maxDrift,Math.abs(y-T[k]));last=y+hs[MD[k]][k]})});
  const HH=Math.max(H1,last+20);river.style.height=HH+'px';
- blks.forEach(o=>{const e=document.getElementById(o.id);const y0=Ym(o.a);e.style.top=y0+'px';e.style.height=Math.max(3,Ym(o.b)-y0)+'px'});
- cks.forEach(c=>{c.style.top=Ym(TK[c.dataset.t][0])+'px'});
  let le=-1e9;
- evs.forEach(e=>{const base=Ym(+EV[e.dataset.e][0])-3;const y=Math.max(base,le+6);e.style.top=y+'px';le=y+e.offsetHeight});
+ evs.forEach(e=>{const base=Y(+EV[e.dataset.e][0])-3;const y=Math.max(base,le+6);e.style.top=y+'px';le=y+e.offsetHeight});
  const W=river.clientWidth;svg.setAttribute('width',W);svg.setAttribute('height',HH);svg.setAttribute('viewBox',`0 0 ${W} ${HH}`);
  const lx=lbs[0]?lbs[0].offsetLeft:0;
  const blkL=river.querySelector('.blk:not(.side)').offsetLeft;
- svg.innerHTML=lbs.map(l=>{const o=items[l.dataset.n];const b=document.getElementById(o.id);const x1=b.offsetLeft+b.offsetWidth;const y1=b.offsetTop+Math.min(b.offsetHeight/2,8);const y2=l.offsetTop+11;return `<path d="M${x1} ${y1} L${lx-4} ${y2} L${lx} ${y2}" fill="none" stroke="var(--mute)" stroke-width="1" opacity="${l.classList.contains('w')?.25:.55}"/>`}).join('')+
- evs.map(e=>{const y=Ym(+EV[e.dataset.e][0]);const ye=e.offsetTop+10;const x0=e.offsetLeft+e.offsetWidth+3;return e.offsetWidth?`<path d="M${x0} ${ye} L${blkL-8} ${y}" fill="none" stroke="var(--gold)" stroke-width="1.5"/><circle cx="${blkL-8}" cy="${y}" r="3" fill="var(--gold)"/>`:''}).join('');
+ svg.innerHTML=lbs.map(l=>{const o=items[l.dataset.n];const b=document.getElementById(o.id);const x1=b.offsetLeft+b.offsetWidth;const y1=b.offsetTop+Math.min(b.offsetHeight/2,8);const y2=l.offsetTop+11;return `<path d="M${x1} ${y1} L${lx-4} ${y2} L${lx} ${y2}" fill="none" stroke="var(--mute)" stroke-width="1" opacity=".55"/>`}).join('')+
+ evs.map(e=>{const y=Y(+EV[e.dataset.e][0]);const ye=e.offsetTop+10;const x0=e.offsetLeft+e.offsetWidth+3;return e.offsetWidth?`<path d="M${x0} ${ye} L${blkL-8} ${y}" fill="none" stroke="var(--gold)" stroke-width="1.5"/><circle cx="${blkL-8}" cy="${y}" r="3" fill="var(--gold)"/>`:''}).join('');
 }
 let rw=0;const ro=new ResizeObserver(()=>{if(river.clientWidth!=rw){rw=river.clientWidth;layout()}});ro.observe(river);
 (document.fonts?document.fonts.ready:Promise.resolve()).then(layout);
@@ -516,7 +526,7 @@ let rw=0;const ro=new ResizeObserver(()=>{if(river.clientWidth!=rw){rw=river.cli
 /* filters */
 const mkChips=(id,obj,key)=>{const el=document.getElementById(id);el.insertAdjacentHTML('beforeend',[['all','All'],...Object.entries(obj)].map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k=='all'}">${l}</button>`).join(''));el.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;st[key]=b.dataset.k;el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));paint()})};
 mkChips('f-acc',A,'a');mkChips('f-end',E,'e');
-function paint(){river.querySelectorAll('[data-i]').forEach(b=>{const i=+b.dataset.i;b.classList.toggle('dim',!ok(M[i]));b.classList.toggle('sel',i==st.sel)})}
+function paint(){river.querySelectorAll('.blk[data-i],.nm,.sn').forEach(b=>{const i=+b.dataset.i;b.classList.toggle('dim',!ok(M[i]));b.classList.toggle('sel',i==st.sel)})}
 
 /* panel */
 const panel=document.getElementById('panel');
@@ -535,7 +545,7 @@ function show(i,open){
 river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)show(+b.dataset.i,true)});
 document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
 const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
-document.getElementById('q').addEventListener('keydown',ev=>{if(ev.key!='Enter')return;const q=fold(ev.target.value.trim());if(!q)return;let i=M.findIndex(m=>fold(m.n)==q);if(i<0)i=M.findIndex(m=>fold(m.n).includes(q));if(i<0)return;show(i,true);const l=river.querySelector(`.lb[data-i="${i}"]`);l.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});l.focus({preventScroll:true})});
+document.getElementById('q').addEventListener('keydown',ev=>{if(ev.key!='Enter')return;const q=fold(ev.target.value.trim());if(!q)return;let i=M.findIndex(m=>fold(m.n)==q);if(i<0)i=M.findIndex(m=>fold(m.n).includes(q));if(i<0)return;show(i,true);const l=river.querySelector(`.nm[data-i="${i}"]`)||river.querySelector(`.sn[data-i="${i}"]`);l.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});l.focus({preventScroll:true})});
 
 /* stats */
 const bars=(obj,key,hi,set)=>{const c=Object.keys(obj).map(k=>[k,set.filter(m=>m[key]==k).length]).filter(x=>x[1]);const mx=Math.max(...c.map(x=>x[1]));return c.map(([k,n])=>`<div class="br"><span>${obj[k]}</span><i class="${hi.includes(k)?'hi':''}" style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('')};
