@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timelines</title>
-<meta name="description" content="An index of history timelines: monarchs of England and Britain since 1066, French monarchs from Clovis to Louis-Philippe, the French Revolution week by week, and the Second World War week by week.">
+<meta name="description" content="An index of history timelines: Roman emperors from Augustus to Constantine XI, monarchs of England and Britain since 1066, French monarchs from Clovis to Louis-Philippe, the French Revolution week by week, and the Second World War week by week.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -27,7 +27,7 @@ header p{color:var(--mute);margin:10px 0 0;max-width:60ch}
 </style>
 <header class="in">
 <h1>Timelines</h1>
-<p>History, laid out against time. The strip below places every timeline in the last fifteen hundred years; each card then draws its own span to a closer scale. Open one by its title.</p>
+<p>History, laid out against time. The strip below places every timeline in the last two thousand years; each card then draws its own span to a closer scale. Open one by its title.</p>
 </header>
 
 <style>
@@ -64,6 +64,9 @@ footer{color:var(--mute);font-size:15px;padding-block:40px}
 {
 const U='juanjuanvalencia-commits';
 const K=[
+ {repo:'roman-emperors',src:'https://github.com/juanjuanvalencia-commits/juanjuanvalencia-commits.github.io/tree/main/roman-emperors',title:'Roman emperors, Augustus to Constantine XI',from:-27,to:1453,c:'#5b1f66',
+  d:'Every emperor of the unified Roman Empire from Augustus to Theodosius I, then of the Eastern Roman Empire to the fall of Constantinople, coloured by dynasty: the adoptions, usurpers and co-emperors, and how rarely the throne passed from parent to child.',
+  span:'27 BC – AD 1453',ticks:[[-27,'27 BC'],300,600,900,1200,1453],langs:null},
  {repo:'monarchs',title:'Monarchs since 1066',from:1066,to:new Date().getFullYear(),c:'#a3141c',
   d:'Every monarch of England, Great Britain and the United Kingdom on a true-to-scale timeline: how each took the crown, how each lost it, and the laws and battles that moved it.',
   span:'1066 – today',ticks:[1066,1300,1500,1700,'today'],langs:null},
@@ -77,9 +80,9 @@ const K=[
   d:'Every week of the Second World War, from the invasion of Poland to the Japanese surrender at Singapore: 316 weeks, 704 events, seven theatres.',
   span:'1 September 1939 – 12 September 1945',ticks:[1940,1941,1942,1943,1944,1945],langs:[['EN','#en'],['ES','#es']]}
 ];
-const NOW=new Date().getFullYear()+new Date().getMonth()/12,MIN=450,MAX=NOW;
+const NOW=new Date().getFullYear()+new Date().getMonth()/12,MIN=-50,MAX=NOW;
 const pc=y=>(y-MIN)/(MAX-MIN)*100;
-document.getElementById('axis').innerHTML=[[450,'450 CE'],[750,'750'],[1000,'1000'],[1250,'1250'],[1500,'1500'],[1750,'1750'],[MAX,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');
+document.getElementById('axis').innerHTML=[[-27,'27 BC'],[300,'300'],[600,'600'],[900,'900'],[1200,'1200'],[1500,'1500'],[MAX,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');
 document.getElementById('ovw').style.height=K.length*10+'px';
 document.getElementById('ovw').innerHTML=K.map((t,n)=>`<i style="top:${n*10+2}px;left:${pc(t.pre||t.from)}%;width:${pc(t.to)-pc(t.pre||t.from)}%;background:${t.c}"></i>`).join('');
 const zoom=t=>{const lo=t.pre||t.from,hi=t.to,z=y=>((y=='today'?NOW:y)-lo)/(hi-lo)*100;return {z,lo}};
@@ -87,7 +90,7 @@ const url=r=>`https://${U}.github.io/${r}/`;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('list').innerHTML=K.map(t=>`<div class="tl">
 <a href="${url(t.repo)}" style="text-decoration:none;display:block">
-${(({z})=>`<div class="track">${t.pre?`<i class="pre" style="left:0;width:${z(t.from)}%;background:${t.c}"></i>`:''}<i style="left:${z(t.from)}%;right:0;background:${t.c}"></i></div><div class="ticks" aria-hidden="true">${t.ticks.map(y=>{const x=Math.max(0,Math.min(100,z(y)));return `<span style="left:${x}%;transform:translateX(${x<4?0:x>96?-100:-50}%)">${y}</span>`}).join('')}</div>`)(zoom(t))}
+${(({z})=>`<div class="track">${t.pre?`<i class="pre" style="left:0;width:${z(t.from)}%;background:${t.c}"></i>`:''}<i style="left:${z(t.from)}%;right:0;background:${t.c}"></i></div><div class="ticks" aria-hidden="true">${t.ticks.map(y=>{const [v,l]=Array.isArray(y)?y:[y,y];const x=Math.max(0,Math.min(100,z(v)));return `<span style="left:${x}%;transform:translateX(${x<4?0:x>96?-100:-50}%)">${l}</span>`}).join('')}</div>`)(zoom(t))}
 <div class="t">${t.title}</div><div class="span">${t.span}</div><p class="d">${t.d}</p></a>
 <div class="meta"><span>${url(t.repo).replace('https://','')}</span>${t.langs?`<span class="lang">${t.langs.map(([l,h])=>`<a href="${url(t.repo)}${h}" aria-label="Open in ${l}">${l}</a>`).join('')}</span>`:''}<a href="${t.src||`https://github.com/${U}/${t.repo}`}">Source</a></div>
 </div>`).join('');

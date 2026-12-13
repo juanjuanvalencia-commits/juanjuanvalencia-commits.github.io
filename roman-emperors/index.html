@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman emperors, Augustus to Constantine XI</title>
+<meta name="description" content="A true-to-scale timeline of the Roman emperors, from Augustus (27 BC) through the unified empire to Theodosius I (395), then the Eastern Roman emperors to Constantine XI (1453), coloured by dynasty, with co-emperors, rivals and usurpers, and how each took and lost power.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#1b1416,#f3eeee);--mute:light-dark(#62585a,#b3a8aa);--red:light-dark(#5b1f66,#3d1545);--hi:light-dark(#7b2a88,#d79be3);--gold:light-dark(#a87604,#e5b53c);--line:light-dark(#e7e1e2,#30282a);--soft:light-dark(#f7f2f2,#1f191b);--ev:0px;--tk:40px;--mw:30px;--lp:11px;--lw:9px;--nl:0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Site"><a href="https://juanjuanvalencia-commits.github.io/">← All timelines</a><span class="langs" aria-label="Language"><b aria-current="true" lang="en">EN</b></span></nav>
+
+<style>
+header{background:var(--red);color:#fff}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{max-width:68ch;margin:12px 0 0;font-size:17px}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35}
+header .src{font-size:14px;opacity:.88}
+#hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px 24px;margin-top:20px;max-width:900px}
+#hs div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px}
+#hs b{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05}
+#hs span{font-size:15px;opacity:.92}
+#ov{display:flex;height:34px;margin-top:22px;border-radius:4px;overflow:hidden;background:#fff;border:3px solid #fff;cursor:pointer}
+#ov i{display:block;height:100%;border-right:1px solid rgba(0,0,0,.18)}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%);white-space:nowrap}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<header class="band"><div class="in">
+<h1>Roman emperors, Augustus to Constantine XI</h1>
+<p id="find"></p>
+<div id="hs"></div>
+<p class="src">One column of emperors from Augustus in 27 BC to Constantine XI in 1453: the unified empire to Theodosius I, then the emperors at Constantinople. Co-emperors, rivals and usurpers sit beside them; the last western emperors are shown faintly. Reign dates checked against Wikipedia's list of Roman emperors*; third-century dates are often approximate and marked c. The timeline below stretches its scale where reigns crowd together, as in the third century, so follow the year marks; the strip under this text is the whole period to true scale. Tap it to jump.</p>
+<div id="ov" role="img" aria-label="All reigns from Augustus to Constantine XI, coloured by dynasty"></div>
+<div id="ovx"></div>
+</div></header>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl>span{font-weight:700;min-width:8.5em}
+.chip{min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(100%,300px)}
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:6px}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+</style>
+<section class="band" style="padding-bottom:12px"><div class="in">
+<div class="ctl" id="f-acc"><span>Took power by</span></div>
+<div class="ctl" id="f-end"><span>Reign ended by</span></div>
+<div class="ctl"><span>Find</span><input id="q" type="search" placeholder="Type a name, then Enter" aria-label="Find an emperor"></div>
+<div id="keys"></div>
+</div></section>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 360px}}
+@media(min-width:600px){:root{--tk:52px;--mw:40px;--lp:15px;--lw:12px}}
+@media(min-width:760px){:root{--ev:190px}}
+#river{position:relative;overflow-x:clip}
+#river svg{position:absolute;inset:0;pointer-events:none}
+.ck{position:absolute;left:var(--ev);width:var(--tk);border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.ck.c{border-top:2px solid var(--ink);font-family:Cinzel,Georgia,serif;font-size:17px;font-weight:700;color:var(--ink)}
+.ck.c::after{content:"";position:absolute;left:var(--tk);width:2000px;border-top:1px dashed var(--line);top:-1px}
+.blk{position:absolute;left:calc(var(--ev) + var(--tk) + 6px);width:var(--mw);min-height:3px;border:0;padding:0;border-radius:2px;cursor:pointer;transition:opacity .2s}
+.blk:not(.side):not(.int){box-shadow:inset 0 2px 0 var(--bg)}
+.blk.side{left:calc(var(--ev) + var(--tk) + var(--mw) + 12px + var(--ln,0) * var(--lp));width:var(--lw)}
+.blk.k{background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.5) 4px 8px)}
+.blk.int{background:repeating-linear-gradient(45deg,var(--line) 0 5px,transparent 5px 10px);cursor:default}
+.lb{position:absolute;left:calc(var(--ev) + var(--tk) + var(--mw) + 18px + var(--nl) * var(--lp));right:0;border:0;background:none;text-align:left;padding:2px 6px;border-radius:4px;cursor:pointer;line-height:1.25;transition:opacity .2s}
+.lb b{font-size:17px}
+.lb.sd b{font-size:15px;font-weight:600}
+.lb.sd small{font-size:13px;display:inline;margin-left:6px}
+.lb small{display:block;font-size:14px;color:var(--mute)}
+.lb.k b{font-style:italic;font-weight:600}
+.lb.int{cursor:default;color:var(--mute)}
+.lb:hover,.lb.sel{background:var(--soft)}
+.w{opacity:.45}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2;opacity:1}
+.lb.sel{opacity:1}
+.dim{opacity:.15}
+.ev{position:absolute;left:0;width:calc(var(--ev) - 12px);text-align:right;font-size:14px;line-height:1.25;color:var(--mute);display:none}
+.ev b{color:var(--ink);font-weight:700}
+@media(min-width:760px){.ev{display:block}}
+@media(max-width:599px){.lb b{font-size:16px}.lb small{font-size:13px}.lb.sd b{font-size:14px}.lb.sd small{font-size:12px}}
+</style>
+<div class="wrap">
+<div id="river" aria-label="Timeline of reigns, earliest at the top"></div>
+
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--red);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(28px,3.5vw,38px)}
+#p-m{margin:8px 0 14px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin-right:6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Close">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl>
+<dt>Relation to predecessor</dt><dd id="p-r"></dd>
+<dt>Took power</dt><dd id="p-a"></dd>
+<dt>Reign ended</dt><dd id="p-e"></dd>
+</dl>
+</aside>
+</div>
+
+<style>
+#stats{background:var(--soft)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 40px}
+.big{font-family:Cinzel,Georgia,serif;font-size:clamp(40px,5vw,58px);font-weight:700;line-height:1;color:var(--hi)}
+.br{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.br i{display:block;height:16px;background:var(--ink);border-radius:2px}
+.br i.hi{background:var(--hi)}
+.br em{font-style:normal;font-weight:700;text-align:right}
+</style>
+<section class="band" id="stats"><div class="in">
+<h2>How the purple actually moved</h2>
+<p style="margin-top:0;color:var(--mute)"><span id="succ-n"></span> The categories are Claude's reading of each case, so treat the counts as a hypothesis: moving a borderline case (Gordian III's death, Quintillus's, Basil I's seizure of power from the man who had adopted him) changes them.</p>
+<div class="g3">
+<div><div class="big" id="s1"></div><p id="s1t" style="margin:6px 0 12px"></p><div id="b-rel"></div></div>
+<div><div class="big" id="s2"></div><p id="s2t" style="margin:6px 0 12px"></p><div id="b-acc"></div></div>
+<div><div class="big" id="s3"></div><p id="s3t" style="margin:6px 0 12px"></p><div id="b-end"></div></div>
+</div>
+</div></section>
+
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+#evl{columns:2 300px;padding-left:18px}
+#evl li{margin-bottom:4px;break-inside:avoid}
+</style>
+<section class="band" id="notes"><div class="in">
+<h2>What it counts and leaves out</h2>
+<h3>Which empire</h3>
+<p>The emperors of the whole empire from Augustus to Theodosius I, who died in January 395, and from then the emperors who ruled from Constantinople (from 1204 to 1261 from Nicaea), to the fall of the city on 29 May 1453. The western emperors after 395 are drawn faintly in the side column for context and are not counted. The Latin emperors of Constantinople (1204–1261), the rival Greek emperors of Thessalonica and Trebizond, and the western emperors from Charlemagne on are left out.</p>
+<h3>The main column</h3>
+<p>Power was often shared, so the main column follows one emperor at a time: the senior emperor while the empire was ruled as one, and where seniority was in dispute, the one who reunited it (Constantine I from Galerius's death in 311, Constantius II from 337). From Theodosius I in 379 it follows the emperor of the East. Everyone else who held the rank of Augustus at the same time sits in the side column, solid and tagged co-ruler, and is not counted. Where a main-column emperor was crowned co-emperor before ruling, a habit that became routine at Constantinople, that stretch sits in the side column beside him and is shown in the panel as time counting co-rule; the reign length beside each name is time as sole or senior emperor. Interruptions show as separate blocks: Zeno, Justinian II, Isaac II and John V all lost the throne and came back.</p>
+<h3>Rivals and usurpers</h3>
+<p>Contested rulers are striped and not counted: claimants who never held Rome or Constantinople, or who were never recognised by the other emperors, such as Pescennius Niger, Maxentius, Magnentius, Procopius and Artabasdos; and the breakaway emperors of Gaul (Postumus, Victorinus, Tetricus I), Palmyra (Vaballathus) and Britain (Carausius, Allectus). Smaller usurpers who held a province for weeks, of whom the third century had dozens, are left out. The years 69 and 193 had four and five emperors each; all of them who held Rome are in the main column.</p>
+<h3>Dynasties and colours</h3>
+<p>Colours follow the usual dynasties. Emperors who founded no dynasty are grey. The Lekapenoi, Phokas, Tzimiskes, Argyros, the Paphlagonians and Monomachos are a separate shade: each ruled by marrying or adopting into the Macedonian family, then lost the throne back to it. That is the Roman pattern of the whole timeline: the purple rarely passed by blood for long, and was repeatedly repaired by adoption, marriage to an empress, or force.</p>
+<h3>How the categories work</h3>
+<p>"Relation to predecessor" is to the emperor just before in the main column. "Adopted son" counts only formal adoption; Justinian I, probably adopted, is counted as a nephew. Took power by "birth or kinship" includes sons crowned co-emperor by their fathers; "chosen" covers choice by a ruling emperor, the Senate, the court, the army's officers in council, or an empress who married the new emperor; "army, coup or civil war" covers proclamation by the troops. A reign ended by "deposed" includes capture (Valerian, Romanos IV) and blinding.</p>
+<h3>Events beside the river</h3>
+<ul id="evl"></ul>
+<h3>Sources and how far to trust them</h3>
+<p>Reign dates: Wikipedia*, "List of Roman emperors" [*crowd-edited; checked December 2026], including its dates for co-emperors. In the third century many dates are known only to a month or two, or argued: those are marked c. and placed at the likeliest point (the year 238, with six emperors, is the worst case). Breakaway emperors' dates are known to the year at best. Event dates, relations and the notes on how each emperor took and lost power are Claude's summary from general knowledge, not checked against one source.</p>
+</div></section>
+
+<script>
+{
+const H={jc:['Julio-Claudian','#8a1c2b'],civ:['Civil-war emperors (69, 193)','#c9a15b'],fla:['Flavian','#2f6fb0'],nan:['Nerva–Antonine','#3f8f4e'],sev:['Severan','#7b3f98'],sol:['No dynasty','#8f8a86'],gor:['Gordian','#e08a1e'],lic:['Licinian (Valerian)','#c2577e'],car:['Caran','#4fb0a8'],brk:['Breakaway empires','#a1887f'],tet:['Tetrarchy','#c0392b'],con:['Constantinian','#1f4f8f'],vlt:['Valentinianic','#7a9a2a'],the:['Theodosian','#9b5d2e'],wst:['Last western emperors','#bdb4aa'],leo:['Leonid','#d4a017'],jus:['Justinian','#4b6cc1'],her:['Heraclian','#a3333d'],isa:['Isaurian','#2e8b57'],nik:['Nikephorian','#b5651d'],amo:['Amorian','#6a4c93'],mac:['Macedonian','#7a1f5c'],mm:['Married into the Macedonians','#d08fc0'],kom:['Komnenos','#1f8f84'],duk:['Doukas','#3a6ea5'],ang:['Angelos','#e07a2e'],las:['Laskaris (Nicaea)','#6c9a3c'],pal:['Palaiologos','#a3141c'],kan:['Kantakouzenos','#e3b341']};
+const A={inh:'Birth or kinship',adopt:'Adoption',pick:'Chosen by an emperor, the Senate, the court or an empress',force:'Army, coup or civil war'};
+const E={nat:'Natural death',acc:'Accident',sui:'Suicide',kill:'Murdered or executed',battle:'Killed in battle',dep:'Deposed, blinded or captured',abd:'Abdication'};
+const R={child:'Child',adopt:'Adopted son',grand:'Grandchild',par:'Parent',sib:'Sibling',neph:'Nephew',uncle:'Uncle',cous:'Cousin',spouse:'Spouse',inlaw:'In-law or step-relation',none:'No family tie'};
+// Dates: astronomical years (27 BC = -0026). '~' known only to the year (c. YYYY), '^' known to the month, '%' month approximate (c. Month YYYY).
+// Row: name, house, spans [from,to,{s:side,k:rival,l:label}], acc, acc note, end, end note, relation key, relation text, flags (c co-ruler, k contested, w western emperor after 395; any flag puts the whole record in the side column, not counted), opts {du}
+const CO=l=>({s:1,l}),RV=l=>({s:1,k:1,l});
+const M=[
+['Augustus','jc',[['-0026-01-16','0014-08-19']],'force','As Octavian, Julius Caesar\'s adopted heir, won the civil wars at Actium (31 BC); the Senate gave him the name Augustus on 16 January 27 BC.','nat','Died at Nola, aged 75.','none','First emperor. Great-nephew and adopted son of Julius Caesar, who was dictator, not emperor.'],
+['Tiberius','jc',[['0014-09-17','0037-03-16']],'adopt','Adopted by Augustus in AD 4, after Augustus\'s grandsons Gaius and Lucius had died.','nat','Died at Misenum, aged 77; rumour said he was smothered.','adopt','Stepson and adopted son of Augustus.'],
+['Caligula','jc',[['0037-03-18','0041-01-24']],'inh','Named joint heir with Tiberius\'s grandson Gemellus; the Senate set the will aside and gave him sole power. He had Gemellus killed.','kill','Stabbed by officers of the Praetorian Guard led by Cassius Chaerea.','grand','Adoptive grandson and great-nephew of Tiberius; son of Germanicus.'],
+['Claudius','jc',[['0041-01-24','0054-10-13']],'force','Found hiding in the palace by the Praetorian Guard, who proclaimed him; the Senate gave way.','kill','Died suddenly, most probably poisoned by his wife Agrippina.','uncle','Uncle of Caligula.'],
+['Nero','jc',[['0054-10-13','0068-06-09']],'adopt','Adopted by Claudius in 50, ahead of Claudius\'s own son Britannicus, who died in 55.','sui','Declared a public enemy by the Senate as the army went over to Galba; killed himself outside Rome.','adopt','Great-nephew, stepson and adopted son of Claudius.'],
+['Galba','civ',[['0068-06-08','0069-01-15']],'force','Governor in Spain who rose against Nero; recognised by the Senate.','kill','Murdered in the Forum by Praetorians paid by Otho.','none','No tie to Nero.'],
+['Otho','civ',[['0069-01-15','0069-04-16']],'force','Proclaimed by the Praetorians he had bribed to kill Galba.','sui','Killed himself after his army lost to Vitellius\'s at the first battle of Bedriacum.','none','No tie to Galba.'],
+['Vitellius','civ',[['0069-04-19','0069-12-20']],'force','Proclaimed by the Rhine legions in January 69; recognised after Bedriacum.','kill','Dragged through Rome and killed by Vespasian\'s troops.','none','No tie to Otho.'],
+['Vespasian','fla',[['0069-07-01','0079-06-23']],'force','Proclaimed by the legions in Egypt and Judaea on 1 July 69; his troops took Rome in December.','nat','Died of illness, reportedly joking "I think I am becoming a god".','none','No tie to Vitellius.'],
+['Titus','fla',[['0079-06-24','0081-09-13']],'inh','Elder son, already his father\'s partner in power.','nat','Died of fever.','child','Son of Vespasian.'],
+['Domitian','fla',[['0081-09-14','0096-09-18']],'inh','Younger son, succeeded his brother.','kill','Stabbed in the palace by court officials, with his wife\'s knowledge.','sib','Brother of Titus.'],
+['Nerva','nan',[['0096-09-18','0098-01-27']],'pick','Elderly senator chosen by the Senate on the day of Domitian\'s murder.','nat','Died of a fever after a stroke.','none','No tie to Domitian.'],
+['Trajan','nan',[['0098-01-28','0117-08-09']],'adopt','Governor of Upper Germany, adopted by Nerva in October 97 under pressure from the Praetorians.','nat','Died at Selinus in Cilicia, returning from the Parthian war.','adopt','Adopted son of Nerva.'],
+['Hadrian','nan',[['0117-08-11','0138-07-10']],'adopt','His adoption was announced by Trajan\'s widow Plotina only after Trajan\'s death; doubted then and now.','nat','Died at Baiae after a long illness.','adopt','First cousin once removed, ward and adopted son of Trajan.'],
+['Antoninus Pius','nan',[['0138-07-10','0161-03-07']],'adopt','Adopted by Hadrian in February 138, on condition that he adopt Marcus Aurelius and Lucius Verus.','nat','Died at Lorium, aged 74.','adopt','Adopted son of Hadrian.'],
+['Marcus Aurelius','nan',[['0161-03-07','0180-03-17']],'adopt','Adopted by Antoninus Pius in 138; insisted on sharing power with his adoptive brother Lucius Verus.','nat','Died on campaign on the Danube, at Vindobona or Sirmium.','adopt','Nephew by marriage, son-in-law and adopted son of Antoninus Pius.'],
+['Lucius Verus','nan',[['0161-03-07','^0169-01-15']],'adopt','Adopted by Antoninus Pius with Marcus; made co-emperor by Marcus.','nat','Died of illness, probably the Antonine Plague, early in 169.','sib','Adoptive brother of Marcus Aurelius.','c'],
+['Commodus','nan',[['^0177-06-01','0180-03-17',CO('co-emperor with his father')],['0180-03-17','0192-12-31']],'inh','Made co-emperor at 16; the first emperor born to a reigning emperor.','kill','Strangled in his bath by the wrestler Narcissus, in a plot by his household and the Praetorian prefect.','child','Son of Marcus Aurelius.'],
+['Pertinax','civ',[['0193-01-01','0193-03-28']],'pick','City prefect, put forward by Commodus\'s murderers and accepted by the Praetorians and the Senate.','kill','Killed by the Praetorians when he tried to discipline them.','none','No tie to Commodus.'],
+['Didius Julianus','civ',[['0193-03-28','0193-06-01']],'force','Bought the throne when the Praetorians auctioned it to the highest bidder.','kill','Executed on the Senate\'s orders as Septimius Severus neared Rome.','none','No tie to Pertinax.'],
+['Pescennius Niger','civ',[['%0193-04-15','~0194-05-01']],'force','Governor of Syria, proclaimed by his legions.','kill','Defeated at Issus by Severus; killed fleeing.','none','Rival of Didius Julianus and Severus.','k'],
+['Clodius Albinus','civ',[['~0196-01-01','0197-02-19']],'force','Governor of Britain; Severus\'s Caesar from 193, proclaimed himself Augustus when Severus turned on him.','sui','Defeated at Lugdunum (Lyon); killed himself.','none','Rival of Severus.','k'],
+['Septimius Severus','sev',[['0193-04-09','0211-02-04']],'force','Governor of Upper Pannonia, proclaimed by the Danube legions; marched on Rome, then beat Niger and Albinus.','nat','Died at York on campaign in Britain.','none','No tie to Didius Julianus.'],
+['Caracalla','sev',[['0198-01-28','0211-02-04',CO('co-emperor with his father')],['0211-02-04','0217-04-08']],'inh','Co-emperor at ten; shared power with his brother Geta, then had him murdered in their mother\'s arms.','kill','Stabbed by a soldier near Carrhae, on the orders of his Praetorian prefect Macrinus.','child','Son of Septimius Severus.'],
+['Geta','sev',[['^0209-10-15','0211-12-26']],'inh','Made co-emperor in 209.','kill','Murdered on Caracalla\'s orders.','child','Son of Septimius Severus.','c'],
+['Macrinus','sol',[['0217-04-11','0218-06-08']],'force','Praetorian prefect, proclaimed by the army three days after the murder he had arranged; the first emperor not a senator.','kill','Defeated near Antioch, captured as he fled, executed.','none','No tie to Caracalla.'],
+['Diadumenian','sol',[['^0218-05-15','^0218-06-15']],'inh','Made co-emperor by his father in May 218.','kill','Captured fleeing to Parthia and executed.','child','Son of Macrinus.','c',{du:'about a month'}],
+['Elagabalus','sev',[['0218-05-16','0222-03-13']],'force','Proclaimed at fourteen by the legion at Raphanea, passed off by his grandmother Julia Maesa as Caracalla\'s natural son.','kill','Murdered with his mother by the Praetorians.','none','No tie to Macrinus. First cousin once removed of Caracalla.'],
+['Severus Alexander','sev',[['0222-03-13','^0235-03-15']],'adopt','Adopted by his cousin Elagabalus in 221 at their grandmother\'s urging.','kill','Murdered with his mother by mutinous troops near Mainz.','adopt','First cousin and adopted son of Elagabalus.'],
+['Maximinus I Thrax','sol',[['^0235-03-15','%0238-06-01']],'force','Officer of humble birth, proclaimed by the Rhine army that killed Alexander.','kill','Killed by his own troops while besieging Aquileia.','none','No tie to Severus Alexander.'],
+['Gordian I','gor',[['%0238-04-01','%0238-04-22']],'force','Aged governor of Africa, proclaimed in a revolt; recognised by the Senate.','sui','Hanged himself on hearing of his son\'s death.','none','Rival of Maximinus.','k',{du:'about three weeks'}],
+['Gordian II','gor',[['%0238-04-01','%0238-04-22']],'inh','Proclaimed with his father.','battle','Killed fighting the governor of Numidia outside Carthage.','child','Son of Gordian I.','k',{du:'about three weeks'}],
+['Pupienus','sol',[['%0238-05-01','%0238-08-01']],'pick','Senator chosen by the Senate, with Balbinus, to fight Maximinus.','kill','Tortured and killed by the Praetorians.','none','No tie to Maximinus.'],
+['Balbinus','sol',[['%0238-05-01','%0238-08-01']],'pick','Chosen by the Senate with Pupienus.','kill','Killed with Pupienus by the Praetorians.','none','Colleague of Pupienus.','c'],
+['Gordian III','gor',[['%0238-08-01','%0244-02-15']],'force','Made Caesar at thirteen to please the crowd; proclaimed by the Praetorians when they killed Pupienus and Balbinus.','kill','Died on the Persian campaign: Roman sources blame his prefect Philip, Persian ones say he fell in battle.','none','No tie to Pupienus. Grandson of Gordian I.'],
+['Philip I','sol',[['%0244-02-15','%0249-09-15']],'force','Praetorian prefect, proclaimed by the army after Gordian III died; celebrated Rome\'s thousandth year in 248.','battle','Killed fighting Decius near Verona.','none','No tie to Gordian III.'],
+['Philip II','sol',[['%0247-07-15','%0249-09-15']],'inh','Made co-emperor by his father.','kill','Killed by the Praetorians at Rome on news of his father\'s death.','child','Son of Philip I.','c'],
+['Decius','sol',[['%0249-09-15','^0251-06-15']],'force','Sent to calm the Danube legions, who proclaimed him; he beat Philip.','battle','Killed with his son fighting the Goths at Abritus, the first emperor to die fighting a foreign enemy.','none','No tie to Philip.'],
+['Herennius Etruscus','sol',[['^0251-05-15','^0251-06-15']],'inh','Made co-emperor by his father.','battle','Killed at Abritus with his father.','child','Son of Decius.','c',{du:'about a month'}],
+['Hostilian','sol',[['^0251-06-15','%0251-07-15']],'pick','Younger son of Decius, adopted and made co-emperor by Gallus.','nat','Died of plague.','child','Son of Decius, adopted by Gallus.','c',{du:'about a month'}],
+['Trebonianus Gallus','sol',[['^0251-06-15','%0253-08-01']],'force','Proclaimed by the army after Abritus.','kill','Murdered by his own troops at Interamna as Aemilianus advanced.','none','No tie to Decius.'],
+['Volusianus','sol',[['%0251-08-01','%0253-08-01']],'inh','Made co-emperor by his father.','kill','Murdered with his father.','child','Son of Gallus.','c'],
+['Aemilianus','sol',[['%0253-07-15','%0253-09-15']],'force','Governor of Moesia, proclaimed after beating the Goths.','kill','Murdered by his troops at Spoleto as Valerian advanced.','none','No tie to Gallus.'],
+['Valerian','lic',[['%0253-09-15','^0260-06-15']],'force','Commander on the Rhine, proclaimed by his troops.','dep','Captured by Shapur I of Persia near Edessa; died a prisoner, the only emperor taken alive by a foreign enemy.','none','No tie to Aemilianus.'],
+['Gallienus','lic',[['%0253-09-15','^0260-06-15',CO('co-emperor with his father')],['^0260-06-15','%0268-09-15']],'inh','Co-emperor from 253; ruled alone after his father\'s capture, while Gaul and Palmyra broke away.','kill','Murdered by his own officers while besieging Milan.','child','Son of Valerian.'],
+['Saloninus','lic',[['%0260-09-01','%0260-10-01']],'inh','Proclaimed at Cologne while besieged by Postumus.','kill','Killed when the city gave him up to Postumus.','child','Son of Gallienus.','c',{du:'about a month'}],
+['Postumus','brk',[['~0260-07-01','~0269-06-01']],'force','Governor on the Rhine; founded the breakaway Gallic Empire.','kill','Killed by his troops when he would not let them sack Mainz.','none','Breakaway emperor in Gaul.','k'],
+['Victorinus','brk',[['~0269-06-01','~0271-03-01']],'force','Praetorian prefect of the Gallic Empire.','kill','Murdered at Cologne by an officer whose wife he had seduced.','none','Breakaway emperor in Gaul.','k'],
+['Tetricus I','brk',[['~0271-03-01','~0274-03-01']],'pick','Governor of Aquitania, put forward by Victorinus\'s mother.','abd','Surrendered to Aurelian at Châlons; pardoned, he ended as a governor in Italy.','none','Breakaway emperor in Gaul.','k'],
+['Vaballathus','brk',[['~0272-01-01','~0272-08-01']],'inh','Son of Odaenathus of Palmyra; his mother Zenobia ruled for him and took the East.','dep','Captured with Zenobia when Aurelian took Palmyra.','none','Breakaway emperor at Palmyra.','k',{du:'a few months as Augustus'}],
+['Claudius II','sol',[['%0268-09-15','%0270-08-15']],'force','Officer in the plot against Gallienus, proclaimed by the army; beat the Goths at Naissus.','nat','Died of plague at Sirmium.','none','No tie to Gallienus.'],
+['Quintillus','sol',[['%0270-08-15','%0270-09-15']],'pick','Proclaimed by the Senate and troops in Italy.','sui','Died at Aquileia, by suicide or killed, as the army went over to Aurelian.','sib','Brother of Claudius II.','',{du:'about a month'}],
+['Aurelian','sol',[['%0270-08-15','%0275-11-01']],'force','Cavalry commander, proclaimed by the Danube army; won back Palmyra and Gaul, reuniting the empire by 274.','kill','Murdered near Byzantium by officers who feared his punishment.','none','No tie to Quintillus.'],
+['Tacitus','sol',[['%0275-12-01','%0276-06-01']],'pick','Elderly officer, by tradition chosen by the Senate; more likely by the army.','nat','Died in Cappadocia, of fever or murdered.','none','No tie to Aurelian.'],
+['Florianus','sol',[['%0276-06-01','^0276-09-15']],'force','Took power without waiting for the Senate, while Probus was proclaimed in the East.','kill','Killed by his own troops near Tarsus.','sib','Half-brother, or perhaps brother-in-law, of Tacitus.','',{du:'88 days'}],
+['Probus','sol',[['%0276-06-01','%0282-09-15']],'force','Proclaimed by the eastern armies against Florianus.','kill','Murdered by his soldiers at Sirmium.','none','No tie to Florianus.'],
+['Carus','car',[['%0282-09-15','%0283-07-15']],'force','Praetorian prefect, proclaimed by the troops in Raetia.','nat','Died in Persia after taking Ctesiphon: of illness, a wound, or, the sources say, lightning.','none','No tie to Probus.'],
+['Carinus','car',[['%0283-04-01','%0283-07-15',CO('co-emperor with his father')],['%0283-07-15','%0285-08-15']],'inh','Left in charge of the West when Carus went east; co-emperor from spring 283.','kill','Won the battle of the Margus against Diocletian, then was killed, reportedly by one of his own officers.','child','Son of Carus.'],
+['Numerian','car',[['%0283-07-15','^0284-11-15']],'inh','Made co-emperor by his father.','kill','Found dead in his litter on the march back from Persia; his father-in-law, the prefect Aper, was blamed and killed by Diocletian.','child','Son of Carus.','c'],
+['Diocletian','tet',[['0284-11-20','%0285-08-15',RV('rival to Carinus')],['%0285-08-15','0305-05-01']],'force','Commander of the guard, proclaimed by the eastern army at Nicomedia; sole ruler once Carinus died. Shared power with Maximian from 286 and added two Caesars in 293.','abd','Abdicated with Maximian; retired to his palace at Split.','none','No tie to Carinus.'],
+['Maximian','tet',[['0286-04-01','0305-05-01'],['^0306-11-01','0308-11-11']],'pick','Made co-emperor by Diocletian for the West.','sui','Abdicated with Diocletian, came back beside his son Maxentius, then rebelled against Constantine and was made to hang himself (310).','none','Colleague of Diocletian.','c'],
+['Carausius','brk',[['~0286-06-01','~0293-06-01']],'force','Admiral of the Channel fleet; seized Britain and northern Gaul.','kill','Murdered by his finance minister Allectus.','none','Breakaway emperor in Britain.','k'],
+['Allectus','brk',[['~0293-06-01','~0296-06-01']],'force','Murdered Carausius and took Britain.','battle','Killed when Constantius I retook Britain.','none','Breakaway emperor in Britain.','k'],
+['Galerius','tet',[['0305-05-01','^0311-05-01']],'pick','Diocletian\'s Caesar since 293; senior Augustus on his abdication.','nat','Died of a long illness, days after an edict of toleration for Christians.','inlaw','Son-in-law of Diocletian.'],
+['Constantius I','tet',[['0305-05-01','0306-07-25']],'pick','Maximian\'s Caesar since 293; Augustus of the West on his abdication.','nat','Died at York on campaign.','none','Colleague of Galerius.','c'],
+['Severus II','tet',[['^0306-08-01','%0307-04-01']],'pick','Promoted Augustus of the West by Galerius.','kill','Deserted by his army attacking Maxentius; surrendered and was executed.','none','Colleague of Galerius.','c'],
+['Maxentius','tet',[['0306-10-28','0312-10-28']],'force','Proclaimed at Rome by the Praetorians; never recognised by the other emperors.','battle','Drowned in the Tiber in his defeat by Constantine at the Milvian Bridge.','child','Son of Maximian.','k'],
+['Licinius','tet',[['0308-11-11','0324-09-19']],'pick','Made Augustus by Galerius at the conference of Carnuntum; took the East in 313.','kill','Beaten by Constantine at Adrianople and Chrysopolis; executed in 325.','none','Colleague of Galerius; brother-in-law of Constantine.','c'],
+['Domitius Alexander','sol',[['~0308-01-01','~0310-01-01']],'force','Vicar of Africa, proclaimed against Maxentius.','kill','Defeated and strangled by Maxentius\'s army.','none','Usurper in Africa.','k'],
+['Maximinus II Daza','tet',[['~0310-01-01','%0313-07-15']],'pick','Galerius\'s Caesar since 305; took the title of Augustus in 310.','nat','Beaten by Licinius; died at Tarsus.','neph','Nephew of Galerius.','c'],
+['Constantine I','con',[['0306-07-25','^0311-05-01',CO('Augustus in the West, recognised as such by 310')],['^0311-05-01','0337-05-22']],'force','Proclaimed by his father\'s army at York in 306. On Galerius\'s death the senior Augustus; beat Maxentius at the Milvian Bridge (312) and Licinius (324), reuniting the empire.','nat','Died near Nicomedia, baptised on his deathbed.','none','No tie to Galerius. Son of Constantius I.'],
+['Valerius Valens','tet',[['^0316-10-15','%0317-01-01']],'pick','Made Augustus by Licinius in his war with Constantine.','kill','Executed when Licinius made peace.','none','Appointed by Licinius.','k'],
+['Martinian','tet',[['^0324-07-15','0324-09-19']],'pick','Made Augustus by Licinius in his last war with Constantine.','kill','Executed in 325.','none','Appointed by Licinius.','k'],
+['Constantine II','con',[['0337-09-09','^0340-04-01']],'inh','Proclaimed with his brothers after the army killed most of their male relatives; took the far West.','battle','Killed in an ambush near Aquileia invading his brother Constans\'s lands.','child','Son of Constantine I.','c'],
+['Constans I','con',[['0337-09-09','^0350-01-18']],'inh','Proclaimed with his brothers; took Italy and Africa, and the whole West in 340.','kill','Overthrown by Magnentius and killed fleeing to Spain.','child','Son of Constantine I.','c'],
+['Constantius II','con',[['0337-09-09','0361-11-03']],'inh','Proclaimed with his brothers after the massacre of their male relatives; took the East, and the whole empire from 353.','nat','Died of fever in Cilicia marching against Julian, having named him heir.','child','Son of Constantine I.'],
+['Magnentius','sol',[['0350-01-18','0353-08-10']],'force','Army commander who overthrew Constans in the West.','sui','Beaten at Mursa and Mons Seleucus; killed himself.','none','Usurper in the West.','k'],
+['Vetranio','sol',[['0350-03-01','0350-12-25']],'force','Proclaimed on the Danube, perhaps at Constantius\'s sister\'s urging.','abd','Gave up the purple to Constantius at Naissus and retired.','none','Usurper on the Danube.','k'],
+['Nepotianus','con',[['0350-06-03','0350-06-30']],'force','Seized Rome against Magnentius.','kill','Killed by Magnentius\'s troops.','none','Nephew of Constantine I.','k',{du:'27 days'}],
+['Julian','con',[['^0360-02-15','0361-11-03',RV('proclaimed by his troops at Paris, rival to Constantius')],['0361-11-03','0363-06-26']],'force','Proclaimed Augustus by his army in Gaul in 360; civil war was averted only by Constantius\'s death.','battle','Mortally wounded fighting the Persians near Samarra.','cous','Cousin of Constantius II; the last pagan emperor.'],
+['Jovian','sol',[['0363-06-27','0364-02-17']],'pick','Officer chosen by the army\'s commanders in Persia.','nat','Found dead at Dadastana, from fumes of a brazier or bad food.','none','No tie to Julian.'],
+['Valentinian I','vlt',[['0364-02-26','0375-11-17']],'pick','Officer chosen by the army\'s commanders at Nicaea; gave the East to his brother.','nat','Died of a stroke while shouting at envoys of the Quadi.','none','No tie to Jovian.'],
+['Valens','vlt',[['0364-03-28','0375-11-17',CO('emperor in the East under his brother')],['0375-11-17','0378-08-09']],'pick','Made co-emperor for the East by his brother; senior emperor after his death.','battle','Killed at Adrianople fighting the Goths; his body was never found.','sib','Brother of Valentinian I.'],
+['Procopius','con',[['0365-09-28','0366-05-27']],'force','Seized Constantinople against Valens.','kill','Betrayed by his officers and executed.','none','Maternal cousin of Julian.','k'],
+['Gratian','vlt',[['0367-08-24','0383-08-25']],'inh','Made Augustus by his father at eight; senior in the West from 375 and senior emperor after Adrianople.','kill','Deserted by his army in Magnus Maximus\'s revolt; murdered at Lyon.','child','Son of Valentinian I.','c'],
+['Valentinian II','vlt',[['0375-11-22','0392-05-15']],'inh','Proclaimed at four by his father\'s army; ruled in the West after 388 under the general Arbogast.','kill','Found hanged at Vienne; suicide or murder.','child','Son of Valentinian I.','c'],
+['Theodosius I','the',[['0379-01-19','0395-01-17']],'pick','General made Augustus for the East by Gratian after Adrianople.','nat','Died at Milan, the last emperor to rule both halves of the empire.','none','No tie to Valens. Married Galla, sister of Valentinian II.'],
+['Magnus Maximus','sol',[['0383-08-25','0388-08-28']],'force','Commander in Britain, proclaimed by his troops; overthrew Gratian.','kill','Beaten by Theodosius and executed at Aquileia.','none','Usurper in the West.','k'],
+['Eugenius','sol',[['0392-08-22','0394-09-06']],'pick','Teacher of rhetoric put up by the general Arbogast.','kill','Beaten by Theodosius at the Frigidus and beheaded.','none','Usurper in the West.','k'],
+['Arcadius','the',[['0383-01-16','0395-01-17',CO('co-emperor with his father')],['0395-01-17','0408-05-01']],'inh','Co-emperor from 383; took the East when the empire was divided for good.','nat','Died at Constantinople.','child','Son of Theodosius I.'],
+['Honorius','the',[['0393-01-23','0423-08-15']],'inh','Co-emperor from 393; took the West.','nat','Died of illness at Ravenna.','child','Son of Theodosius I.','w'],
+['Constantine III','sol',[['~0407-01-01','~0411-09-01']],'force','Soldier proclaimed in Britain; held Gaul and Spain.','kill','Surrendered at Arles and was executed.','none','Usurper in the West.','wk'],
+['Theodosius II','the',[['0402-01-10','0408-05-01',CO('co-emperor with his father')],['0408-05-01','0450-07-28']],'inh','Co-emperor as a baby; built the land walls of Constantinople and the Theodosian Code.','acc','Died after a fall from his horse.','child','Son of Arcadius.'],
+['Constantius III','the',[['0421-02-08','0421-09-02']],'pick','General made co-emperor by Honorius, whose sister Galla Placidia he had married.','nat','Died of illness.','inlaw','Brother-in-law of Honorius.','w'],
+['Joannes','sol',[['0423-11-20','%0425-05-01']],'pick','Senior official proclaimed at Rome on Honorius\'s death.','kill','Captured by an eastern army and executed.','none','Usurper in the West.','wk'],
+['Valentinian III','the',[['0425-10-23','0455-03-16']],'inh','Installed by an army of his cousin Theodosius II.','kill','Murdered in Rome by followers of the general Aetius, whom he had killed.','neph','Nephew of Honorius.','w'],
+['Marcian','the',[['0450-08-25','0457-01-27']],'pick','Officer chosen by Theodosius\'s sister Pulcheria, who married him, and by the general Aspar.','nat','Died of illness.','inlaw','Brother-in-law of Theodosius II by marriage to Pulcheria.'],
+['Petronius Maximus','wst',[['0455-03-17','0455-05-31']],'force','Senator behind Valentinian III\'s murder.','kill','Stoned by a Roman crowd as the Vandals approached.','none','Western emperor.','w'],
+['Avitus','wst',[['0455-07-09','0456-10-17']],'pick','Proclaimed in Gaul with Visigothic support.','dep','Deposed by Ricimer and Majorian; made a bishop.','none','Western emperor.','w'],
+['Majorian','wst',[['0457-12-28','0461-08-02']],'pick','General raised by Ricimer.','kill','Deposed and executed by Ricimer.','none','Western emperor.','w'],
+['Libius Severus','wst',[['0461-11-19','0465-11-14']],'pick','Senator put up by Ricimer.','nat','Died at Rome.','none','Western emperor.','w'],
+['Anthemius','wst',[['0467-04-12','0472-07-11']],'pick','Eastern general sent by Leo I.','kill','Beheaded after Ricimer took Rome.','none','Western emperor.','w'],
+['Olybrius','wst',[['%0472-04-15','0472-11-02']],'pick','Senator put up by Ricimer.','nat','Died of dropsy.','none','Western emperor.','w'],
+['Glycerius','wst',[['0473-03-03','0474-06-24']],'pick','Officer put up by the general Gundobad.','dep','Deposed by Julius Nepos; made a bishop.','none','Western emperor.','w'],
+['Julius Nepos','wst',[['0474-06-24','0475-08-28']],'pick','Governor of Dalmatia, sent by Leo I.','dep','Driven out by his general Orestes; claimed the title in Dalmatia until murdered in 480.','none','Western emperor.','w'],
+['Romulus Augustulus','wst',[['0475-10-31','0476-09-04']],'pick','Boy put up by his father Orestes.','dep','Deposed by Odoacer, who sent the imperial regalia to Constantinople.','none','Last western emperor.','w'],
+['Leo I','leo',[['0457-02-07','0474-01-18']],'pick','Officer chosen by the general Aspar, whom he later had killed.','nat','Died of dysentery.','none','No tie to Marcian.'],
+['Leo II','leo',[['0473-11-17','0474-01-18',CO('co-emperor with his grandfather')],['0474-01-18','^0474-11-15']],'inh','Co-emperor at six.','nat','Died of illness, aged seven.','grand','Grandson of Leo I.'],
+['Zeno','leo',[['0474-01-29','^0474-11-15',CO('co-emperor with his son')],['^0474-11-15','0475-01-09'],['^0476-08-15','0491-04-09']],'pick','Isaurian general and Leo I\'s son-in-law, crowned co-emperor by his own small son at the Senate\'s request.','nat','Fled Basiliscus\'s coup in 475 and came back in 476; died of dysentery or epilepsy.','par','Father of Leo II.'],
+['Basiliscus','leo',[['0475-01-09','^0476-08-15']],'force','Seized the throne in a palace coup with his sister Verina, Leo I\'s widow.','dep','Deposed when Zeno returned; starved to death with his family in a Cappadocian fortress.','inlaw','Brother-in-law of Leo I; no blood tie to Zeno.'],
+['Anastasius I','leo',[['0491-04-11','0518-07-09']],'pick','Palace official chosen by Zeno\'s widow Ariadne, who married him.','nat','Died aged about 88.','inlaw','Married Zeno\'s widow.'],
+['Justin I','jus',[['0518-07-10','0527-08-01']],'pick','Illiterate peasant\'s son who rose to command the palace guard; chosen by the court.','nat','Died of an old wound.','none','No tie to Anastasius.'],
+['Justinian I','jus',[['0527-04-01','0527-08-01',CO('co-emperor with his uncle')],['0527-08-01','0565-11-14']],'adopt','Nephew of Justin, probably adopted; reconquered Africa and Italy and built Hagia Sophia.','nat','Died aged about 83.','neph','Nephew and probably adopted son of Justin I.'],
+['Justin II','jus',[['0565-11-14','0578-10-05']],'inh','Nephew, on the spot when Justinian died; acclaimed by the Senate.','nat','Went mad in 574; his wife Sophia and Tiberius ruled for him until he died.','neph','Nephew of Justinian I.'],
+['Tiberius II','jus',[['0578-09-26','0578-10-05',CO('co-emperor with Justin II')],['0578-10-05','0582-08-14']],'adopt','Commander of the guard, adopted by Justin II and made Caesar in 574.','nat','Died, it was said of bad food.','adopt','Adopted son of Justin II.'],
+['Maurice','jus',[['0582-08-13','0602-11-27']],'pick','General chosen by the dying Tiberius, who married him to his daughter.','kill','Executed by Phocas after watching his five younger sons killed.','inlaw','Son-in-law of Tiberius II.'],
+['Phocas','sol',[['0602-11-23','0610-10-05']],'force','Junior officer leading a mutiny of the Danube army.','kill','Overthrown by Heraclius and beheaded.','none','No tie to Maurice.'],
+['Heraclius','her',[['0610-10-05','0641-02-11']],'force','Son of the exarch of Africa; sailed on Constantinople and overthrew Phocas.','nat','Died of illness after losing Syria and Egypt to the Arabs.','none','No tie to Phocas.'],
+['Heraclius Constantine','her',[['0613-01-22','0641-02-11',CO('co-emperor with his father')],['0641-02-11','0641-05-25']],'inh','Co-emperor from infancy; shared the throne with his half-brother.','nat','Died of tuberculosis; rumour blamed his stepmother Martina.','child','Son of Heraclius.'],
+['Heraclonas','her',[['0638-07-04','0641-05-25',CO('co-emperor with his father and brother')],['0641-05-25','%0641-11-05']],'inh','Son of Heraclius by Martina; ruled with her after his half-brother\'s death.','dep','Deposed after a riot; his nose was slit and he was exiled to Rhodes.','sib','Half-brother of Heraclius Constantine.'],
+['Constans II','her',[['^0641-09-15','0668-07-15']],'inh','Crowned at eleven under pressure from the army and Senate; sole emperor after Heraclonas fell.','kill','Murdered in his bath at Syracuse.','neph','Nephew of Heraclonas; son of Heraclius Constantine.'],
+['Constantine IV','her',[['0654-04-13','^0668-09-15',CO('co-emperor with his father')],['^0668-09-15','%0685-07-10']],'inh','Co-emperor from 654; beat the Arab siege of Constantinople.','nat','Died of dysentery.','child','Son of Constans II.'],
+['Justinian II','her',[['^0685-07-15','~0695-06-01'],['%0705-08-21','0711-11-04']],'inh','Succeeded his father at sixteen; came back in 705 with Bulgar help, with a golden nose.','kill','First overthrown in 695, his nose slit; executed in 711 by Philippicus\'s men, ending the dynasty.','child','Son of Constantine IV.'],
+['Leontius','sol',[['~0695-06-01','~0698-06-01']],'force','General who overthrew Justinian II.','dep','Overthrown, nose slit and sent to a monastery; executed by Justinian II in 706.','none','No tie to Justinian II.'],
+['Tiberius III','sol',[['~0698-06-01','%0705-08-21']],'force','Naval officer proclaimed by the fleet after the loss of Carthage.','kill','Captured and executed by the returning Justinian II.','none','No tie to Leontius.'],
+['Philippicus','sol',[['0711-11-04','0713-06-03']],'force','Exiled officer who led the revolt against Justinian II.','dep','Blinded and deposed by officers of the Opsikion army.','none','No tie to Justinian II.'],
+['Anastasius II','sol',[['0713-06-04','%0715-10-01']],'pick','Imperial secretary chosen by the conspirators.','dep','Deposed by the army and made a monk; executed in 719 after trying to come back.','none','No tie to Philippicus.'],
+['Theodosius III','sol',[['%0715-10-01','0717-03-25']],'force','Tax official proclaimed, against his will, by the rebellious fleet.','abd','Abdicated to Leo III and became a monk, later a bishop.','none','No tie to Anastasius II.'],
+['Leo III','isa',[['0717-03-25','0741-06-18']],'force','General who marched on Constantinople; beat the great Arab siege of 717–718 and began iconoclasm.','nat','Died of dropsy.','none','No tie to Theodosius III.'],
+['Constantine V','isa',[['0720-03-31','0741-06-18',CO('co-emperor with his father')],['0741-06-18','0775-09-14']],'inh','Co-emperor from infancy; won back the capital from Artabasdos in 743.','nat','Died on campaign against the Bulgars.','child','Son of Leo III.'],
+['Artabasdos','isa',[['^0741-06-15','0743-11-02']],'force','General and brother-in-law of Constantine V; seized Constantinople.','dep','Blinded and sent to a monastery.','inlaw','Brother-in-law of Constantine V.','k'],
+['Leo IV','isa',[['0751-06-06','0775-09-14',CO('co-emperor with his father')],['0775-09-14','0780-09-08']],'inh','Co-emperor from infancy.','nat','Died of fever, said to be from wearing a jewelled crown.','child','Son of Constantine V.'],
+['Constantine VI','isa',[['0776-04-14','0780-09-08',CO('co-emperor with his father')],['0780-09-08','0797-08-19']],'inh','Succeeded at nine under his mother Irene.','dep','Blinded on his mother\'s orders in the room where he was born; died of the wounds.','child','Son of Leo IV.'],
+['Irene','isa',[['0797-08-19','0802-10-31']],'force','Had her son blinded and ruled alone, the first woman to rule the empire in her own name.','dep','Deposed by Nikephoros; exiled to Lesbos.','par','Mother of Constantine VI.'],
+['Nikephoros I','nik',[['0802-10-31','0811-07-26']],'force','Finance minister who overthrew Irene in a palace coup.','battle','Killed by the Bulgars at Pliska; Khan Krum made his skull a drinking cup.','none','No tie to Irene.'],
+['Staurakios','nik',[['0803-12-25','0811-07-26',CO('co-emperor with his father')],['0811-07-28','0811-10-02']],'inh','Co-emperor from 803; wounded at Pliska.','abd','Paralysed by his wound; forced to abdicate and became a monk.','child','Son of Nikephoros I.'],
+['Michael I Rangabe','nik',[['0811-10-02','0813-07-11']],'force','Proclaimed by officials and officers against his dying brother-in-law.','abd','Abdicated after defeat by the Bulgars at Versinikia; became a monk.','inlaw','Brother-in-law of Staurakios.'],
+['Leo V','sol',[['0813-07-11','0820-12-25']],'force','General proclaimed by the army after Versinikia.','kill','Murdered in a palace chapel on Christmas Day.','none','No tie to Michael I.'],
+['Michael II','amo',[['0820-12-25','0829-10-02']],'force','Leo\'s condemned general, freed from prison, still in chains, by the men who murdered Leo.','nat','Died of kidney disease.','none','No tie to Leo V.'],
+['Theophilos','amo',[['0821-05-12','0829-10-02',CO('co-emperor with his father')],['0829-10-02','0842-01-20']],'inh','Co-emperor from 821.','nat','Died of dysentery.','child','Son of Michael II.'],
+['Michael III','amo',[['0840-05-16','0842-01-20',CO('co-emperor with his father')],['0842-01-20','0867-09-24']],'inh','Succeeded at two under his mother Theodora, who restored icons in 843.','kill','Murdered in his bedchamber by Basil, his co-emperor and favourite.','child','Son of Theophilos.'],
+['Basil I','mac',[['0866-05-26','0867-09-24',CO('co-emperor with Michael III')],['0867-09-24','0886-08-29']],'force','Peasant-born groom who became Michael III\'s favourite, was adopted and crowned co-emperor, then murdered him.','acc','Died after a hunting accident, dragged by a stag.','adopt','Adopted son of Michael III.'],
+['Leo VI','mac',[['0870-01-06','0886-08-29',CO('co-emperor with his father')],['0886-08-29','0912-05-11']],'inh','Co-emperor from 870; gossip made him Michael III\'s son.','nat','Died of illness.','child','Son of Basil I.'],
+['Alexander','mac',[['^0879-10-01','0912-05-11',CO('co-emperor with his father and brother')],['0912-05-11','0913-06-06']],'inh','Co-emperor from 879.','nat','Died of exhaustion after a polo game.','sib','Brother of Leo VI.'],
+['Constantine VII','mac',[['0908-05-15','0913-06-06',CO('co-emperor with his father and uncle')],['0913-06-06','0920-12-17'],['0920-12-17','0944-12-20',CO('junior emperor under Romanos I')],['0944-12-20','0959-11-09']],'inh','Born in the purple chamber, hence Porphyrogennetos; succeeded at seven, then sidelined by Romanos I for 24 years.','nat','Died of illness.','neph','Nephew of Alexander.'],
+['Romanos I Lekapenos','mm',[['0920-12-17','0944-12-20']],'force','Admiral who seized the palace, married his daughter to the boy Constantine VII and had himself crowned senior emperor.','dep','Deposed by his own sons and sent to a monastery.','inlaw','Father-in-law of Constantine VII.'],
+['Romanos II','mac',[['0945-04-06','0959-11-09',CO('co-emperor with his father')],['0959-11-09','0963-03-15']],'inh','Co-emperor from 945.','nat','Died young, perhaps poisoned.','child','Son of Constantine VII.'],
+['Nikephoros II Phokas','mm',[['0963-08-16','0969-12-11']],'force','Great general proclaimed by his army; married Romanos II\'s widow Theophano and ruled over her young sons.','kill','Murdered in his bedroom by his nephew Tzimiskes, with Theophano\'s help.','inlaw','Married Romanos II\'s widow.'],
+['John I Tzimiskes','mm',[['0969-12-11','0976-01-10']],'force','Murdered his uncle Nikephoros; married Theodora, daughter of Constantine VII, to tie himself to the dynasty.','nat','Died of illness, perhaps poison.','neph','Nephew of Nikephoros II.'],
+['Basil II','mac',[['0960-04-22','0976-01-10',CO('junior emperor under his father and stepfathers')],['0976-01-10','1025-12-15']],'inh','Co-emperor since 960, senior emperor at last at eighteen; conquered Bulgaria.','nat','Died unmarried and childless.','inlaw','Stepson of Nikephoros II; nephew by marriage of John I.'],
+['Constantine VIII','mac',[['0962-03-30','1025-12-15',CO('junior emperor beside his brother')],['1025-12-15','1028-11-12']],'inh','Co-emperor for 63 years before he ruled.','nat','Died after marrying his daughter Zoë to Romanos Argyros.','sib','Brother of Basil II.'],
+['Romanos III Argyros','mm',[['1028-11-12','1034-04-11']],'pick','City prefect forced by the dying Constantine VIII to divorce his wife and marry Zoë.','kill','Found drowned in his bath, it was said at Zoë\'s orders.','inlaw','Son-in-law of Constantine VIII.'],
+['Michael IV','mm',[['1034-04-12','1041-12-10']],'pick','Zoë\'s young lover; she married him the day Romanos died.','nat','Died of epilepsy and dropsy, having become a monk.','spouse','Second husband of Romanos III\'s widow.'],
+['Michael V','mm',[['1041-12-13','1042-04-21']],'adopt','Nephew of Michael IV, adopted by Zoë.','dep','Overthrown by a Constantinople uprising after he exiled Zoë; blinded and made a monk.','neph','Nephew of Michael IV.'],
+['Zoë','mac',[['1042-04-21','1042-06-11'],['1042-06-11','^1050-06-15',CO('empress beside her third husband')]],'force','Brought back by the people of Constantinople, who would not accept her exile, to rule with her sister Theodora.','nat','Died in 1050, still empress.','par','Adoptive mother of Michael V.'],
+['Constantine IX Monomachos','mm',[['1042-06-11','1055-01-11']],'pick','Senator chosen by Zoë as her third husband.','nat','Died of illness.','spouse','Third husband of Zoë.'],
+['Theodora','mac',[['1042-04-21','1042-06-11',CO('co-empress with her sister')],['1055-01-11','1056-08-31']],'force','Seized power with the palace guard on Constantine IX\'s death, the last of the Macedonian line.','nat','Died after naming Michael VI.','inlaw','Sister-in-law of Constantine IX.'],
+['Michael VI','sol',[['1056-08-22','1057-08-30']],'pick','Elderly official chosen by the dying Theodora.','abd','Gave up to Isaac Komnenos after the generals\' revolt; became a monk.','none','No tie to Theodora.'],
+['Isaac I Komnenos','kom',[['1057-09-01','1059-11-22']],'force','General proclaimed by the eastern army.','abd','Abdicated through illness and became a monk.','none','No tie to Michael VI.'],
+['Constantine X Doukas','duk',[['1059-11-23','1067-05-23']],'pick','Named by Isaac I on his abdication.','nat','Died of illness.','none','No tie to Isaac I.'],
+['Eudokia Makrembolitissa','duk',[['1067-05-23','1067-12-31']],'pick','Ruled as regent for her sons, as Constantine X had arranged.','dep','Married Romanos Diogenes, breaking her oath not to remarry; sent to a convent in 1071.','spouse','Widow of Constantine X.'],
+['Romanos IV Diogenes','sol',[['1068-01-01','1071-08-26']],'pick','General chosen by Eudokia, who married him.','dep','Captured by the Seljuks at Manzikert; released, then deposed and blinded, and died of it.','spouse','Second husband of Eudokia.'],
+['Michael VII Doukas','duk',[['~1060-01-01','1071-10-01',CO('junior emperor under his father and stepfather')],['1071-10-01','%1078-03-31']],'inh','Proclaimed sole emperor by his uncle John Doukas after Manzikert.','abd','Forced to abdicate by revolts; became a monk.','inlaw','Stepson of Romanos IV.'],
+['Nikephoros III Botaneiates','sol',[['1078-04-03','1081-04-01']],'force','General who marched on the capital; married Michael VII\'s wife, Maria of Alania.','abd','Abdicated to Alexios Komnenos; became a monk.','inlaw','Married Michael VII\'s wife.'],
+['Alexios I Komnenos','kom',[['1081-04-01','1118-08-15']],'force','General who took Constantinople with his army; nephew of Isaac I, married to a Doukas.','nat','Died of illness.','none','No tie to Nikephoros III.'],
+['John II Komnenos','kom',[['^1092-09-15','1118-08-15',CO('co-emperor with his father')],['1118-08-15','1143-04-08']],'inh','Seized the palace as his father died, against his mother and sister Anna.','acc','Died of a wound from his own poisoned arrow while hunting.','child','Son of Alexios I.'],
+['Manuel I Komnenos','kom',[['1143-04-08','1180-09-24']],'inh','Youngest son, chosen on his father\'s deathbed over an elder brother.','nat','Died of fever.','child','Son of John II.'],
+['Alexios II Komnenos','kom',[['~1171-01-01','1180-09-24',CO('co-emperor with his father')],['1180-09-24','%1183-09-15']],'inh','Succeeded at eleven.','kill','Strangled on Andronikos\'s orders.','child','Son of Manuel I.'],
+['Andronikos I Komnenos','kom',[['%1183-09-15','1185-09-12']],'force','Manuel\'s exiled cousin; seized power as regent, then had the boy emperor killed.','kill','Lynched by the people of Constantinople.','cous','First cousin once removed of Alexios II.'],
+['Isaac II Angelos','ang',[['1185-09-12','1195-04-08'],['1203-07-19','%1204-01-27',CO('restored beside his son')]],'force','Proclaimed in Hagia Sophia by the crowd rising against Andronikos.','dep','Blinded and deposed by his brother in 1195; restored by the crusaders in 1203, deposed again and died.','cous','Distant cousin of Andronikos I, through Alexios I.'],
+['Alexios III Angelos','ang',[['1195-04-08','1203-07-17']],'force','Blinded and deposed his brother.','dep','Fled as the Fourth Crusade attacked; later captured and sent to a monastery.','sib','Brother of Isaac II.'],
+['Alexios IV Angelos','ang',[['1203-07-19','1204-01-27']],'force','Brought back by the Fourth Crusade with his blind father.','kill','Strangled in prison by Alexios V.','neph','Nephew of Alexios III.'],
+['Alexios V Doukas','sol',[['1204-01-28','1204-04-12']],'force','Courtier who led a revolt against the crusaders\' puppet.','kill','Fled as the crusaders took the city; captured and thrown from the Column of Theodosius.','inlaw','Son-in-law of Alexios III; no tie to Alexios IV.'],
+['Theodore I Laskaris','las',[['%1204-08-15','^1221-11-15']],'force','Son-in-law of Alexios III; organised resistance at Nicaea and was crowned in 1208.','nat','Died of illness.','none','No tie to Alexios V.'],
+['John III Vatatzes','las',[['^1221-12-15','1254-11-03']],'pick','Chosen heir and son-in-law of Theodore I, over his brothers.','nat','Died of epilepsy.','inlaw','Son-in-law of Theodore I.'],
+['Theodore II Laskaris','las',[['1254-11-03','1258-08-16']],'inh','Only son.','nat','Died of epilepsy.','child','Son of John III.'],
+['John IV Laskaris','las',[['1258-08-16','1259-01-01'],['1259-01-01','1261-12-25',CO('junior emperor under Michael VIII')]],'inh','Succeeded at seven.','dep','Blinded on Michael VIII\'s orders on his eleventh birthday; lived as a monk.','child','Son of Theodore II.'],
+['Michael VIII Palaiologos','pal',[['1259-01-01','1282-12-11']],'force','Regent who had himself crowned co-emperor and then senior; retook Constantinople in 1261.','nat','Died on campaign in Thrace.','none','No close tie to John IV; a descendant of Alexios III.'],
+['Andronikos II Palaiologos','pal',[['1272-11-08','1282-12-11',CO('co-emperor with his father')],['1282-12-11','1328-05-24']],'inh','Co-emperor from 1272.','dep','Deposed by his grandson after a civil war; became a monk.','child','Son of Michael VIII.'],
+['Michael IX Palaiologos','pal',[['1294-05-21','1320-10-12']],'inh','Co-emperor with his father.','nat','Died before his father, of grief, it was said, at his son Manuel\'s killing.','child','Son of Andronikos II.','c'],
+['Andronikos III Palaiologos','pal',[['1328-05-24','1341-06-15']],'force','Won a civil war against his grandfather.','nat','Died of illness.','grand','Grandson of Andronikos II.'],
+['John V Palaiologos','pal',[['1341-06-15','1347-02-08'],['1347-02-08','1354-12-10',CO('junior emperor under John VI')],['1354-12-10','1376-08-12'],['1379-07-01','1390-04-14'],['1390-09-17','1391-02-16']],'inh','Succeeded at nine; his reign was broken by John VI, by his son Andronikos IV and by his grandson John VII.','nat','Died of illness, after being made to pull down his new fortifications by the Ottoman sultan.','child','Son of Andronikos III.'],
+['John VI Kantakouzenos','kan',[['1341-10-26','1347-02-08',RV('proclaimed against the regency of Anna of Savoy')],['1347-02-08','1354-12-10']],'force','Regent who won a civil war against the boy John V\'s mother and became senior emperor.','abd','Forced to abdicate; became a monk and wrote a history of his times.','inlaw','Father-in-law of John V.'],
+['Matthew Kantakouzenos','kan',[['^1353-04-15','^1357-12-15']],'inh','Crowned co-emperor by his father.','abd','Gave up his claim after his capture.','child','Son of John VI.','c'],
+['Andronikos IV Palaiologos','pal',[['1376-08-12','1379-07-01']],'force','Rebelled with Ottoman and Genoese help and imprisoned his father.','dep','Driven out when his father escaped; later given an appanage at Selymbria.','child','Son of John V.'],
+['John VII Palaiologos','pal',[['1390-04-14','1390-09-17']],'force','Took Constantinople from his grandfather with Ottoman support.','dep','Driven out by his uncle Manuel II; later regent (1399–1403) and lord of Thessalonica.','grand','Grandson of John V.'],
+['Manuel II Palaiologos','pal',[['1373-09-25','1391-02-16',CO('co-emperor with his father')],['1391-02-16','1425-07-21']],'inh','Co-emperor from 1373; toured western Europe seeking help against the Ottomans.','nat','Died a monk after a stroke.','child','Son of John V.'],
+['John VIII Palaiologos','pal',[['1425-07-21','1448-10-31']],'inh','Eldest son; accepted union with the Western Church at Florence in 1439.','nat','Died childless.','child','Son of Manuel II.'],
+['Constantine XI Palaiologos','pal',[['1449-01-06','1453-05-29']],'inh','Brother, chosen with their mother\'s backing; proclaimed at Mystras.','battle','Died fighting as the Ottomans stormed Constantinople; his body was never identified.','sib','Brother of John VIII.']
+].map(r=>{const f=r[9]||'',o=r[10]||{};const all=/[kcw]/.test(f);return {n:r[0],h:r[1],s:r[2].map(([a,b,x])=>({a,b,x:Object.assign(all?{s:1,k:f.includes('k')?1:0}:{},x||{})})),a:r[3],an:r[4],e:r[5],en:r[6],r:r[7],rn:r[8],k:f.includes('k'),co:f.includes('c'),w:f.includes('w'),side:all,du:o.du}});
+
+const GAP=[['0337-05-22','0337-09-09','Interregnum','Constantine\'s sons rule without the title of Augustus'],['0378-08-09','0379-01-19','No emperor in the East','Gratian rules from the West'],['1204-04-12','%1204-08-15','Constantinople falls','the Fourth Crusade founds a Latin Empire; Roman rule goes on in exile at Nicaea']];
+
+const EV=[
+['9','Teutoburg Forest','three legions lost in Germany'],
+['64','Great Fire of Rome',''],
+['79','Vesuvius erupts','Pompeii buried'],
+['117','Greatest extent','Trajan reaches the Gulf'],
+['165','Antonine Plague',''],
+['212','Citizenship for all','free men of the empire'],
+['260','Valerian captured','Gaul and Palmyra break away'],
+['274','Empire reunited','by Aurelian'],
+['293','Tetrarchy','two Augusti, two Caesars'],
+['312','Milvian Bridge','Constantine takes Rome'],
+['330','Constantinople','the new capital'],
+['378','Adrianople','Goths kill Valens'],
+['395','Final division','East and West'],
+['410','Rome sacked','by Alaric\'s Goths'],
+['476','West ends','Romulus Augustulus deposed'],
+['537','Hagia Sophia','Justinian\'s church'],
+['636','Yarmuk','Syria lost to the Arabs'],
+['717','Siege of Constantinople','Arabs beaten off'],
+['800','Charlemagne','a rival emperor in the West'],
+['843','Icons restored','end of iconoclasm'],
+['1018','Bulgaria conquered','by Basil II'],
+['1054','Schism','Rome and Constantinople'],
+['1071','Manzikert','Anatolia opens to the Turks'],
+['1096','First Crusade',''],
+['1204','Fourth Crusade','Constantinople sacked'],
+['1261','Constantinople retaken','by Michael VIII'],
+['1354','Ottomans in Europe','Gallipoli taken'],
+['1453','Fall of Constantinople','29 May']
+];
+
+const PX=7,TOP=14;
+const cum=[0,31,59,90,120,151,181,212,243,273,304,334];
+const P=d=>{const m=d.match(/^([~^%]?)(-?\d+)-(\d+)-(\d+)$/);return {p:m[1],y:+m[2],m:+m[3],d:+m[4]}};
+const fy=d=>{const o=P(d);return o.y+(cum[o.m-1]+o.d-1)/365.25};
+const Y0=-30,Y1=1456;
+const utc=d=>{const o=P(d);const t=new Date(0);t.setUTCFullYear(o.y,o.m-1,o.d);t.setUTCHours(0,0,0,0);return t.getTime()};
+const YT=y=>y<=0?(1-y)+' BC':y<100?'AD '+y:''+y;
+const isMain=s=>!s.x.s;
+const mainSpans=m=>m.side?m.s:m.s.filter(isMain);
+const reignSpans=m=>m.side?m.s:m.s.filter(s=>!s.x.k);
+const days=m=>reignSpans(m).reduce((t,s)=>t+(utc(s.b)-utc(s.a))/864e5,0);
+const appx=m=>reignSpans(m).some(s=>/^[~^%]/.test(s.a)||/^[~^%]/.test(s.b));
+const fmt=d=>{const y=Math.floor(d/365.2425),mo=Math.floor((d-y*365.2425)/30.44);if(!y&&!mo)return Math.round(d)+(Math.round(d)==1?' day':' days');return[y?y+(y==1?' year':' years'):'',mo?mo+(mo==1?' month':' months'):''].filter(Boolean).join(' ')};
+const dsum=sp=>sp.reduce((t,s)=>t+(utc(s.b)-utc(s.a))/864e5,0);
+const ap=sp=>sp.some(s=>/^[~^%]/.test(s.a)||/^[~^%]/.test(s.b));
+const dur=m=>m.du||((ap(mainSpans(m))?'about ':'')+fmt(dsum(mainSpans(m))));
+const durAll=m=>(appx(m)?'about ':'')+fmt(days(m));
+const hasCo=m=>!m.side&&m.s.some(s=>s.x.s&&!s.x.k);
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fd=d=>{const o=P(d);const y=YT(o.y);return o.p=='~'?'c. '+y:o.p=='^'?MN[o.m-1]+' '+y:o.p=='%'?'c. '+MN[o.m-1]+' '+y:o.d+' '+MN[o.m-1]+' '+y};
+const y4=d=>{const o=P(d);return (o.p=='~'?'c. ':'')+(o.y<=0?(1-o.y)+' BC':''+o.y)};
+const yr=s=>{const a=y4(s.a),b=y4(s.b);if(a==b)return a;return a+'–'+b.replace(/^c\. /,(a.startsWith('c.')?'':'c. '))};
+const st={a:'all',e:'all',sel:-1};
+const ok=m=>(st.a=='all'||m.a==st.a)&&(st.e=='all'||m.e==st.e);
+const tag=m=>m.k?' · contested':m.w?' · western emperor':m.co?' · co-ruler':'';
+
+/* succession set */
+const core=M.filter(m=>!m.side).map(m=>({m,t:fy(m.s.find(isMain).a)})).sort((a,b)=>a.t-b.t).map(o=>o.m),succ=core.slice(1);
+const cnt=(set,f)=>set.filter(f).length;
+const nChild=cnt(succ,m=>m.r=='child'),nAd=cnt(succ,m=>m.r=='adopt'),nOut=cnt(succ,m=>['none','inlaw','spouse'].includes(m.r));
+const nKill=cnt(core,m=>m.e=='kill'),nBat=cnt(core,m=>m.e=='battle'),nDep=cnt(core,m=>m.e=='dep'),nSui=cnt(core,m=>m.e=='sui'),nAbd=cnt(core,m=>m.e=='abd');
+const words=n=>({2:'two',3:'three',4:'four',5:'five',6:'six',7:'seven',8:'eight',9:'nine',10:'ten',11:'eleven',12:'twelve'}[n]||n);
+const cap1=s=>s[0].toUpperCase()+s.slice(1);
+const pct=(a,b)=>Math.round(a/b*100)+'%';
+document.getElementById('find').textContent=`Power passed from parent to child in only ${nChild} of ${succ.length} successions from Augustus to Constantine XI, and to an adopted son in ${nAd} more. ${nOut} times it went to a man or woman with no blood tie to the last emperor.`;
+document.getElementById('hs').innerHTML=[[pct(nChild,succ.length),'of successions went from parent to child'],[nKill+' of '+core.length,'emperors were murdered or executed'],[nDep+nAbd,'were deposed, blinded, captured or made to abdicate'],[nBat+nSui,`died in battle (${nBat}) or by suicide (${nSui})`]].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
+document.getElementById('succ-n').textContent=`Over the ${succ.length} successions in the main column, from ${succ[0].n} to ${succ[succ.length-1].n}; co-rulers, rivals and western emperors after 395 left out. A return to the throne (Zeno, Justinian II, John V) is not counted again.`;
+
+/* overview strip */
+const ov=document.getElementById('ov');
+const segs=core.flatMap(m=>mainSpans(m).map(s=>[s.a,s.b,m.h])).concat(GAP.map(g=>[g[0],g[1],''])).sort((a,b)=>fy(a[0])-fy(b[0]));
+let cur=Y0,ovh='';
+segs.forEach(([a,b,h])=>{const fa=fy(a),fb=fy(b);if(fa>cur)ovh+=`<i style="width:${(fa-cur)/(Y1-Y0)*100}%;background:transparent"></i>`;if(fb>cur){ovh+=`<i style="width:${(fb-Math.max(fa,cur))/(Y1-Y0)*100}%;background:${h?H[h][1]:'transparent'}"></i>`;cur=fb}});
+ov.innerHTML=ovh;
+document.getElementById('ovx').innerHTML=[[-26,'27 BC'],[250,'250'],[500,'500'],[750,'750'],[1000,'1000'],[1250,'1250'],[1453,'1453']].map(([y,l])=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${l}</span>`).join('');
+ov.addEventListener('click',ev=>{const r=ov.getBoundingClientRect();const y=Y0+(ev.clientX-r.left)/r.width*(Y1-Y0);const rv=document.getElementById('river');window.scrollTo({top:rv.getBoundingClientRect().top+scrollY+Ym(y)-80,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+const used=new Set(M.map(m=>m.h));
+document.getElementById('keys').innerHTML=Object.entries(H).filter(([k])=>used.has(k)).map(([k,[n,c]])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')+'<span><i style="background:repeating-linear-gradient(45deg,#999 0 3px,transparent 3px 6px)"></i>Contested</span>';
+
+/* river: an elastic scale. Each year gets at least PX pixels; where reigns crowd together the scale stretches so every label sits beside its block. */
+const river=document.getElementById('river');
+let html='<svg id="lines"></svg>';
+const TK=[];for(let y=10;y<Y1;y+=10)TK.push([y,y%100?(y%50?'':y):y,y%100?0:1]);TK.push([1,'AD 1',1]);
+html+=TK.map(([y,l,c],n)=>`<div class="ck${c?' c':''}" data-t="${n}">${l}</div>`).join('');
+html+=EV.map(([y,t,d],i)=>`<div class="ev" data-e="${i}"><b>${y} ${t}</b>${d?'<br>'+d:''}</div>`).join('');
+// side lanes
+const sides=[];M.forEach((m,i)=>m.s.forEach((s,j)=>{if(s.x.s)sides.push({i,j,a:fy(s.a),b:Math.max(fy(s.b),fy(s.a)+.6)})}));
+sides.sort((p,q)=>p.a-q.a);const laneEnd=[];
+sides.forEach(o=>{let l=laneEnd.findIndex(e=>e<=o.a+1e-6);if(l<0){l=laneEnd.length;laneEnd.push(0)}laneEnd[l]=o.b;M[o.i].s[o.j].ln=l});
+document.documentElement.style.setProperty('--nl',laneEnd.length);
+const items=[],blks=[];
+M.forEach((m,i)=>m.s.forEach((s,j)=>{const id=`b${i}_${j}`,t=fy(s.a);
+ blks.push({id,a:t,b:fy(s.b)});
+ html+=`<button id="${id}" class="blk${s.x.s?' side':''}${s.x.k?' k':''}${m.w?' w':''}" data-i="${i}" style="background-color:${H[m.h][1]}${s.x.s?';--ln:'+s.ln:''}" aria-label="${m.n}, ${yr(s)}${s.x.l?', '+s.x.l:''}"></button>`;
+ const firstMain=m.side?0:m.s.findIndex(isMain);
+ if(s.x.s&&!m.side)items.push({i,j,id,t,side:1,sub:`${yr(s)} · ${s.x.l}`});
+ else if(j==firstMain)items.push({i,j,id,t,side:m.side?1:0,sub:m.side?`${m.s.map(yr).join(', ')}${tag(m)}`:`${mainSpans(m).map(yr).join(', ')} · ${dur(m)}<br>${m.rn.replace(/\.$/,'')}`});
+ else if(j>firstMain)items.push({i,j,id,t,side:m.side?1:0,sub:m.side?`again ${yr(s)}`:`Back on the throne ${yr(s)}`});
+}));
+GAP.forEach(([a,b,t,d],g)=>{const id='g'+g;blks.push({id,a:fy(a),b:fy(b)});html+=`<div id="${id}" class="blk int"></div>`;items.push({int:1,id,t:fy(a),tt:t,d:`${y4(a)}${y4(b)==y4(a)?'':'–'+y4(b)}${d?' · '+d:''}`})});
+items.sort((a,b)=>a.t-b.t||(a.side?1:0)-(b.side?1:0));
+html+=items.map((o,n)=>{if(o.int)return `<div class="lb int sd" data-n="${n}"><b>${o.tt}</b><small>${o.d}</small></div>`;
+ const m=M[o.i];
+ return `<button class="lb${m.k||m.s[o.j].x.k?' k':''}${o.side?' sd':''}${m.w?' w':''}" data-i="${o.i}" data-n="${n}"><b>${m.n}</b><small>${o.sub}</small></button>`}).join('');
+river.innerHTML=html;
+const lbs=[...river.querySelectorAll('.lb')];
+const evs=[...river.querySelectorAll('.ev')];
+const cks=[...river.querySelectorAll('.ck')];
+const svg=document.getElementById('lines');
+let KN=[[Y0,TOP]];
+const Ym=window.Ym_=t=>{let lo=0,hi=KN.length-1;if(t>=KN[hi][0])return KN[hi][1]+(t-KN[hi][0])*PX;if(t<=KN[0][0])return KN[0][1];while(hi-lo>1){const md=(lo+hi)>>1;if(KN[md][0]<=t)lo=md;else hi=md}const[t0,y0]=KN[lo],[t1,y1]=KN[hi];return y0+(t-t0)/(t1-t0)*(y1-y0)};
+
+function layout(){
+ const hs=lbs.map(l=>l.offsetHeight);
+ // knots: one per distinct start time; the gap after it must hold all labels starting then
+ KN=[[Y0,TOP]];let pt=Y0,py=TOP,need=0,n=0;
+ while(n<items.length){const t=items[n].t;let h=0;while(n<items.length&&items[n].t==t){h+=hs[n]+2;n++}
+  const y=Math.max(py+(t-pt)*PX,py+need);KN.push([t,y]);pt=t;py=y;need=h;}
+ // make sure the stretch after the last knot also holds its labels
+ const H1=Math.max(Ym(Y1),py+need)+40;
+ let last=-1e9;
+ lbs.forEach((l,k)=>{const o=items[l.dataset.n];const y=Math.max(Ym(o.t)-3,last+2);l.style.top=y+'px';last=y+hs[k]});
+ const HH=Math.max(H1,last+20);river.style.height=HH+'px';
+ blks.forEach(o=>{const e=document.getElementById(o.id);const y0=Ym(o.a);e.style.top=y0+'px';e.style.height=Math.max(3,Ym(o.b)-y0)+'px'});
+ cks.forEach(c=>{c.style.top=Ym(TK[c.dataset.t][0])+'px'});
+ let le=-1e9;
+ evs.forEach(e=>{const base=Ym(+EV[e.dataset.e][0])-3;const y=Math.max(base,le+6);e.style.top=y+'px';le=y+e.offsetHeight});
+ const W=river.clientWidth;svg.setAttribute('width',W);svg.setAttribute('height',HH);svg.setAttribute('viewBox',`0 0 ${W} ${HH}`);
+ const lx=lbs[0]?lbs[0].offsetLeft:0;
+ const blkL=river.querySelector('.blk:not(.side)').offsetLeft;
+ svg.innerHTML=lbs.map(l=>{const o=items[l.dataset.n];const b=document.getElementById(o.id);const x1=b.offsetLeft+b.offsetWidth;const y1=b.offsetTop+Math.min(b.offsetHeight/2,8);const y2=l.offsetTop+11;return `<path d="M${x1} ${y1} L${lx-4} ${y2} L${lx} ${y2}" fill="none" stroke="var(--mute)" stroke-width="1" opacity="${l.classList.contains('w')?.25:.55}"/>`}).join('')+
+ evs.map(e=>{const y=Ym(+EV[e.dataset.e][0]);const ye=e.offsetTop+10;const x0=e.offsetLeft+e.offsetWidth+3;return e.offsetWidth?`<path d="M${x0} ${ye} L${blkL-8} ${y}" fill="none" stroke="var(--gold)" stroke-width="1.5"/><circle cx="${blkL-8}" cy="${y}" r="3" fill="var(--gold)"/>`:''}).join('');
+}
+let rw=0;const ro=new ResizeObserver(()=>{if(river.clientWidth!=rw){rw=river.clientWidth;layout()}});ro.observe(river);
+(document.fonts?document.fonts.ready:Promise.resolve()).then(layout);
+
+/* filters */
+const mkChips=(id,obj,key)=>{const el=document.getElementById(id);el.insertAdjacentHTML('beforeend',[['all','All'],...Object.entries(obj)].map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k=='all'}">${l}</button>`).join(''));el.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;st[key]=b.dataset.k;el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));paint()})};
+mkChips('f-acc',A,'a');mkChips('f-end',E,'e');
+function paint(){river.querySelectorAll('[data-i]').forEach(b=>{const i=+b.dataset.i;b.classList.toggle('dim',!ok(M[i]));b.classList.toggle('sel',i==st.sel)})}
+
+/* panel */
+const panel=document.getElementById('panel');
+function show(i,open){
+ st.sel=i;const m=M[i];
+ document.getElementById('p-n').textContent=m.n;
+ const main=mainSpans(m).map(s=>fd(s.a)+(s.b==s.a?'':' to '+fd(s.b))).join(';<br>');
+ const extra=m.side?'':m.s.filter(s=>s.x.s).map(s=>`<br><small>${cap1(s.x.l)}: ${fd(s.a)} to ${fd(s.b)}</small>`).join('');
+ document.getElementById('p-m').innerHTML=`<i class="sw" style="background:${H[m.h][1]}"></i>${H[m.h][0]}${['sol','civ','brk','wst','mm'].includes(m.h)?'':' dynasty'}${tag(m)}<br>`+main+(hasCo(m)?`<br><b>${dur(m)}</b> as sole or senior emperor; ${durAll(m)} counting co-rule`:`<br><b>${dur(m)}</b> as emperor`)+extra;
+ document.getElementById('p-r').textContent=m.rn;
+ document.getElementById('p-a').innerHTML=`<span class="tag">${A[m.a]}</span>`+m.an;
+ document.getElementById('p-e').innerHTML=`<span class="tag">${E[m.e]}</span>`+m.en;
+ if(open)panel.classList.add('on');
+ paint();
+}
+river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)show(+b.dataset.i,true)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+document.getElementById('q').addEventListener('keydown',ev=>{if(ev.key!='Enter')return;const q=fold(ev.target.value.trim());if(!q)return;let i=M.findIndex(m=>fold(m.n)==q);if(i<0)i=M.findIndex(m=>fold(m.n).includes(q));if(i<0)return;show(i,true);const l=river.querySelector(`.lb[data-i="${i}"]`);l.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});l.focus({preventScroll:true})});
+
+/* stats */
+const bars=(obj,key,hi,set)=>{const c=Object.keys(obj).map(k=>[k,set.filter(m=>m[key]==k).length]).filter(x=>x[1]);const mx=Math.max(...c.map(x=>x[1]));return c.map(([k,n])=>`<div class="br"><span>${obj[k]}</span><i class="${hi.includes(k)?'hi':''}" style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('')};
+document.getElementById('b-rel').innerHTML=bars(R,'r',['adopt','none','inlaw','spouse'],succ);
+document.getElementById('b-acc').innerHTML=bars(A,'a',['adopt','force'],core);
+document.getElementById('b-end').innerHTML=bars(E,'e',['kill','battle','dep','abd','sui'],core);
+document.getElementById('s1').textContent=nChild+' of '+succ.length;
+document.getElementById('s1t').textContent=`successions went from parent to child. ${cap1(words(nAd))} more went to an adopted son, and ${nOut} to a man or woman with no blood tie to the last emperor.`;
+const nForce=cnt(core,m=>m.a=='force');
+document.getElementById('s2').textContent=nForce+' of '+core.length;
+document.getElementById('s2t').textContent='emperors took power by force: proclaimed by the troops, by a palace coup or by winning a civil war.';
+const lost=nKill+nBat+nDep+nAbd+nSui;
+document.getElementById('s3').textContent=lost+' of '+core.length;
+document.getElementById('s3t').textContent=`lost the throne, or their lives, by murder or execution (${nKill}), battle (${nBat}), deposition (${nDep}), abdication (${nAbd}) or suicide (${nSui}).`;
+document.getElementById('evl').innerHTML=EV.map(([y,t,d])=>`<li><b>${y}</b> ${t}${d?': '+d:''}</li>`).join('');
+
+if(matchMedia('(min-width:1000px)').matches)show(M.findIndex(m=>m.n=='Augustus'),false);
+}
+</script>
+</body>
+</html>
