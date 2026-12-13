@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bourbons, branch by branch</title>
+<meta name="description" content="A true-to-scale timeline of the House of Bourbon from 1272 to today: the dukes of Bourbon, La Marche, Vendôme and Navarre, Montpensier, the kings of France, Condé, Conti, Orléans, Spain, the Carlists, the Two Sicilies, Parma and Luxembourg, with the line of descent of Felipe VI drawn across the branches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131113);--ink:light-dark(#1a1517,#f2eded);--mute:light-dark(#625a5c,#b2a9ab);--line:light-dark(#e6e1e2,#2f2829);--soft:light-dark(#f6f3f3,#1d191a);--head:light-dark(#1b1714,#0c0a09);--gold:light-dark(#a87604,#e5b53c);--crown:light-dark(#c89b10,#e5b53c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Site"><a href="https://juanjuanvalencia-commits.github.io/">← All timelines</a><span class="langs" aria-label="Language"><b aria-current="true" lang="en">EN</b></span></nav>
+
+<style>
+header{background:var(--head);color:#fff;border-bottom:6px solid #e5b53c}
+header h1{font-size:clamp(34px,5vw,52px)}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35;max-width:62ch;margin:12px 0 0}
+header .src{font-size:15px;opacity:.88;max-width:75ch}
+#hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px 24px;margin-top:20px;max-width:940px}
+#hs div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px}
+#hs b{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05;color:#f0c64a}
+#hs span{font-size:15px;opacity:.92}
+#ov{position:relative;margin-top:22px;background:rgba(255,255,255,.07);border-radius:4px}
+#ov i{position:absolute;height:7px;border-radius:2px}
+#ov u{position:absolute;top:0;bottom:0;border-left:2px solid #fff;opacity:.9}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%);white-space:nowrap}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<style>
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+#keys span{white-space:nowrap}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#keys .th{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink);margin-right:5px;vertical-align:3px}
+#keys .kc{display:inline-block;width:5px;height:14px;background:var(--crown);margin-right:5px;vertical-align:-2px}
+#keys .kj{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--crown);color:#1a1517;font-size:11px;font-weight:700;margin-right:5px}
+#keys .hz{background:repeating-linear-gradient(45deg,var(--mute) 0 3px,transparent 3px 6px)!important}
+.scl{margin-top:8px;font-size:14px;color:var(--mute)}
+</style>
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 340px}}
+.river{position:relative;overflow-x:clip}
+.river svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.yr{position:absolute;left:0;font-size:12px;color:var(--mute);line-height:1;transform:translateY(-50%)}
+.yr.c{font-weight:700;color:var(--ink);font-size:13px}
+.gl{position:absolute;right:0;border-top:1px solid var(--line)}
+.gl.c{border-top:1px dashed color-mix(in srgb,var(--mute) 45%,transparent)}
+.blk{position:absolute;border:0;padding:0;border-radius:2px;cursor:pointer;min-height:3px;box-shadow:0 -2px 0 var(--bg)}
+.blk.hz{background-image:repeating-linear-gradient(45deg,transparent 0 3px,var(--bg) 3px 6px)!important;opacity:.8}
+.lb{position:absolute;line-height:1.2;padding:1px 3px;border-radius:3px;background:var(--bg)}
+.lb .nm{font-size:15px;font-weight:700;border:0;background:none;padding:0;cursor:pointer;text-align:left;line-height:1.2}
+.lb small{display:block;font-size:13px;color:var(--mute)}.nw{white-space:nowrap}
+@media(max-width:379px){.wrap{padding-inline:10px}.lb small{font-size:10px!important}.lb .nm{font-size:11.5px!important}.lb.sq .nm{font-size:10px!important;letter-spacing:-.3px}.lb.tag.sq{font-size:9px}}
+.lb.tag{hyphens:auto;font:700 12px/1.2 "Source Sans 3",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);border-left:4px solid;padding:2px 4px;background:var(--soft)}
+.lb.tag small{text-transform:none;letter-spacing:0;font-weight:600}
+.lb:hover{background:var(--soft)}
+.nm.sel{outline:2px solid var(--gold);border-radius:3px}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2}
+.cr{position:absolute;width:5px;background:var(--crown);border-radius:1px}
+.cr.r{background:repeating-linear-gradient(0deg,var(--crown) 0 4px,transparent 4px 7px)}
+.cr.a{background:color-mix(in srgb,var(--crown) 55%,var(--mute))}
+.jm{position:absolute;width:20px;height:20px;border-radius:50%;background:var(--crown);color:#1a1517;border:2px solid var(--bg);font:700 11px/16px system-ui,sans-serif;text-align:center;padding:0;cursor:pointer;z-index:3;transform:translateY(-50%)}
+.jm::before{content:"";position:absolute;inset:-12px}
+.jm.sel{outline:3px solid var(--ink)}
+.ev{position:absolute;left:0;text-align:right;font-size:14px;line-height:1.25;color:var(--mute)}
+.ev b{color:var(--ink);font-weight:700}
+.ev.j b{color:var(--gold)}
+@media(max-width:599px){.lb{padding:1px 2px}.lb .nm{font-size:13px}.lb small{font-size:11.5px}.lb.tag{font-size:10.5px;letter-spacing:0;border-left-width:3px;text-transform:none}.lb.sq .nm{font-size:11px;letter-spacing:-.2px}.lb.tag.sq{font-size:9.5px}.yr{font-size:11px}.yr.c{font-size:12px}}
+</style>
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--crown);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(26px,3.2vw,34px)}
+#p-m{margin:8px 0 10px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag2{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin:0 6px 4px 0}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<style>
+#jumps{background:var(--soft)}
+#jl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 36px}
+#jl li{display:grid;grid-template-columns:30px 1fr;gap:10px}
+#jl .n{width:26px;height:26px;border-radius:50%;background:var(--crown);color:#1a1517;font:700 13px/26px system-ui,sans-serif;text-align:center}
+#jl b{display:block}
+#anc{columns:2 300px;padding-left:20px}
+#anc li{margin-bottom:3px;break-inside:avoid}
+</style>
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+</style>
+<header class="band"><div class="in">
+<h1>The Bourbons, branch by branch</h1>
+<p id="find">The Bourbons began as the youngest son of a saint-king marrying an heiress, and ended up on more thrones than any other house. The crowns kept jumping sideways: eleven times an inheritance passed to another branch, and the King of Spain today descends, at eight forks, from a younger son.</p>
+<div id="hs"></div>
+<p class="src">Each column is a branch of the house, drawn to one true scale: equal years are equal lengths, from the marriage of Robert of Clermont and Beatrice of Bourbon in 1272 to today. The French branches come first; the Spanish and Italian branches, which begin in 1700, follow on the same scale. The dark thread follows the line of descent of Felipe VI of Spain and shows where it jumps between branches. Click or tap a ruler for details.</p>
+<div id="ov" role="img" aria-label="Overview of the branches from 1272 to today"></div>
+<div id="ovx" aria-hidden="true"></div>
+</div></header>
+
+<section class="band" style="padding-bottom:10px"><div class="in">
+<div id="keys"></div>
+<p class="scl" id="scl"></p>
+</div></section>
+
+<style>
+.sech{font-size:clamp(22px,2.6vw,28px);margin:6px 0 4px}
+.secp{margin:0 0 14px;color:var(--mute);max-width:75ch;font-size:15px}
+.cont{position:absolute;font:700 12px/1.2 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--bg);padding:1px 3px;border-radius:3px;white-space:nowrap}
+</style>
+<div class="wrap">
+<div>
+<h2 class="sech" id="sa">France: from Bourbon to the kings</h2>
+<p class="secp">Bourbon, La Marche, Vendôme and Navarre, Montpensier, the kings of France, Condé, Conti and Orléans, 1272 to today.</p>
+<div class="river" id="rA" aria-label="French branches of the House of Bourbon, earliest at the top"></div>
+<h2 class="sech" id="sb" style="margin-top:36px">Spain and Italy: from 1700</h2>
+<p class="secp">Spain, the Carlist claimants, Naples and the Two Sicilies, Parma, and Luxembourg, 1700 to today, on the same scale.</p>
+<div class="river" id="rB" aria-label="Spanish and Italian branches of the House of Bourbon, earliest at the top"></div>
+</div>
+
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Close">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl id="p-d"></dl>
+</aside>
+</div>
+
+<section class="band" id="jumps"><div class="in">
+<h2>Where the inheritance jumped</h2>
+<p style="margin-top:0;color:var(--mute);max-width:75ch">Each time a line died out, was deposed or stepped aside, its lands, crown or claim went sideways to another branch. These are the moments marked with numbers on the timeline.</p>
+<ol id="jl"></ol>
+<h3 style="font-size:22px;margin:34px 0 8px">The thread: from Robert of Clermont to Felipe VI</h3>
+<p style="margin-top:0;max-width:75ch">The dark thread is the line of descent of Felipe VI, King of Spain since 2014, father to son all the way. It follows each ancestor from his predecessor's death, so it sits in whichever branch that ancestor belonged to. The Grand Dauphin never reigned, so it runs beside Louis XIV until Philip of Anjou leaves for Spain in 1700; Francisco de Paula and Juan, Count of Barcelona, never reigned either, so there it runs beside the kings. It passes through a younger son eight times (marked ◆), and through Isabella II as well as her husband.</p>
+<ol id="anc"></ol>
+</div></section>
+
+<section class="band" id="notes"><div class="in">
+<h2>What it shows and leaves out</h2>
+<h3>The scale</h3>
+<p>Time runs down the page at one fixed rate, the same for every century and in both parts: <span id="ppy"></span> The French part covers 1272 to today and the Spanish and Italian part 1700 to today; a year in one is exactly as long as a year in the other.</p>
+<h3>Columns and branches</h3>
+<p>The columns are places on the page, not dynasties: when a branch dies out, its column is reused by a later one, and each branch is named where it starts. The house is split into two parts because from 1748 to 1814 seven branches were alive at once, too many to read side by side on a phone. Each bar is the head of that branch, not every member. Smaller lines are left out, among them Carency, La Roche-sur-Yon, Soissons, Bourbon-Busset, the Spanish infantes' lines (Seville, Montpensier), Orléans-Braganza and the Bourbon-Two Sicilies lines in Spain.</p>
+<h3>The gold strip</h3>
+<p>In the French part the narrow strip beside the years marks a Bourbon on the throne of France: King of France 1589–1792 and 1814–30 (the gap in 1815 is Napoleon's Hundred Days), and Louis-Philippe as King of the French 1830–48. The paler strip before 1589 is Navarre, held by Antoine through his wife Jeanne d'Albret from 1555 and by Henri from 1572. In the Spanish part it marks a Bourbon King or Queen of Spain; the gaps are Joseph Bonaparte (1808–13), Amadeo of Savoy and the First Republic (1868–74), and the Second Republic and Franco (1931–75).</p>
+<h3>Dates</h3>
+<p>Bars run from when someone became head of a branch to their death, abdication or deposition; the details give other dates. Striped bars are claims or exile: kings without a kingdom, Carlist and Legitimist claimants, and the heads of the Two Sicilies and Parma lines after 1861. The Two Sicilies headship has been disputed since 1960 between the Castro and Calabria lines, so it is drawn as one striped bar. Louis I of Condé is dated from 1557, the first record of his title.</p>
+<h3>Sources and how far to trust them</h3>
+<p>Wikipedia* articles on the dukes of Bourbon, the counts of La Marche and of Vendôme, Bourbon-Montpensier, the princes of Condé and of Conti, the House of Orléans, the Legitimists, Carlism, the House of Bourbon-Anjou, the House of Bourbon-Two Sicilies, the House of Bourbon-Parma and the individual rulers; the Luxembourg government for the accession of Grand Duke Guillaume (3 October 2025). *Crowd-edited; checked December 2026. Where sources differ (the Grand Condé's death, 11 November or 11 December 1686; the last Prince of Condé's, 27 or 30 August 1830; Louis I of Bourbon's, 1341 old style or 1342), the timeline uses the more common date. The descriptions of how each ruler took and lost power are Claude's summaries.</p>
+</div></section>
+<script>
+{
+const C=(l,d)=>`light-dark(${l},${d})`;
+const NOW=new Date().getFullYear()+new Date().getMonth()/12;
+// Branches: id: [name, colour, section, column, from, to, note]
+const B={
+ bou:["Lords and dukes of Bourbon",C("#6a4ce2","#9887ef"),"A",0,1272,1527,"The senior line: Robert of Clermont, youngest son of Saint Louis, and Beatrice, heiress of Bourbon; dukes from 1327. The duchy was confiscated by Francis I in 1523."],
+ mar:["La Marche",C("#8f8a86","#8f8a86"),"A",1,1342,1438,"The younger line of the first duke's son James, Count of La Marche (from 1342). It passed by marriage to the Armagnacs after 1438."],
+ ven:["Vendôme, and Navarre from 1555",C("#008a17","#0aac23"),"A",2,1393,1589,"Louis, younger son of John I of La Marche, inherited Vendôme from his mother Catherine (1393). Dukes of Vendôme from 1514; kings of Navarre through Jeanne d'Albret from 1555; heads of the whole house from 1527."],
+ mo1:["Montpensier",C("#00b894","#00a888"),"A",3,1428,1505,"Louis, younger son of John I, Duke of Bourbon, Count of Montpensier from 1428. His great-grandson Charles married the Bourbon heiress Suzanne."],
+ mo2:["Montpensier (dukes)",C("#00b894","#00a888"),"A",3,1539,1627,"Montpensier, made a duchy in 1539 for Louise, sister of the Constable, and her husband's Vendôme line (La Roche-sur-Yon). Its heiress married Gaston d'Orléans."],
+ con:["Condé",C("#f47230","#e76624"),"A",0,1557,1830,"Louis, youngest son of Charles, Duke of Vendôme, and his line: Protestant leaders in the Wars of Religion, then princes of the blood."],
+ cti:["Conti",C("#a1887f","#a1887f"),"A",1,1629,1814,"A cadet line of Condé, from Armand, younger son of Henri II of Condé."],
+ fra:["Kings of France",C("#257de0","#338ced"),"A",2,1589,1883,"Henri of Navarre's line on the French throne from 1589; after 1830 kings in exile, the Legitimist line, until Henri, Count of Chambord died in 1883."],
+ anj:["Legitimist claimants (Anjou)",C("#257de0","#338ced"),"A",2,1941,NOW,"Alfonso XIII's second son Jaime and his line, claiming France as the senior Bourbons since 1941; Louis Alphonse, 'Duke of Anjou', since 1989."],
+ orl:["Orléans",C("#f2a600","#d28e05"),"A",3,1660,NOW,"Philippe, younger son of Louis XIII, Duke of Orléans from 1660, and his line: King of the French 1830–48, and Orléanist claimants since."],
+ spa:["Spain",C("#ec4647","#eb6263"),"B",0,1700,NOW,"Philip of Anjou, grandson of Louis XIV, King of Spain under Charles II's will (1700), and his line to Felipe VI."],
+ car:["Carlist claimants",C("#8a1c2b","#c0485a"),"B",1,1833,1936,"Carlos, brother of Ferdinand VII, and his line, who rejected Isabella II's succession and fought three Carlist Wars. From 1883 they also held the Legitimist claim to France."],
+ lux:["Luxembourg",C("#1d8fb3","#45b5da"),"B",1,1964,NOW,"Grand dukes since 1964, Bourbon-Parma in the male line through Prince Felix, husband of Grand Duchess Charlotte (married 1919)."],
+ nap:["Naples, then the Two Sicilies",C("#ee7fac","#e24d8b"),"B",2,1734,NOW,"Naples and Sicily, taken by Philip V's son Charles in 1734; from 1759 the line of his third son Ferdinand; the Kingdom of the Two Sicilies 1816–61."],
+ par:["Parma (Etruria, Lucca)",C("#6b7d1f","#9fb84a"),"B",3,1731,NOW,"Charles held Parma, his mother's Farnese inheritance, 1731–35; Philip, his brother, got it in 1748. His line also ruled Etruria (1801–07) and Lucca (1817–47)."]
+};
+// Rulers. s: spans [from,to,branch,{h:hatched}], n name, sn short name, t titles, a how it came to them, e how it ended, k crowns, y display years, an: ancestor of Felipe VI, ys: younger son
+const R=[
+ {n:"Robert of Clermont",sn:"Robert",s:[[1272,1317.1,"bou"]],y:"1272–1317",an:1,ys:1,t:"Count of Clermont; lord of Bourbon in his wife's right. Left an invalid by head wounds in his first joust (1279).",a:"Sixth and youngest son of Louis IX (Saint Louis). Married Beatrice of Burgundy, heiress of Bourbon, in 1272.",e:"Died 7 February 1317."},
+ {n:"Louis I",s:[[1317.1,1342.06,"bou"]],an:1,t:"Lord of Bourbon from his mother's death (1310), Count of Clermont 1317; created first Duke of Bourbon in 1327.",a:"Elder son of Robert and Beatrice.",e:"Died 22 January 1342 (1341 in the old reckoning)."},
+ {n:"Peter I",s:[[1342.06,1356.72,"bou"]],t:"Duke of Bourbon.",a:"Elder son of Louis I.",e:"Killed at the battle of Poitiers, 19 September 1356."},
+ {n:"Louis II the Good",sn:"Louis II",s:[[1356.72,1410.63,"bou"]],t:"Duke of Bourbon; a hostage in England 1360–66.",a:"Son of Peter I.",e:"Died 19 August 1410."},
+ {n:"John I",s:[[1410.63,1434.1,"bou"]],t:"Duke of Bourbon. Captured at Agincourt (1415) and never ransomed.",a:"Son of Louis II.",e:"Died a prisoner in London, 1434."},
+ {n:"Charles I",s:[[1434.1,1456.92,"bou"]],t:"Duke of Bourbon.",a:"Elder son of John I.",e:"Died 4 December 1456."},
+ {n:"John II",s:[[1456.92,1488.25,"bou"]],t:"Duke of Bourbon; Constable of France.",a:"Son of Charles I.",e:"Died 1 April 1488 without a legitimate son. His brother Cardinal Charles II was duke for a few months of 1488 and gave way to their brother Peter."},
+ {n:"Peter II",s:[[1488.4,1503.78,"bou"]],t:"Duke of Bourbon. With his wife Anne of France, regent for her brother Charles VIII (1483–91).",a:"Younger brother of John II and of Cardinal Charles II.",e:"Died 10 October 1503, leaving only a daughter."},
+ {n:"Suzanne",s:[[1503.78,1505.3,"bou"]],y:"1503–1521",t:"Duchess of Bourbon; ruled jointly with her husband Charles of Montpensier from their marriage in 1505.",a:"Only daughter of Peter II.",e:"Died 28 April 1521, childless. Louise of Savoy, the king's mother, then claimed her lands."},
+ {n:"Charles III, the Constable",sn:"Charles III",s:[[1501.6,1505.3,"mo1"],[1505.3,1523.7,"bou"],[1523.7,1527.35,"bou",{h:1}]],y:"1501–1527",t:"Count of Montpensier 1501; Duke of Bourbon by marriage to Suzanne (1505); Constable of France 1515.",a:"Younger son of Gilbert of Montpensier; heir of Montpensier when his brother Louis II died.",e:"Stripped of his lands for plotting with Charles V and Henry VIII (1523); fought for the emperor; killed at the sack of Rome, 6 May 1527. The striped years are his exile."},
+ {n:"James I",s:[[1342.06,1362.26,"mar"]],an:1,ys:1,t:"Count of La Marche; Constable of France.",a:"Younger son of Louis I, Duke of Bourbon.",e:"Mortally wounded at Brignais, fighting the Free Companies, April 1362; his son Peter died of wounds from the same battle."},
+ {n:"John I",ix:"John I of La Marche",s:[[1362.3,1393.44,"mar"]],an:1,t:"Count of La Marche; by marriage (1364) to Catherine, Count of Vendôme from 1372.",a:"Younger son of James I; heir after his brother Peter died in 1362.",e:"Died 11 June 1393."},
+ {n:"James II",s:[[1393.44,1438.73,"mar"]],t:"Count of La Marche; husband of Joanna II of Naples and King of Naples in name (1415–19).",a:"Elder son of John I of La Marche.",e:"Became a Franciscan; died 24 September 1438. La Marche passed through his daughter Eleanor to the Armagnacs."},
+ {n:"Louis",ix:"Louis of Vendôme",s:[[1393.44,1446.97,"ven"]],an:1,ys:1,t:"Count of Vendôme from 1393, with his mother Catherine until her death in 1403. Captured at Agincourt.",a:"Younger son of John I of La Marche and Catherine of Vendôme.",e:"Died at Tours, 21 December 1446."},
+ {n:"Jean VIII",s:[[1446.97,1477.02,"ven"]],an:1,t:"Count of Vendôme.",a:"Son of Louis.",e:"Died 6 January 1477."},
+ {n:"François",s:[[1477.02,1495.83,"ven"]],an:1,t:"Count of Vendôme, under a regency until 1484. Married Marie of Luxembourg-Saint-Pol, an heiress.",a:"Son of Jean VIII.",e:"Died 30 October 1495."},
+ {n:"Charles",ix:"Charles of Vendôme",s:[[1495.83,1537.23,"ven"]],an:1,t:"Count, from 1514 Duke of Vendôme; head of the house of Bourbon after the Constable's fall.",a:"Son of François.",e:"Died 25 March 1537."},
+ {n:"Antoine",s:[[1537.23,1562.88,"ven"]],an:1,k:"King of Navarre (by marriage) 1555–62",t:"Duke of Vendôme; King of Navarre from 1555 through his wife Jeanne d'Albret.",a:"Eldest surviving son of Charles of Vendôme.",e:"Mortally wounded at the siege of Rouen; died 17 November 1562."},
+ {n:"Henri IV",s:[[1562.88,1589.58,"ven"],[1589.58,1610.37,"fra"]],an:1,k:"King of Navarre 1572–1610; King of France 1589–1610",t:"Duke of Vendôme 1562; King of Navarre on his mother's death (1572); King of France in 1589. Became a Catholic (1593), ended the Wars of Religion with the Edict of Nantes (1598).",a:"Son of Antoine and Jeanne d'Albret. Henri III, the last Valois, recognised him as heir: a cousin in the 21st degree.",e:"Stabbed by Ravaillac in Paris, 14 May 1610."},
+ {n:"Louise",ix:"Louise of Montpensier",s:[[1539,1561.5,"mo2"]],t:"Duchess of Montpensier, the county raised to a duchy for her in 1539.",a:"Sister of the Constable; widow of Louis of Bourbon, Prince of La Roche-sur-Yon, of the Vendôme line.",e:"Died 1561."},
+ {n:"Louis III",ix:"Louis III of Montpensier",s:[[1561.5,1582.73,"mo2"]],t:"Duke of Montpensier; a Catholic commander in the Wars of Religion.",a:"Son of Louise.",e:"Died 23 September 1582."},
+ {n:"François",ix:"François of Montpensier",s:[[1582.73,1592.45,"mo2"]],t:"Duke of Montpensier.",a:"Son of Louis III.",e:"Died 1592."},
+ {n:"Henri",ix:"Henri of Montpensier",s:[[1592.45,1608.16,"mo2"]],t:"Duke of Montpensier.",a:"Son of François.",e:"Died 27 February 1608, leaving one daughter."},
+ {n:"Marie",ix:"Marie of Montpensier",s:[[1608.16,1627.42,"mo2"]],t:"Duchess of Montpensier, the richest heiress in France.",a:"Only child of Henri.",e:"Married Gaston d'Orléans (1626); died after giving birth to La Grande Mademoiselle, June 1627."},
+ {n:"Louis I",ix:"Louis I of Montpensier",s:[[1428,1486.4,"mo1"]],t:"Count of Montpensier and Dauphin of Auvergne.",a:"Younger son of John I, Duke of Bourbon.",e:"Died in May 1486."},
+ {n:"Gilbert",s:[[1486.4,1496.8,"mo1"]],t:"Count of Montpensier; Charles VIII's viceroy of Naples.",a:"Son of Louis I of Montpensier.",e:"Died at Pozzuoli in 1496, after the French lost Naples."},
+ {n:"Louis II",ix:"Louis II of Montpensier",s:[[1496.8,1501.6,"mo1"]],t:"Count of Montpensier.",a:"Elder son of Gilbert.",e:"Died in Naples in 1501, unmarried."},
+ {n:"Louis I of Condé",sn:"Louis I",s:[[1557,1569.2,"con"]],t:"Prince of Condé (title recorded from 1557); leader of the Protestant Huguenots.",a:"Youngest son of Charles of Vendôme.",e:"Killed after the battle of Jarnac, 13 March 1569."},
+ {n:"Henri I",ix:"Henri I of Condé",s:[[1569.2,1588.18,"con"]],t:"Prince of Condé; Huguenot commander.",a:"Son of Louis I.",e:"Died 5 March 1588, perhaps poisoned."},
+ {n:"Henri II",ix:"Henri II of Condé",s:[[1588.67,1646.98,"con"]],t:"Prince of Condé, raised a Catholic; heir presumptive to Henri IV until 1601.",a:"Son of Henri I, born six months after his death.",e:"Died 26 December 1646."},
+ {n:"Louis II, the Grand Condé",sn:"Grand Condé",s:[[1646.98,1686.94,"con"]],t:"Prince of Condé; victor of Rocroi (1643), rebel in the Fronde, then Louis XIV's general.",a:"Elder son of Henri II.",e:"Died at Fontainebleau, December 1686."},
+ {n:"Henri Jules",s:[[1686.94,1709.25,"con"]],t:"Prince of Condé.",a:"Son of the Grand Condé.",e:"Died 1 April 1709."},
+ {n:"Louis III",ix:"Louis III of Condé",s:[[1709.25,1710.17,"con"]],t:"Prince of Condé.",a:"Son of Henri Jules.",e:"Died 4 March 1710."},
+ {n:"Louis Henri",s:[[1710.17,1740.07,"con"]],t:"Prince of Condé; chief minister of Louis XV (1723–26).",a:"Son of Louis III.",e:"Died 27 January 1740."},
+ {n:"Louis Joseph",s:[[1740.07,1818.36,"con"]],t:"Prince of Condé; in the Revolution led the émigré 'Army of Condé' (1792–1801).",a:"Son of Louis Henri.",e:"Died 13 May 1818. His grandson the Duke of Enghien had been shot on Napoleon's orders in 1804."},
+ {n:"Louis Henri Joseph",sn:"Louis Henri II",s:[[1818.36,1830.65,"con"]],t:"Prince of Condé, the last.",a:"Son of Louis Joseph; father of the Duke of Enghien.",e:"Found hanged at Saint-Leu, August 1830, a few weeks after the July Revolution. The Condé line ended."},
+ {n:"Armand",s:[[1629.78,1666.13,"cti"]],t:"Prince of Conti; a leader of the Fronde, later governor of Languedoc.",a:"Younger son of Henri II of Condé; brother of the Grand Condé.",e:"Died 21 February 1666."},
+ {n:"Louis Armand I",s:[[1666.13,1685.85,"cti"]],t:"Prince of Conti; married a daughter of Louis XIV.",a:"Elder son of Armand.",e:"Died of smallpox, November 1685, childless."},
+ {n:"François Louis",s:[[1685.85,1709.15,"cti"]],t:"Prince of Conti, 'the Great Conti'; elected King of Poland in 1697 but lost the throne to Augustus of Saxony.",a:"Younger brother of Louis Armand I.",e:"Died 22 February 1709."},
+ {n:"Louis Armand II",s:[[1709.15,1727.37,"cti"]],t:"Prince of Conti.",a:"Son of François Louis.",e:"Died 4 May 1727."},
+ {n:"Louis François",s:[[1727.37,1776.6,"cti"]],t:"Prince of Conti; general, and head of Louis XV's secret diplomacy.",a:"Son of Louis Armand II.",e:"Died 2 August 1776."},
+ {n:"Louis François Joseph",sn:"L. François Joseph",s:[[1776.6,1814.2,"cti"]],t:"Prince of Conti; imprisoned and exiled in the Revolution.",a:"Son of Louis François.",e:"Died in Barcelona, 13 March 1814, with no legitimate children. The Conti line ended."},
+ {n:"Louis XIII",s:[[1610.37,1643.37,"fra"]],an:1,t:"King of France and of Navarre, under the regency of his mother Marie de' Medici to 1614; Richelieu his chief minister from 1624.",a:"Elder son of Henri IV.",e:"Died 14 May 1643."},
+ {n:"Louis XIV",s:[[1643.37,1715.67,"fra"]],an:1,t:"King of France and of Navarre for 72 years, the longest reign in European history; Versailles, wars, the revocation of the Edict of Nantes (1685). His grandson Philip became King of Spain in 1700.",a:"Elder son of Louis XIII.",e:"Died 1 September 1715. His son, the Grand Dauphin, and his grandson had both died before him."},
+ {n:"Louis XV",s:[[1715.67,1774.36,"fra"]],t:"King of France, under the regency of Philippe of Orléans until 1723.",a:"Great-grandson of Louis XIV.",e:"Died of smallpox, 10 May 1774."},
+ {n:"Louis XVI",s:[[1774.36,1792.72,"fra"]],t:"King of France; from 1791 King of the French under the constitution.",a:"Grandson of Louis XV.",e:"Suspended 10 August 1792, deposed when the monarchy was abolished on 21 September; guillotined 21 January 1793."},
+ {n:"Louis XVII",s:[[1793.06,1795.44,"fra",{h:1}]],y:"1793–1795",t:"King to the royalists; never reigned.",a:"Son of Louis XVI.",e:"Died in the Temple prison, Paris, 8 June 1795, aged 10."},
+ {n:"Louis XVIII",s:[[1795.44,1814.26,"fra",{h:1}],[1814.26,1824.71,"fra"]],t:"King in exile from 1795; restored in April 1814. Fled to Ghent during the Hundred Days (March–July 1815).",a:"Brother of Louis XVI.",e:"Died 16 September 1824."},
+ {n:"Charles X",s:[[1824.71,1830.59,"fra"],[1830.59,1836.85,"fra",{h:1}]],t:"King of France, crowned at Reims (1825). His ordinances of July 1830 set off the July Revolution.",a:"Youngest brother of Louis XVI.",e:"Abdicated 2 August 1830; died in exile at Gorizia, 6 November 1836."},
+ {n:"Louis XIX",s:[[1836.85,1844.42,"fra",{h:1}]],t:"Louis Antoine, Duke of Angoulême: 'king' for twenty minutes in August 1830, then the Legitimist claimant.",a:"Elder son of Charles X.",e:"Died 3 June 1844, childless."},
+ {n:"Henri V, Count of Chambord",sn:"Henri V",s:[[1844.42,1883.65,"fra",{h:1}]],t:"Legitimist claimant. Lost the chance of a restoration in 1873 by refusing the tricolour flag.",a:"Grandson of Charles X; son of the murdered Duke of Berry, born seven months after his death.",e:"Died 24 August 1883, childless. The senior French line ended."},
+ {n:"Jaime, Duke of Segovia",sn:"Jaime",s:[[1941.16,1975.22,"anj",{h:1}]],t:"Legitimist claimant to France as 'Henri VI'.",a:"Second son of Alfonso XIII; deaf, he renounced his rights in Spain in 1933.",e:"Died 20 March 1975."},
+ {n:"Alfonso, Duke of Anjou and Cádiz",sn:"Alfonso",s:[[1975.22,1989.08,"anj",{h:1}]],t:"Legitimist claimant as 'Alphonse II'.",a:"Son of Jaime.",e:"Killed in a skiing accident, 30 January 1989."},
+ {n:"Louis Alphonse, Duke of Anjou",sn:"Louis Alphonse",s:[[1989.08,NOW,"anj",{h:1}]],y:"1989–",t:"Legitimist claimant as 'Louis XX'; the senior male-line descendant of Hugh Capet.",a:"Son of Alfonso, Duke of Anjou and Cádiz.",e:"Living."},
+ {n:"Philippe I",ix:"Philippe I of Orléans",s:[[1660.09,1701.44,"orl"]],t:"Duke of Orléans, 'Monsieur'.",a:"Younger son of Louis XIII; given Orléans when his uncle Gaston died (1660).",e:"Died 9 June 1701."},
+ {n:"Philippe II, the Regent",sn:"Philippe II",s:[[1701.44,1723.92,"orl"]],t:"Duke of Orléans; regent of France for Louis XV (1715–23).",a:"Son of Philippe I.",e:"Died 2 December 1723."},
+ {n:"Louis",ix:"Louis of Orléans",s:[[1723.92,1752.1,"orl"]],t:"Duke of Orléans; pious and scholarly.",a:"Son of the Regent.",e:"Died 4 February 1752."},
+ {n:"Louis Philippe I",s:[[1752.1,1785.88,"orl"]],t:"Duke of Orléans.",a:"Son of Louis.",e:"Died 18 November 1785."},
+ {n:"Philippe Égalité",s:[[1785.88,1793.85,"orl"]],t:"Louis Philippe II, Duke of Orléans; took the name Philippe Égalité and voted for the death of his cousin Louis XVI.",a:"Son of Louis Philippe I.",e:"Guillotined 6 November 1793."},
+ {n:"Louis-Philippe",s:[[1793.85,1814.3,"orl",{h:1}],[1814.3,1830.6,"orl"],[1830.6,1848.15,"orl"],[1848.15,1850.65,"orl",{h:1}]],y:"1793–1850",k:"King of the French 1830–48",t:"Duke of Orléans, in exile 1793–1814; King of the French after the July Revolution (9 August 1830).",a:"Son of Philippe Égalité.",e:"Abdicated in the February Revolution, 24 February 1848; died in exile at Claremont, Surrey, 26 August 1850."},
+ {n:"Philippe, Count of Paris",sn:"Count of Paris",s:[[1850.65,1894.69,"orl",{h:1}]],t:"Orléanist claimant; from 1883 the claimant of most French royalists.",a:"Grandson of Louis-Philippe.",e:"Died 8 September 1894."},
+ {n:"Philippe, Duke of Orléans",sn:"Philippe",s:[[1894.69,1926.24,"orl",{h:1}]],t:"Orléanist claimant; explorer.",a:"Son of the Count of Paris.",e:"Died 28 March 1926, childless."},
+ {n:"Jean, Duke of Guise",sn:"Jean",s:[[1926.24,1940.65,"orl",{h:1}]],t:"Orléanist claimant.",a:"Nephew of Louis-Philippe's grandson Philippe; cousin of his predecessor.",e:"Died 25 August 1940."},
+ {n:"Henri, Count of Paris",sn:"Henri",s:[[1940.65,1999.47,"orl",{h:1}]],t:"Orléanist claimant; the law of exile against him was repealed in 1950.",a:"Son of Jean.",e:"Died 19 June 1999."},
+ {n:"Henri, Count of Paris",ix:"Henri, Count of Paris (1933–2019)",sn:"Henri",s:[[1999.47,2019.06,"orl",{h:1}]],t:"Orléanist claimant.",a:"Son of Henri.",e:"Died 21 January 2019."},
+ {n:"Jean, Count of Paris",sn:"Jean",ix:"Jean, Count of Paris",s:[[2019.06,NOW,"orl",{h:1}]],y:"2019–",t:"Orléanist claimant.",a:"Son of Henri.",e:"Living."},
+ // Spain
+ {n:"Philip V",s:[[1700.87,1724.04,"spa"],[1724.68,1746.52,"spa"]],y:"1700–1746",an:1,ys:1,t:"King of Spain; held it in the War of the Spanish Succession (1701–14) and renounced France at Utrecht (1713). Abdicated in January 1724 and came back in September when his son died.",a:"Second son of the Grand Dauphin; grandson of Louis XIV. Named heir in Charles II's will.",e:"Died 9 July 1746."},
+ {n:"Louis I",ix:"Louis I of Spain",s:[[1724.04,1724.68,"spa"]],y:"1724",t:"King of Spain for seven months.",a:"Eldest son of Philip V.",e:"Died of smallpox, 31 August 1724."},
+ {n:"Ferdinand VI",s:[[1746.52,1759.61,"spa"]],t:"King of Spain; kept Spain out of war.",a:"Son of Philip V by his first wife.",e:"Died 10 August 1759, childless."},
+ {n:"Charles III",s:[[1731.15,1735.75,"par"],[1734.36,1759.76,"nap",{ln:2}],[1759.61,1788.95,"spa"]],y:"1731–1788",an:1,ys:1,k:"Duke of Parma 1731–35; King of Naples and Sicily 1734–59; King of Spain 1759–88",t:"Duke of Parma at 15, through his mother Elisabeth Farnese; took Naples in 1734 and was crowned King of Sicily in 1735, giving up Parma. King of Spain in 1759: a reforming enlightened despot.",a:"Fourth son of Philip V, the eldest by Elisabeth Farnese; heir to Spain when his half-brother Ferdinand VI died childless.",e:"Died in Madrid, 14 December 1788."},
+ {n:"Charles IV",s:[[1788.95,1808.21,"spa"]],an:1,ys:1,t:"King of Spain; government left to Manuel Godoy.",a:"Second son of Charles III; the eldest was passed over as mentally disabled.",e:"Abdicated after the Aranjuez riot, 19 March 1808; at Bayonne in May he and Ferdinand gave the crown up to Napoleon. Died in Rome, 19 January 1819."},
+ {n:"Ferdinand VII",s:[[1808.21,1808.35,"spa"],[1808.35,1813.94,"spa",{h:1}],[1813.94,1833.74,"spa"]],y:"1808, 1813–1833",t:"King of Spain March–May 1808; held at Valençay by Napoleon while Joseph Bonaparte ruled (the striped years); restored by the Treaty of Valençay (December 1813), back in Spain in 1814. His Pragmatic Sanction (1830) let his daughter inherit.",a:"Son of Charles IV.",e:"Died 29 September 1833."},
+ {n:"Isabella II",s:[[1833.74,1868.75,"spa"],[1868.75,1870.48,"spa",{h:1}]],an:1,t:"Queen of Spain at three, under regencies until 1843; married her cousin Francisco de Asís (1846), son of Francisco de Paula.",a:"Daughter of Ferdinand VII, heir under the Pragmatic Sanction; her uncle Carlos would not accept it.",e:"Deposed by the Glorious Revolution, September 1868; abdicated in exile in Paris in favour of her son, 25 June 1870. Died 1904."},
+ {n:"Alfonso XII",s:[[1870.48,1874.99,"spa",{h:1}],[1874.99,1885.9,"spa"]],an:1,t:"King of Spain, restored after the Sagunto pronunciamiento (29 December 1874).",a:"Son of Isabella II.",e:"Died of tuberculosis, 25 November 1885, aged 27."},
+ {n:"Alfonso XIII",s:[[1886.37,1931.28,"spa"],[1931.28,1941.16,"spa",{h:1}]],an:1,t:"King of Spain from birth, under his mother's regency to 1902. Accepted Primo de Rivera's dictatorship (1923–30). From 1936 also the Legitimist claimant to France.",a:"Son of Alfonso XII, born six months after his death.",e:"Left Spain when the Republic was proclaimed, 14 April 1931; gave up his rights to his son Juan in January 1941; died in Rome, 28 February 1941."},
+ {n:"Juan, Count of Barcelona",sn:"Juan",s:[[1941.16,1975.89,"spa",{h:1}]],y:"1941–1977",an:1,ys:1,t:"Head of the house and heir to the throne in exile; Franco passed him over for his son.",a:"Third son of Alfonso XIII; his elder brothers Alfonso and Jaime renounced in 1933.",e:"Gave up his rights to his son on 14 May 1977; died 1 April 1993."},
+ {n:"Juan Carlos I",s:[[1975.89,2014.46,"spa"]],an:1,t:"King of Spain from 22 November 1975, two days after Franco's death; led the transition to democracy and stopped the coup of 23 February 1981.",a:"Son of Juan, Count of Barcelona; named Franco's successor in 1969.",e:"Abdicated 19 June 2014."},
+ {n:"Felipe VI",s:[[2014.46,NOW,"spa"]],y:"2014–",an:1,t:"King of Spain.",a:"Son of Juan Carlos I.",e:"Reigning."},
+ // Carlists, Luxembourg
+ {n:"Carlos 'V', Count of Molina",sn:"Carlos 'V'",s:[[1833.74,1845.38,"car",{h:1}]],t:"Carlist claimant; fought the First Carlist War (1833–40).",a:"Younger brother of Ferdinand VII; claimed Spain under the Salic law.",e:"Abdicated his claim in May 1845; died in Trieste, 10 March 1855."},
+ {n:"Carlos 'VI', Count of Montemolín",sn:"Carlos 'VI'",s:[[1845.38,1861.08,"car",{h:1}]],t:"Carlist claimant.",a:"Son of Carlos 'V'.",e:"Died in Trieste, 13 January 1861, childless."},
+ {n:"Juan 'III', Count of Montizón",sn:"Juan 'III'",s:[[1861.08,1868.75,"car",{h:1}]],y:"1861–1868 (France 1883–87)",t:"Carlist claimant; liberal, and little followed. In 1883 he became the Legitimist claimant to France.",a:"Brother of Carlos 'VI'.",e:"Gave up his Spanish claim to his son in October 1868; died at Hove, 18 November 1887."},
+ {n:"Carlos 'VII', Duke of Madrid",sn:"Carlos 'VII'",s:[[1868.75,1909.54,"car",{h:1}]],t:"Carlist claimant; fought the Third Carlist War (1872–76). Legitimist claimant to France from 1887.",a:"Son of Juan 'III'.",e:"Died at Varese, 18 July 1909."},
+ {n:"Jaime 'III', Duke of Madrid",sn:"Jaime 'III'",s:[[1909.54,1931.75,"car",{h:1}]],t:"Carlist and Legitimist claimant.",a:"Son of Carlos 'VII'.",e:"Died in Paris, 2 October 1931, unmarried."},
+ {n:"Alfonso Carlos, Duke of San Jaime",sn:"Alfonso Carlos",s:[[1931.75,1936.74,"car",{h:1}]],t:"Carlist and Legitimist claimant; named Xavier of Bourbon-Parma regent of the Carlist cause.",a:"Uncle of Jaime; brother of Carlos 'VII'.",e:"Hit by a lorry in Vienna; died 29 September 1936, aged 87. The Carlist male line ended."},
+ {n:"Jean",ix:"Jean of Luxembourg",s:[[1964.87,2000.77,"lux"]],t:"Grand Duke of Luxembourg.",a:"Son of Grand Duchess Charlotte and Prince Felix of Bourbon-Parma, a son of Robert I of Parma.",e:"Abdicated 7 October 2000; died 23 April 2019."},
+ {n:"Henri",ix:"Henri of Luxembourg",s:[[2000.77,2025.76,"lux"]],t:"Grand Duke of Luxembourg.",a:"Son of Jean.",e:"Abdicated 3 October 2025."},
+ {n:"Guillaume V",s:[[2025.76,NOW,"lux"]],y:"2025–",t:"Grand Duke of Luxembourg since 3 October 2025.",a:"Son of Henri.",e:"Reigning."},
+ // Naples
+ {n:"Ferdinand I",ix:"Ferdinand I of the Two Sicilies",s:[[1759.76,1825.01,"nap"]],t:"King of Naples (as Ferdinand IV) and of Sicily (as Ferdinand III) at eight; driven from Naples in 1799 and from 1806 to 1815, ruling on from Sicily; King of the Two Sicilies from December 1816.",a:"Third son of Charles III, left Naples when his father went to Spain.",e:"Died 4 January 1825."},
+ {n:"Francis I",ix:"Francis I of the Two Sicilies",s:[[1825.01,1830.85,"nap"]],t:"King of the Two Sicilies.",a:"Son of Ferdinand I.",e:"Died 8 November 1830."},
+ {n:"Ferdinand II",ix:"Ferdinand II of the Two Sicilies",s:[[1830.85,1859.39,"nap"]],t:"King of the Two Sicilies; 'King Bomba', for shelling Messina in 1848.",a:"Son of Francis I.",e:"Died 22 May 1859."},
+ {n:"Francis II",ix:"Francis II of the Two Sicilies",s:[[1859.39,1861.12,"nap"],[1861.12,1894.99,"nap",{h:1}]],t:"King of the Two Sicilies. Garibaldi took Sicily and Naples in 1860; he held out at Gaeta until 13 February 1861.",a:"Son of Ferdinand II.",e:"The kingdom was annexed to Italy (March 1861). Died in exile at Arco, 27 December 1894."},
+ {n:"Alfonso, Count of Caserta",sn:"Alfonso",s:[[1894.99,1934.4,"nap",{h:1}]],t:"Head of the house in exile.",a:"Brother of Francis II.",e:"Died 26 May 1934."},
+ {n:"Ferdinand Pius, Duke of Calabria",sn:"Ferdinand Pius",s:[[1934.4,1960.02,"nap",{h:1}]],t:"Head of the house.",a:"Son of Alfonso.",e:"Died 7 January 1960 without a son; the headship has been disputed since."},
+ {n:"Castro and Calabria lines (disputed)",sn:"Castro and Calabria (disputed)",s:[[1960.02,NOW,"nap",{h:1}]],y:"1960–",t:"Two claims to head the house: the Castro line (Ranieri, then Ferdinand, then Carlo, Duke of Castro, since 2008) and the Calabria line in Spain (Alfonso, then Carlos, then Pedro, Duke of Calabria, since 2015). A partial reconciliation was signed in 2014.",a:"Ranieri was Ferdinand Pius's brother; Alfonso was the son of his elder brother Carlos, who had renounced in 1900 to marry the Princess of Asturias.",e:"Unresolved."},
+ // Parma
+ {n:"Philip",ix:"Philip of Parma",s:[[1748.8,1765.54,"par"]],t:"Duke of Parma, Piacenza and Guastalla, under the Treaty of Aix-la-Chapelle (18 October 1748).",a:"Younger son of Philip V and Elisabeth Farnese.",e:"Died at Alessandria, 18 July 1765."},
+ {n:"Ferdinand",ix:"Ferdinand of Parma",s:[[1765.54,1802.77,"par"]],t:"Duke of Parma. Parma was promised to France at Aranjuez (1801).",a:"Son of Philip.",e:"Died 9 October 1802; France took Parma."},
+ {n:"Louis, King of Etruria",sn:"Louis",s:[[1802.77,1803.4,"par"]],y:"1801–1803",t:"King of Etruria (Tuscany), a kingdom Napoleon made for him in 1801 in exchange for Parma.",a:"Son of Ferdinand; married Maria Luisa of Spain, daughter of Charles IV.",e:"Died 27 May 1803."},
+ {n:"Charles Louis",s:[[1803.4,1807.94,"par"],[1807.94,1824.2,"par",{h:1}],[1824.2,1849.2,"par"]],y:"1803–1849",t:"King of Etruria under his mother's regency until Napoleon ended it (December 1807); Duke of Lucca 1824–47 (his mother Maria Luisa held it 1817–24); Duke of Parma as Charles II, December 1847.",a:"Son of Louis.",e:"Abdicated as Duke of Parma, 14 March 1849; died 1883."},
+ {n:"Charles III",ix:"Charles III of Parma",s:[[1849.2,1854.24,"par"]],t:"Duke of Parma; harsh and unpopular.",a:"Son of Charles Louis.",e:"Stabbed in Parma, died 27 March 1854."},
+ {n:"Robert I",s:[[1854.24,1859.44,"par"],[1859.44,1907.88,"par",{h:1}]],t:"Duke of Parma at six, under his mother's regency. Father of 24 children, among them Felix (Luxembourg), Xavier and Zita, the last Empress of Austria.",a:"Son of Charles III.",e:"His mother left Parma in June 1859; it was annexed to Piedmont in 1860. Died 16 November 1907."},
+ {n:"Henry",ix:"Henry of Parma",s:[[1907.88,1939.3,"par",{h:1}]],t:"Head of the house; mentally disabled, with his half-brother Elias as regent.",a:"Son of Robert I.",e:"Died 1939."},
+ {n:"Joseph",ix:"Joseph of Parma",s:[[1939.3,1950.05,"par",{h:1}]],t:"Head of the house, under Elias's regency.",a:"Brother of Henry.",e:"Died 1950."},
+ {n:"Elias",s:[[1950.05,1959.45,"par",{h:1}]],t:"Head of the house.",a:"Half-brother of Henry and Joseph.",e:"Died 1959."},
+ {n:"Robert II",s:[[1959.45,1974.88,"par",{h:1}]],t:"Head of the house; in 1964 confirmed the Luxembourg family as Bourbon-Parma.",a:"Son of Elias.",e:"Died 1974, unmarried."},
+ {n:"Xavier",s:[[1974.88,1977.37,"par",{h:1}]],t:"Head of the house; regent of the Carlist cause from 1936, claimant to Spain from 1952.",a:"Son of Robert I; brother of Empress Zita and of Felix of Luxembourg.",e:"Died 7 May 1977."},
+ {n:"Carlos Hugo",s:[[1977.37,2010.63,"par",{h:1}]],t:"Head of the house and Carlist claimant.",a:"Son of Xavier.",e:"Died 18 August 2010."},
+ {n:"Carlos, Duke of Parma",sn:"Carlos",s:[[2010.63,NOW,"par",{h:1}]],y:"2010–",t:"Head of the house of Bourbon-Parma.",a:"Son of Carlos Hugo.",e:"Living."}
+];
+// Crown strips: [from,to,type] k = king, n = Navarre (A) ; section
+const CR={A:[[1555.4,1589.58,"n"],[1589.58,1792.72,"k"],[1814.26,1815.21,"k"],[1815.52,1830.59,"k"],[1830.6,1848.15,"o"]],
+ B:[[1700.87,1808.35,"k"],[1813.94,1868.75,"k"],[1874.99,1931.28,"k"],[1975.89,NOW,"k"]]};
+const CRT={A:{k:"Bourbon King of France",o:"King of the French (Orléans)",n:"Bourbon King of Navarre"},B:{k:"Bourbon King or Queen of Spain"}};
+// Jumps: year, section, title, text
+const J=[
+ [1503.78,"A","Bourbon to a daughter","Peter II left only Suzanne. She married her cousin Charles of Montpensier in 1505, and the duchy passed to the Montpensier line."],
+ [1527.35,"A","Headship to Vendôme","The Constable, Charles III, lost his lands for treason (1523) and was killed at Rome in 1527, childless. Charles of Vendôme became head of the house."],
+ [1589.58,"A","France to Navarre","Henri III, the last Valois, was murdered. The crown went to Henri of Navarre, head of the Bourbons, his cousin in the 21st degree."],
+ [1700.87,"B","Spain to Anjou","Charles II, the last Spanish Habsburg, left Spain to Louis XIV's grandson Philip of Anjou. A Bourbon line began in Spain."],
+ [1759.61,"B","Spain from Naples","Ferdinand VI died childless. His half-brother Charles, King of Naples for 25 years, came to Madrid and left Naples to his third son Ferdinand."],
+ [1830.6,"A","France to Orléans","The July Revolution drove out Charles X. The crown went to the cadet line: Louis-Philippe of Orléans, King of the French."],
+ [1833.74,"B","Spain to a daughter","Ferdinand VII died leaving a daughter, Isabella II, under his Pragmatic Sanction. His brother Carlos claimed the throne under the Salic law: the Carlist split."],
+ [1883.65,"A","French claim to Spain","The Count of Chambord died childless and the senior French line ended. Most royalists turned to Orléans; the Legitimists to the senior Bourbon, the Carlist Juan."],
+ [1936.74,"B","Carlist line ends","Alfonso Carlos died, the last of Carlos's male line. The Legitimist claim to France went to Alfonso XIII; most Carlists followed Xavier of Bourbon-Parma."],
+ [1941.16,"A","French claim back to France","Alfonso XIII died. The Legitimist claim went to his eldest surviving son Jaime, Duke of Segovia, and his line, the 'Anjou' Bourbons."],
+ [1964.87,"B","Luxembourg to Bourbon-Parma","Grand Duchess Charlotte abdicated for her son Jean, son of Prince Felix of Bourbon-Parma: a Bourbon throne by the male line."]
+];
+// Events beside the river (desktop)
+const EV={A:[
+ [1272,"Robert of Clermont marries Beatrice, heiress of Bourbon"],[1279,"Robert crippled in a joust"],[1327.98,"Duchy of Bourbon created"],[1342,"<b>Split:</b> La Marche to James"],[1356.72,"Poitiers: Peter I killed"],
+ [1393.44,"<b>Split:</b> Vendôme to Louis"],[1415.8,"Agincourt: John I and Louis of Vendôme captured"],[1428,"<b>Split:</b> Montpensier"],[1483,"Peter II and Anne, regents of France"],
+ [1515,"Charles III made Constable"],[1523.7,"Constable's treason; lands confiscated"],[1539,"Montpensier made a duchy"],[1555.4,"Antoine King of Navarre by marriage"],[1557,"<b>Split:</b> Condé"],[1562.2,"Wars of Religion begin"],
+ [1572.65,"St Bartholomew's Day massacre"],[1593.56,"Henri IV becomes Catholic"],[1598.3,"Edict of Nantes"],[1610.37,"Henri IV assassinated"],[1629.78,"<b>Split:</b> Conti"],[1648.6,"The Fronde (1648–53)"],
+ [1660.09,"<b>Split:</b> Orléans"],[1682.35,"Court moves to Versailles"],[1685.8,"Edict of Nantes revoked"],[1700.87,"↓ Philip of Anjou leaves for Spain"],[1715.67,"Regency of Orléans"],[1789.5,"French Revolution"],
+ [1793.06,"Louis XVI guillotined"],[1804.22,"Duke of Enghien shot"],[1814.26,"Restoration"],[1830.58,"July Revolution"],[1848.15,"February Revolution"],[1873.8,"Chambord refuses the tricolour"],[1886.5,"Law of exile for claimants"],
+ [1950.5,"Law of exile repealed"]],
+ B:[[1701.5,"War of the Spanish Succession (1701–14)"],[1713.3,"Utrecht: Philip renounces France"],[1731.15,"Charles inherits Parma"],[1734.36,"Charles takes Naples"],[1748.8,"<b>Split:</b> Parma to Philip"],[1761.6,"Family Compact with France"],
+ [1799,"Naples: Parthenopean Republic"],[1801.2,"Parma exchanged for Etruria"],[1806.1,"Naples to the Bonapartes; Sicily kept"],[1808.35,"Bayonne: crown given up to Napoleon"],[1816.95,"Kingdom of the Two Sicilies"],
+ [1833.74,"<b>Split:</b> Carlists; First Carlist War"],[1859.5,"Parma lost"],[1860.4,"Garibaldi takes Sicily and Naples"],[1868.75,"Glorious Revolution"],[1872.3,"Third Carlist War (1872–76)"],[1874.99,"Restoration"],
+ [1919.85,"Felix of Bourbon-Parma marries Charlotte of Luxembourg"],[1931.28,"Second Republic"],[1936.55,"Spanish Civil War"],[1960.02,"Two Sicilies headship disputed"],[1969.55,"Juan Carlos named Franco's successor"],
+ [1975.89,"Monarchy restored"],[1981.15,"23-F coup defeated"],[2014.46,"Juan Carlos abdicates"],[2025.76,"Guillaume V in Luxembourg"]]};
+// Thread: line of descent of Felipe VI: [year, column] per section
+const TH={A:[[1272,0],[1342.06,1],[1393.44,2],[1700.87,2]],B:[[1700.87,0],[1746.52,2],[1759.61,0],[NOW,0]]};
+const ANC=[["Robert of Clermont ◆","d. 1317"],["Louis I, Duke of Bourbon","d. 1342"],["James I of La Marche ◆","d. 1362"],["John I of La Marche","d. 1393"],["Louis of Vendôme ◆","d. 1446"],["Jean VIII of Vendôme","d. 1477"],["François of Vendôme","d. 1495"],["Charles, Duke of Vendôme","d. 1537"],["Antoine, King of Navarre","d. 1562"],["Henri IV","d. 1610"],["Louis XIII","d. 1643"],["Louis XIV","d. 1715"],["Louis, the Grand Dauphin (never reigned)","d. 1711"],["Philip V ◆","d. 1746"],["Charles III ◆","d. 1788"],["Charles IV ◆","d. 1819"],["Infante Francisco de Paula ◆ (never reigned)","d. 1865"],["Francisco de Asís, king consort, with Isabella II","d. 1902"],["Alfonso XII","d. 1885"],["Alfonso XIII","d. 1941"],["Juan, Count of Barcelona ◆ (never reigned)","d. 1993"],["Juan Carlos I","abdicated 2014"],["Felipe VI","reigning"]];
+
+const SEC={A:{Y0:1265,Y1:NOW+5,g0:1300,el:document.getElementById('rA')},B:{Y0:1690,Y1:NOW+5,g0:1700,el:document.getElementById('rB')}};
+const panel=document.getElementById('panel');
+const fy=v=>Math.floor(v);
+const yrs=r=>{if(r.y)return r.y;const m=[];for(const s of r.s){const l=m[m.length-1];if(l&&l[1]==s[0])l[1]=s[1];else m.push([s[0],s[1]])}return m.map(s=>`${fy(s[0])}–${fy(s[1])}`).join(', ')};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const lnOf=s=>(s[3]&&s[3].ln!=null)?s[3].ln:B[s[2]][3];
+
+// header stats
+document.getElementById('hs').innerHTML=[[`${new Date().getFullYear()-1272}`,'years since the marriage of 1272'],[Object.keys(B).length,'lines and branches drawn'],[J.length,'times an inheritance jumped branch'],['2','Bourbon monarchs reigning today: Spain and Luxembourg']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+// overview: proportional horizontal strip, French columns on top, Spanish and Italian below
+{const ov=document.getElementById('ov'),pc=y=>(y-1272)/(NOW-1272)*100;ov.style.height='88px';
+ let h='';for(const r of R)for(const s of r.s){const b=B[s[2]],row=(b[2]=='B'?4:0)+lnOf(s);h+=`<i style="top:${5+row*10}px;left:${pc(s[0])}%;width:${Math.max(.15,pc(s[1])-pc(s[0]))}%;background:${b[1]};${s[3]&&s[3].h?'opacity:.5':''}"></i>`}
+ ov.innerHTML=h;document.getElementById('ovx').innerHTML=[[1272,'1272'],[1400,'1400'],[1500,'1500'],[1600,'1600'],[1700,'1700'],[1800,'1800'],[1900,'1900'],[NOW,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');}
+// key
+{const seen=new Set(),k=[];const lab={mo1:'Montpensier (two lines)',fra:'Kings of France, then Legitimists',mo2:null,anj:null};
+ for(const id in B){const [n,c]=B[id];if(lab[id]===null||seen.has(id))continue;k.push(`<span><i style="background:${c}"></i>${lab[id]||n}</span>`)}
+ k.push('<span><b class="th"></b>Line of descent of Felipe VI</span>','<span><b class="kc"></b>Bourbon on the throne of France or Spain</span>','<span><b class="kj">1</b>Inheritance jumps branch</span>','<span><i class="hz"></i>Claim or exile</span>');
+ document.getElementById('keys').innerHTML=k.join('');}
+
+let ppy=5,lastW=0;
+function place(items,gap){ // cluster layout: keeps each group centred on its wanted positions, never overlapping
+ items.sort((a,b)=>a.d-b.d);const cl=[];
+ const calc=c=>{let off=0,s=0;for(const it of c.its){s+=it.d-off;off+=it.h+gap}c.h=off;c.top=s/c.its.length};
+ for(const it of items){const c={its:[it]};calc(c);cl.push(c);
+  while(cl.length>1){const p=cl[cl.length-2],q=cl[cl.length-1];if(p.top+p.h<=q.top)break;p.its=p.its.concat(q.its);cl.pop();calc(p)}}
+ let fl=0;for(const c of cl){c.top=Math.max(c.top,fl);let y=c.top;for(const it of c.its){it.y=y;y+=it.h+gap}fl=y}
+}
+function drawSec(key){
+ const S=SEC[key],river=S.el,W=river.clientWidth;if(!W)return;
+ const Yp=y=>30+(y-S.Y0)*ppy;
+ const evw=W>=640?Math.min(200,Math.round(W*.24)):0, ax=innerWidth<380?40:innerWidth<600?48:62, lanes=4;
+ const lw=(W-evw-ax-8)/lanes, bw=innerWidth<600?7:12;
+ const lx=i=>evw+ax+8+i*lw;
+ const H=Yp(S.Y1)+20;river.style.height=H+'px';
+ let html='',svg='';
+ for(let y=S.g0;y<=S.Y1-5;y+=50){const c=y%100==0;html+=`<div class="gl${c?' c':''}" style="left:${evw}px;top:${Yp(y)}px;${c?'':'width:'+(ax-6)+'px;right:auto'}"></div><div class="yr${c?' c':''}" style="left:${evw}px;top:${Yp(y)-7}px">${y}</div>`}
+ for(const [a,b,t] of CR[key])html+=`<div class="cr ${t=='k'?'':t=='n'?'a':'r'}" style="left:${evw+ax-3}px;top:${Yp(a)}px;height:${(b-a)*ppy}px" title="${CRT[key][t]}"></div>`;
+ const per=[[],[],[],[]];
+ R.forEach((r,i)=>r.s.forEach((s,si)=>{const b=B[s[2]];if(b[2]!=key)return;const o=s[3]||{},ln=lnOf(s);
+  html+=`<button class="blk${o.h?' hz':''}" data-i="${i}" aria-label="${esc(r.n)}, ${yrs(r)}" style="left:${lx(ln)+2}px;width:${bw}px;top:${Yp(s[0])}px;height:${Math.max(3,(s[1]-s[0])*ppy)}px;background:${b[1]}"></button>`;
+  const prev=r.s[si-1];if(!prev||B[prev[2]][2]!=key||lnOf(prev)!=ln)per[ln].push({k:'r',i,ln,d:Yp(s[0])-2,at:Yp(s[0])});
+ }));
+ for(const id in B){const b=B[id];if(b[2]==key)per[b[3]].push({k:'b',id,ln:b[3],d:Yp(b[4])-26,at:Yp(b[4])})}
+ if(key=='A'){const e=TH.A[TH.A.length-1];per[e[1]].push({k:'c',ln:e[1],d:Yp(e[0])+3,at:Yp(e[0])})}
+ const meas=document.createElement('div');meas.style.cssText='position:absolute;visibility:hidden;left:0;top:0';river.innerHTML='';river.appendChild(meas);
+ const lab=it=>{if(it.k=='c')return `<div class="lb" style="POS"><small style="color:var(--ink);font-weight:700">thread continues in Spain ↓</small></div>`;if(it.k=='b'){const b=B[it.id];return `<div class="lb tag" style="border-color:${b[1]};POS">${esc(b[0])}<small>${fy(b[4])}–${b[5]>=NOW-1?'today':fy(b[5])}</small></div>`}
+  const r=R[it.i];return `<div class="lb" style="POS"><button class="nm" data-i="${it.i}">${esc(innerWidth<600&&r.sn||r.n)}</button><small>${yrs(r).split(', ').map(t=>t.replace(/([0-9–]+)$/,'<span class="nw">$1</span>')).join(', ')}</small></div>`};
+ const labW=lw-bw-(innerWidth<600?9:12);
+ for(const col of per){for(const it of col){it.html=lab(it)}
+  meas.innerHTML=col.map(it=>it.html.replace('POS','width:'+labW+'px;position:static')).join('');
+  [...meas.children].forEach((el,j)=>{if(el.scrollWidth>el.clientWidth+1){el.classList.add('sq');col[j].html=col[j].html.replace('class="lb','class="sq lb')}});
+  [...meas.children].forEach((el,j)=>col[j].h=el.offsetHeight);
+  place(col,3);
+  for(const it of col){const x=lx(it.ln)+bw+(innerWidth<600?4:6);html+=it.html.replace('POS','left:'+x+'px;top:'+it.y+'px;width:'+labW+'px');
+   const mid=it.y+Math.min(9,it.h/2);if(Math.abs(it.y+2-it.at)>5&&it.k=='r')svg+=`<path d="M${lx(it.ln)+2+bw} ${it.at+2}L${x} ${mid}" stroke="currentColor" stroke-opacity=".45" fill="none"/>`}}
+ meas.remove();
+ // thread
+ let p='';const cx=ln=>lx(ln)-2,T=TH[key];
+ for(let k=0;k<T.length-1;k++){const [y,ln]=T[k],[y2,ln2]=T[k+1];p+=(k?'L':'M')+cx(ln)+' '+Yp(y)+'L'+cx(ln)+' '+Yp(y2);if(ln2!=ln)p+='L'+cx(ln2)+' '+Yp(y2)}
+ svg=`<path d="${p}" stroke="var(--bg)" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="${p}" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linejoin="round"/>`+svg;
+ if(key=='A'){const e=T[T.length-1];svg+=`<path d="M${cx(e[1])-5} ${Yp(e[0])-6}L${cx(e[1])} ${Yp(e[0])+2}L${cx(e[1])+5} ${Yp(e[0])-6}" stroke="var(--ink)" stroke-width="3" fill="none"/>`;
+ }
+ else{const s=T[0];html+=`<div class="cont" style="left:${evw+ax+8}px;top:4px">↓ thread from Louis XIV, above</div>`}
+ // jump markers on the year axis
+ J.forEach((j,n)=>{if(j[1]!=key)return;html+=`<button class="jm" data-j="${n}" aria-label="Jump ${n+1}: ${esc(j[2])}, ${fy(j[0])}" style="left:${evw+ax-(innerWidth<600?23:28)}px;top:${Yp(j[0])}px">${n+1}</button>`});
+ // events
+ if(evw){const ev=EV[key].map(([y,t])=>({y0:y,t,d:Yp(y)-9,j:0})).concat(J.map((j,n)=>j[1]==key?{y0:j[0],t:`<b>${n+1}. ${esc(j[2])}</b>`,d:Yp(j[0])-9,j:1}:null).filter(Boolean));
+  meas.innerHTML='';river.appendChild(meas);meas.innerHTML=ev.map(e=>`<div class="ev" style="position:static;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`).join('');[...meas.children].forEach((el,j)=>ev[j].h=el.offsetHeight);meas.remove();
+  place(ev,4);for(const e of ev)html+=`<div class="ev${e.j?' j':''}" style="top:${e.y}px;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`;}
+ river.innerHTML=`<svg width="${W}" height="${H}" style="color:var(--mute)">${svg}</svg>`+html;
+}
+function draw(){ppy=innerWidth<600?4:5;drawSec('A');drawSec('B');
+ document.getElementById('ppy').textContent=`${ppy} pixels for every year on this screen, so a century is ${ppy*100} pixels.`;
+ document.getElementById('scl').textContent=`Scale: one year = ${ppy} px, a century = ${ppy*100} px, the same from top to bottom and in both parts.`;
+ if(sel!=null||selJ!=null)mark();}
+let sel=null,selJ=null;
+function mark(){document.querySelectorAll('.river .sel').forEach(e=>e.classList.remove('sel'));
+ if(sel!=null)document.querySelectorAll(`.river [data-i="${sel}"]`).forEach(e=>e.classList.add('sel'));
+ if(selJ!=null)document.querySelectorAll(`.river [data-j="${selJ}"]`).forEach(e=>e.classList.add('sel'))}
+function show(i,open){const r=R[i];sel=i;selJ=null;mark();
+ const bs=[...new Set(r.s.map(s=>s[2]))];
+ document.getElementById('p-n').textContent=r.n;
+ document.getElementById('p-m').innerHTML=`<b>${yrs(r)}</b><br>`+bs.map(b=>`<span class="tag2"><span class="sw" style="background:${B[b][1]}"></span>${esc(B[b][0])}</span>`).join('')+(r.an?`<span class="tag2">Ancestor of Felipe VI${r.ys?' · younger son':''}</span>`:'');
+ document.getElementById('p-d').innerHTML=[['Titles and reign',r.t],r.k?['Crowns',r.k]:null,['How it came to them',r.a],['How it ended',r.e],['Branch',bs.map(b=>`${esc(B[b][0])}: ${esc(B[b][6])}`).join('<br>')]].filter(Boolean).map(([a,b])=>`<dt>${a}</dt><dd>${b.includes('<br>')?b:esc(b)}</dd>`).join('');
+ if(open)panel.classList.add('on')}
+function showJ(n){const j=J[n];sel=null;selJ=n;mark();
+ document.getElementById('p-n').textContent=`${n+1}. ${j[2]}`;document.getElementById('p-m').innerHTML=`<b>${fy(j[0])}</b>`;
+ document.getElementById('p-d').innerHTML=`<dt>What happened</dt><dd>${esc(j[3])}</dd>`;panel.classList.add('on')}
+for(const k in SEC)SEC[k].el.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)return show(+b.dataset.i,true);const j=ev.target.closest('[data-j]');if(j)showJ(+j.dataset.j)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+document.getElementById('jl').innerHTML=J.map((j,n)=>`<li><span class="n">${n+1}</span><div><b>${fy(j[0])}: ${esc(j[2])}</b>${esc(j[3])}</div></li>`).join('');
+document.getElementById('anc').innerHTML=ANC.map(([a,b])=>`<li>${esc(a)} <span style="color:var(--mute)">${b}</span></li>`).join('');
+draw();
+if(document.fonts)document.fonts.ready.then(draw);
+let rt;addEventListener('resize',()=>{const w=SEC.A.el.clientWidth;if(w==lastW)return;clearTimeout(rt);rt=setTimeout(()=>{lastW=w;draw()},120)});
+if(matchMedia('(min-width:1000px)').matches)show(R.findIndex(r=>r.n=='Henri IV'),false);
+}
+</script>
+</body>
+</html>
