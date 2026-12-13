@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/*lang*/{const h=location.hash,p={"#en":"./","#fr":"fr.html"}[h];if(p)location.replace(p)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emperadores romanos, de Augusto a Constantino XI</title>
+<meta name="description" content="Cronología a escala de los emperadores romanos, de Augusto (27 a. C.) y el imperio unificado hasta Teodosio I (395), y luego de los emperadores romanos de Oriente hasta Constantino XI (1453), coloreada por dinastía, con coemperadores, rivales y usurpadores, y cómo cada uno ganó y perdió el poder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#1b1416,#f3eeee);--mute:light-dark(#62585a,#b3a8aa);--red:light-dark(#5b1f66,#3d1545);--hi:light-dark(#7b2a88,#d79be3);--gold:light-dark(#a87604,#e5b53c);--line:light-dark(#e7e1e2,#30282a);--soft:light-dark(#f7f2f2,#1f191b);--ev:0px;--tk:40px;--mw:30px;--lp:11px;--lw:9px;--nl:0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Sitio"><a href="https://juanjuanvalencia-commits.github.io/">← Todas las cronologías</a><span class="langs" aria-label="Idioma"><a href="./" lang="en" hreflang="en">EN</a><b aria-current="true" lang="es">ES</b><a href="fr.html" lang="fr" hreflang="fr">FR</a></span></nav>
+
+<style>
+header{background:var(--red);color:#fff}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{max-width:68ch;margin:12px 0 0;font-size:17px}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35}
+header .src{font-size:14px;opacity:.88}
+#hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px 24px;margin-top:20px;max-width:900px}
+#hs div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px}
+#hs b{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05}
+#hs span{font-size:15px;opacity:.92}
+#ov{display:flex;height:34px;margin-top:22px;border-radius:4px;overflow:hidden;background:#fff;border:3px solid #fff;cursor:pointer}
+#ov i{display:block;height:100%;border-right:1px solid rgba(0,0,0,.18)}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%);white-space:nowrap}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<header class="band"><div class="in">
+<h1>Emperadores romanos, de Augusto a Constantino XI</h1>
+<p id="find"></p>
+<div id="hs"></div>
+<p class="src">Una columna de emperadores desde Augusto en el 27 a. C. hasta Constantino XI en 1453: el imperio unificado hasta Teodosio I y luego los emperadores de Constantinopla. Coemperadores, rivales y usurpadores figuran a su lado; los últimos emperadores de Occidente aparecen atenuados. Fechas de reinado comprobadas en la lista de emperadores romanos de Wikipedia*; las fechas del siglo III suelen ser aproximadas y se marcan con c. La cronología de abajo está a escala real, diez píxeles por año: la longitud de cada barra es la duración del reinado. Donde los reinados se amontonan, los corregentes y rivales se nombran en la etiqueta del reinado en que empezaron. La franja bajo este texto es todo el periodo; tócala para saltar.</p>
+<div id="ov" role="img" aria-label="Todos los reinados de Augusto a Constantino XI, coloreados por dinastía"></div>
+<div id="ovx"></div>
+</div></header>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl>span{font-weight:700;min-width:8.5em}
+.chip{min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(100%,300px)}
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:6px}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+</style>
+<section class="band" style="padding-bottom:12px"><div class="in">
+<div class="ctl" id="f-acc"><span>Llegó al poder por</span></div>
+<div class="ctl" id="f-end"><span>El reinado terminó por</span></div>
+<div class="ctl"><span>Buscar</span><input id="q" type="search" placeholder="Escribe un nombre y pulsa Intro" aria-label="Buscar un emperador"></div>
+<div id="keys"></div>
+</div></section>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 360px}}
+@media(min-width:600px){:root{--tk:52px;--mw:40px;--lp:15px;--lw:12px}}
+@media(min-width:760px){:root{--ev:190px}}
+#river{position:relative;overflow-x:clip}
+#river svg{position:absolute;inset:0;pointer-events:none}
+.ck{position:absolute;left:var(--ev);width:var(--tk);border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.ck.c{border-top:2px solid var(--ink);font-family:Cinzel,Georgia,serif;font-size:17px;font-weight:700;color:var(--ink)}
+.ck.c::after{content:"";position:absolute;left:var(--tk);width:2000px;border-top:1px dashed var(--line);top:-1px}
+.blk{position:absolute;left:calc(var(--ev) + var(--tk) + 6px);width:var(--mw);min-height:3px;border:0;padding:0;border-radius:2px;cursor:pointer;transition:opacity .2s}
+.blk:not(.side):not(.int){box-shadow:inset 0 2px 0 var(--bg)}
+.blk.side{left:calc(var(--ev) + var(--tk) + var(--mw) + 12px + var(--ln,0) * var(--lp));width:var(--lw)}
+.blk.k{background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.5) 4px 8px)}
+.blk.int{background:repeating-linear-gradient(45deg,var(--line) 0 5px,transparent 5px 10px);cursor:default}
+.lb{position:absolute;left:calc(var(--ev) + var(--tk) + var(--mw) + 18px + var(--nl) * var(--lp));right:0;padding:2px 6px;border-radius:4px;line-height:1.25}
+.lb small{display:block;font-size:14px;color:var(--mute)}
+.lb .nm{font-size:17px;font-weight:700;border:0;background:none;padding:0;cursor:pointer;text-align:left}
+.lb .sn{font-size:inherit;font-weight:600;color:var(--ink);border:0;background:none;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:2px}
+.lb .sn.k{font-style:italic}
+.lb .wl{font-size:13px}
+.lb.m1 .yd,.lb.m2 .yd{display:inline;margin-left:4px;font-size:13px}
+.lb.m1 .rl,.lb.m2 .rl,.lb.m2 .wy{display:none}
+.lb.int{color:var(--mute)}.lb.int b{font-weight:600}.lb.int .yd{display:inline;font-size:13px}
+.lb:hover{background:var(--soft)}
+.nm.sel,.sn.sel{background:var(--soft);outline:2px solid var(--gold);border-radius:3px}
+.w{opacity:.45}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2;opacity:1}
+.dim{opacity:.15}
+.ev{position:absolute;left:0;width:calc(var(--ev) - 12px);text-align:right;font-size:14px;line-height:1.25;color:var(--mute);display:none}
+.ev b{color:var(--ink);font-weight:700}
+@media(min-width:760px){.ev{display:block}}
+@media(max-width:599px){.lb.m2 .du{display:none}.lb .nm{font-size:16px}.lb small{font-size:13px}.lb .wl{font-size:12.5px}}
+</style>
+<div class="wrap">
+<div id="river" aria-label="Cronología de los reinados, del más antiguo arriba"></div>
+
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--red);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(28px,3.5vw,38px)}
+#p-m{margin:8px 0 14px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin-right:6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Cerrar">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl>
+<dt>Parentesco con el predecesor</dt><dd id="p-r"></dd>
+<dt>Llegada al poder</dt><dd id="p-a"></dd>
+<dt>Fin del reinado</dt><dd id="p-e"></dd>
+</dl>
+</aside>
+</div>
+
+<style>
+#stats{background:var(--soft)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 40px}
+.big{font-family:Cinzel,Georgia,serif;font-size:clamp(40px,5vw,58px);font-weight:700;line-height:1;color:var(--hi)}
+.br{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.br i{display:block;height:16px;background:var(--ink);border-radius:2px}
+.br i.hi{background:var(--hi)}
+.br em{font-style:normal;font-weight:700;text-align:right}
+</style>
+<section class="band" id="stats"><div class="in">
+<h2>Cómo pasó de verdad la púrpura</h2>
+<p style="margin-top:0;color:var(--mute)"><span id="succ-n"></span> Las categorías son la lectura que hace Claude de cada caso, así que los recuentos son una hipótesis: mover un caso dudoso (la muerte de Gordiano III, la de Quintilo, la toma del poder de Basilio I frente a quien lo había adoptado) los cambia.</p>
+<div class="g3">
+<div><div class="big" id="s1"></div><p id="s1t" style="margin:6px 0 12px"></p><div id="b-rel"></div></div>
+<div><div class="big" id="s2"></div><p id="s2t" style="margin:6px 0 12px"></p><div id="b-acc"></div></div>
+<div><div class="big" id="s3"></div><p id="s3t" style="margin:6px 0 12px"></p><div id="b-end"></div></div>
+</div>
+</div></section>
+
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+#evl{columns:2 300px;padding-left:18px}
+#evl li{margin-bottom:4px;break-inside:avoid}
+</style>
+<section class="band" id="notes"><div class="in">
+<h2>Qué cuenta y qué deja fuera</h2>
+<h3>Qué imperio</h3>
+<p>Los emperadores de todo el imperio desde Augusto hasta Teodosio I, muerto en enero de 395, y desde entonces los emperadores que reinaron desde Constantinopla (de 1204 a 1261 desde Nicea), hasta la caída de la ciudad el 29 de mayo de 1453. Los emperadores de Occidente posteriores a 395 se dibujan atenuados en la columna lateral como contexto y no se cuentan. Se dejan fuera los emperadores latinos de Constantinopla (1204-1261), los emperadores griegos rivales de Tesalónica y Trebisonda, y los emperadores occidentales desde Carlomagno.</p>
+<h3>La columna principal</h3>
+<p>El poder solía compartirse, así que la columna principal sigue a un emperador cada vez: el emperador principal mientras el imperio se gobernó como uno solo y, cuando la primacía estaba en disputa, el que lo reunificó (Constantino I desde la muerte de Galerio en 311, Constancio II desde 337). Desde Teodosio I en 379 sigue al emperador de Oriente. Todos los demás que tuvieron el rango de augusto al mismo tiempo están en la columna lateral, sólidos y marcados como corregentes, y no se cuentan. Cuando un emperador de la columna principal fue coronado coemperador antes de reinar, costumbre que se hizo habitual en Constantinopla, ese tramo figura en la columna lateral a su lado y el panel lo muestra como tiempo de corregencia; la duración del reinado junto a cada nombre cuenta solo los años en la columna principal.</p>
+<h3>Rivales y usurpadores</h3>
+<p>Los gobernantes disputados están rayados y no se cuentan: pretendientes que nunca dominaron Roma ni Constantinopla, o a quienes los demás emperadores nunca reconocieron, como Pescenio Níger, Majencio, Magnencio, Procopio y Artabasdo; y los emperadores secesionistas de la Galia (Póstumo, Victorino, Tétrico I), Palmira (Vabalato) y Britania (Carausio, Alecto). Se dejan fuera los usurpadores menores que dominaron una provincia unas semanas, de los que el siglo III tuvo decenas. Los años 69 y 193 tuvieron cuatro y cinco emperadores; todos los que dominaron Roma están en la columna principal.</p>
+<h3>Dinastías y colores</h3>
+<p>Los colores siguen las dinastías habituales. Los emperadores que no fundaron dinastía van en gris. Los Lecapenos, Focas, Tzimisces, Argiro, los paflagonios y Monómaco tienen un tono aparte: cada uno reinó casándose con la familia macedonia o haciéndose adoptar por ella, y luego perdió el trono en su favor. Es la pauta romana de toda la cronología: la púrpura rara vez pasó mucho tiempo por la sangre, y se recompuso una y otra vez por adopción, por matrimonio con una emperatriz o por la fuerza.</p>
+<h3>Cómo funcionan las categorías</h3>
+<p>«Parentesco con el predecesor» se refiere al emperador inmediatamente anterior en la columna principal. «Hijo adoptivo» solo cuenta la adopción formal; Justiniano I, probablemente adoptado, figura como sobrino. Llegar al poder por «nacimiento o parentesco» incluye a los hijos coronados coemperadores por sus padres; «elegido» abarca la elección por un emperador reinante, el Senado, la corte, los oficiales del ejército reunidos en consejo o una emperatriz que se casó con el nuevo emperador; «ejército, golpe o guerra civil» abarca la proclamación por las tropas. Un reinado terminado por «depuesto» incluye la captura (Valeriano, Romano IV) y la ceguera.</p>
+<h3>Acontecimientos junto al río</h3>
+<ul id="evl"></ul>
+<h3>Fuentes y hasta qué punto fiarse</h3>
+<p>Fechas de reinado: Wikipedia*, «List of Roman emperors» [*editada colectivamente; comprobado en diciembre de 2026], incluidas sus fechas de los coemperadores. En el siglo III muchas fechas solo se conocen con un margen de uno o dos meses, o se discuten: se marcan con c. y se sitúan en el punto más probable (el año 238, con seis emperadores, es el peor caso). Las fechas de los emperadores secesionistas se conocen, como mucho, por el año. Las fechas de los acontecimientos, los parentescos y las notas sobre cómo cada emperador ganó y perdió el poder son un resumen de Claude a partir de conocimientos generales, no comprobado en una sola fuente.</p>
+</div></section>
+
+<script>
+{
+const H={jc:['Julio-claudios','#8a1c2b'],civ:['Emperadores de las guerras civiles (69, 193)','#c9a15b'],fla:['Flavios','#2f6fb0'],nan:['Antoninos','#3f8f4e'],sev:['Severos','#7b3f98'],sol:['Sin dinastía','#8f8a86'],gor:['Gordianos','#e08a1e'],lic:['Licinios (Valeriano)','#c2577e'],car:['Caro y sus hijos','#4fb0a8'],brk:['Imperios secesionistas','#a1887f'],tet:['Tetrarquía','#c0392b'],con:['Constantinianos','#1f4f8f'],vlt:['Valentinianos','#7a9a2a'],the:['Teodosianos','#9b5d2e'],wst:['Últimos emperadores de Occidente','#bdb4aa'],leo:['Leónidas','#d4a017'],jus:['Justinianos','#4b6cc1'],her:['Heraclianos','#a3333d'],isa:['Isaurios','#2e8b57'],nik:['Nicefóridas','#b5651d'],amo:['Amorianos','#6a4c93'],mac:['Macedonios','#7a1f5c'],mm:['Unidos a los macedonios por matrimonio','#d08fc0'],kom:['Comnenos','#1f8f84'],duk:['Ducas','#3a6ea5'],ang:['Ángelos','#e07a2e'],las:['Láscaris (Nicea)','#6c9a3c'],pal:['Paleólogos','#a3141c'],kan:['Cantacucenos','#e3b341']};
+const A={inh:'Nacimiento o parentesco',adopt:'Adopción',pick:'Elegido por un emperador, el Senado, la corte o una emperatriz',force:'Ejército, golpe o guerra civil'};
+const E={nat:'Muerte natural',acc:'Accidente',sui:'Suicidio',kill:'Asesinado o ejecutado',battle:'Muerto en batalla',dep:'Depuesto, cegado o capturado',abd:'Abdicación'};
+const R={child:'Hijo',adopt:'Hijo adoptivo',grand:'Nieto',par:'Padre o madre',sib:'Hermano',neph:'Sobrino',uncle:'Tío',cous:'Primo',spouse:'Cónyuge',inlaw:'Familia política o por matrimonio',none:'Sin lazo familiar'};
+// Dates: astronomical years (27 BC = -0026). '~' known only to the year (c. YYYY), '^' known to the month, '%' month approximate (c. Month YYYY).
+// Row: name, house, spans [from,to,{s:side,k:rival,l:label}], acc, acc note, end, end note, relation key, relation text, flags (c co-ruler, k contested, w western emperor after 395; any flag puts the whole record in the side column, not counted), opts {du}
+const CO=l=>({s:1,l}),RV=l=>({s:1,k:1,l});
+const M=[
+['Augusto','jc',[['-0026-01-16','0014-08-19']],'force','Como Octavio, heredero adoptivo de Julio César, ganó las guerras civiles en Actium (31 a. C.); el Senado le dio el nombre de Augusto el 16 de enero del 27 a. C.','nat','Murió en Nola a los 75 años.','none','Primer emperador. Sobrino nieto e hijo adoptivo de Julio César, que fue dictador, no emperador.'],
+['Tiberio','jc',[['0014-09-17','0037-03-16']],'adopt','Adoptado por Augusto en el año 4, después de que murieran Gayo y Lucio, nietos de Augusto.','nat','Murió en Miseno a los 77 años; se rumoreó que lo asfixiaron.','adopt','Hijastro e hijo adoptivo de Augusto.'],
+['Calígula','jc',[['0037-03-18','0041-01-24']],'inh','Nombrado heredero conjunto con Gemelo, nieto de Tiberio; el Senado anuló el testamento y le dio el poder en solitario. Hizo matar a Gemelo.','kill','Apuñalado por oficiales de la guardia pretoriana encabezados por Casio Querea.','grand','Nieto adoptivo y sobrino nieto de Tiberio; hijo de Germánico.'],
+['Claudio','jc',[['0041-01-24','0054-10-13']],'force','Encontrado escondido en el palacio por la guardia pretoriana, que lo proclamó; el Senado cedió.','kill','Murió de repente, muy probablemente envenenado por su esposa Agripina.','uncle','Tío de Calígula.'],
+['Nerón','jc',[['0054-10-13','0068-06-09']],'adopt','Adoptado por Claudio en el 50, por delante del propio hijo de Claudio, Británico, que murió en el 55.','sui','Declarado enemigo público por el Senado cuando el ejército se pasó a Galba; se suicidó a las afueras de Roma.','adopt','Sobrino nieto, hijastro e hijo adoptivo de Claudio.'],
+['Galba','civ',[['0068-06-08','0069-01-15']],'force','Gobernador en Hispania que se alzó contra Nerón; reconocido por el Senado.','kill','Asesinado en el Foro por pretorianos pagados por Otón.','none','Sin lazo con Nerón.'],
+['Otón','civ',[['0069-01-15','0069-04-16']],'force','Proclamado por los pretorianos a los que había sobornado para matar a Galba.','sui','Se suicidó después de que su ejército perdiera ante el de Vitelio en la primera batalla de Bedriaco.','none','Sin lazo con Galba.'],
+['Vitelio','civ',[['0069-04-19','0069-12-20']],'force','Proclamado por las legiones del Rin en enero del 69; reconocido tras Bedriaco.','kill','Arrastrado por Roma y muerto por las tropas de Vespasiano.','none','Sin lazo con Otón.'],
+['Vespasiano','fla',[['0069-07-01','0079-06-23']],'force','Proclamado por las legiones de Egipto y Judea el 1 de julio del 69; sus tropas tomaron Roma en diciembre.','nat','Murió de enfermedad bromeando, según se cuenta, «creo que me estoy convirtiendo en un dios».','none','Sin lazo con Vitelio.'],
+['Tito','fla',[['0079-06-24','0081-09-13']],'inh','Hijo mayor, ya asociado al poder de su padre.','nat','Murió de fiebre.','child','Hijo de Vespasiano.'],
+['Domiciano','fla',[['0081-09-14','0096-09-18']],'inh','Hijo menor; sucedió a su hermano.','kill','Apuñalado en el palacio por funcionarios de la corte, con conocimiento de su esposa.','sib','Hermano de Tito.'],
+['Nerva','nan',[['0096-09-18','0098-01-27']],'pick','Anciano senador elegido por el Senado el día del asesinato de Domiciano.','nat','Murió de fiebre tras un ataque.','none','Sin lazo con Domiciano.'],
+['Trajano','nan',[['0098-01-28','0117-08-09']],'adopt','Gobernador de Germania Superior, adoptado por Nerva en octubre del 97 bajo la presión de los pretorianos.','nat','Murió en Selinunte de Cilicia, al volver de la guerra parta.','adopt','Hijo adoptivo de Nerva.'],
+['Adriano','nan',[['0117-08-11','0138-07-10']],'adopt','Su adopción la anunció Plotina, viuda de Trajano, solo después de la muerte de este; se dudó entonces y se duda hoy.','nat','Murió en Bayas tras una larga enfermedad.','adopt','Sobrino segundo, pupilo e hijo adoptivo de Trajano.'],
+['Antonino Pío','nan',[['0138-07-10','0161-03-07']],'adopt','Adoptado por Adriano en febrero de 138, con la condición de adoptar a Marco Aurelio y Lucio Vero.','nat','Murió en Lorium a los 74 años.','adopt','Hijo adoptivo de Adriano.'],
+['Marco Aurelio','nan',[['0161-03-07','0180-03-17']],'adopt','Adoptado por Antonino Pío en 138; insistió en compartir el poder con su hermano adoptivo Lucio Vero.','nat','Murió en campaña en el Danubio, en Vindobona o Sirmio.','adopt','Sobrino político, yerno e hijo adoptivo de Antonino Pío.'],
+['Lucio Vero','nan',[['0161-03-07','^0169-01-15']],'adopt','Adoptado por Antonino Pío con Marco; Marco lo hizo coemperador.','nat','Murió de enfermedad, probablemente la peste antonina, a comienzos de 169.','sib','Hermano adoptivo de Marco Aurelio.','c'],
+['Cómodo','nan',[['^0177-06-01','0180-03-17',CO('coemperador con su padre')],['0180-03-17','0192-12-31']],'inh','Coemperador a los 16 años; el primer emperador nacido de un emperador reinante.','kill','Estrangulado en el baño por el luchador Narciso, en un complot de su casa y del prefecto del pretorio.','child','Hijo de Marco Aurelio.'],
+['Pértinax','civ',[['0193-01-01','0193-03-28']],'pick','Prefecto de la ciudad, propuesto por los asesinos de Cómodo y aceptado por los pretorianos y el Senado.','kill','Muerto por los pretorianos cuando intentó disciplinarlos.','none','Sin lazo con Cómodo.'],
+['Didio Juliano','civ',[['0193-03-28','0193-06-01']],'force','Compró el trono cuando los pretorianos lo subastaron al mejor postor.','kill','Ejecutado por orden del Senado cuando Septimio Severo se acercaba a Roma.','none','Sin lazo con Pértinax.'],
+['Pescenio Níger','civ',[['%0193-04-15','~0194-05-01']],'force','Gobernador de Siria, proclamado por sus legiones.','kill','Derrotado en Issos por Severo; muerto en la huida.','none','Rival de Didio Juliano y de Severo.','k'],
+['Clodio Albino','civ',[['~0196-01-01','0197-02-19']],'force','Gobernador de Britania; césar de Severo desde 193, se proclamó augusto cuando Severo se volvió contra él.','sui','Derrotado en Lugdunum (Lyon); se suicidó.','none','Rival de Severo.','k'],
+['Septimio Severo','sev',[['0193-04-09','0211-02-04']],'force','Gobernador de Panonia Superior, proclamado por las legiones del Danubio; marchó sobre Roma y luego venció a Níger y Albino.','nat','Murió en York, en campaña en Britania.','none','Sin lazo con Didio Juliano.'],
+['Caracalla','sev',[['0198-01-28','0211-02-04',CO('coemperador con su padre')],['0211-02-04','0217-04-08']],'inh','Coemperador a los diez años; compartió el poder con su hermano Geta y luego lo hizo asesinar en brazos de su madre.','kill','Apuñalado por un soldado cerca de Carras, por orden de su prefecto del pretorio Macrino.','child','Hijo de Septimio Severo.'],
+['Geta','sev',[['^0209-10-15','0211-12-26']],'inh','Hecho coemperador en 209.','kill','Asesinado por orden de Caracalla.','child','Hijo de Septimio Severo.','c'],
+['Macrino','sol',[['0217-04-11','0218-06-08']],'force','Prefecto del pretorio, proclamado por el ejército tres días después del asesinato que había organizado; el primer emperador que no era senador.','kill','Derrotado cerca de Antioquía, capturado en la huida y ejecutado.','none','Sin lazo con Caracalla.'],
+['Diadumeniano','sol',[['^0218-05-15','^0218-06-15']],'inh','Hecho coemperador por su padre en mayo de 218.','kill','Capturado cuando huía hacia Partia y ejecutado.','child','Hijo de Macrino.','c',{du:'alrededor de un mes'}],
+['Heliogábalo','sev',[['0218-05-16','0222-03-13']],'force','Proclamado a los catorce años por la legión de Rafanea, presentado por su abuela Julia Mesa como hijo natural de Caracalla.','kill','Asesinado con su madre por los pretorianos.','none','Sin lazo con Macrino. Sobrino segundo de Caracalla.'],
+['Alejandro Severo','sev',[['0222-03-13','^0235-03-15']],'adopt','Adoptado por su primo Heliogábalo en 221 a instancias de su abuela.','kill','Asesinado con su madre por tropas amotinadas cerca de Maguncia.','adopt','Primo hermano e hijo adoptivo de Heliogábalo.'],
+['Maximino el Tracio','sol',[['^0235-03-15','%0238-06-01']],'force','Oficial de origen humilde, proclamado por el ejército del Rin que mató a Alejandro.','kill','Muerto por sus propias tropas mientras asediaba Aquilea.','none','Sin lazo con Alejandro Severo.'],
+['Gordiano I','gor',[['%0238-04-01','%0238-04-22']],'force','Anciano gobernador de África, proclamado en una revuelta; reconocido por el Senado.','sui','Se ahorcó al saber de la muerte de su hijo.','none','Rival de Maximino.','k',{du:'unas tres semanas'}],
+['Gordiano II','gor',[['%0238-04-01','%0238-04-22']],'inh','Proclamado con su padre.','battle','Muerto luchando contra el gobernador de Numidia a las afueras de Cartago.','child','Hijo de Gordiano I.','k',{du:'unas tres semanas'}],
+['Pupieno','sol',[['%0238-05-01','%0238-08-01']],'pick','Senador elegido por el Senado, con Balbino, para luchar contra Maximino.','kill','Torturado y muerto por los pretorianos.','none','Sin lazo con Maximino.'],
+['Balbino','sol',[['%0238-05-01','%0238-08-01']],'pick','Elegido por el Senado con Pupieno.','kill','Muerto con Pupieno por los pretorianos.','none','Colega de Pupieno.','c'],
+['Gordiano III','gor',[['%0238-08-01','%0244-02-15']],'force','Hecho césar a los trece años para contentar a la multitud; proclamado por los pretorianos cuando mataron a Pupieno y Balbino.','kill','Murió en la campaña persa: las fuentes romanas culpan a su prefecto Filipo; las persas dicen que cayó en batalla.','none','Sin lazo con Pupieno. Nieto de Gordiano I.'],
+['Filipo I','sol',[['%0244-02-15','%0249-09-15']],'force','Prefecto del pretorio, proclamado por el ejército tras la muerte de Gordiano III; celebró el milenario de Roma en 248.','battle','Muerto luchando contra Decio cerca de Verona.','none','Sin lazo con Gordiano III.'],
+['Filipo II','sol',[['%0247-07-15','%0249-09-15']],'inh','Hecho coemperador por su padre.','kill','Muerto por los pretorianos en Roma al conocerse la muerte de su padre.','child','Hijo de Filipo I.','c'],
+['Decio','sol',[['%0249-09-15','^0251-06-15']],'force','Enviado a calmar a las legiones del Danubio, que lo proclamaron; venció a Filipo.','battle','Muerto con su hijo luchando contra los godos en Abrito, el primer emperador muerto luchando contra un enemigo extranjero.','none','Sin lazo con Filipo.'],
+['Herenio Etrusco','sol',[['^0251-05-15','^0251-06-15']],'inh','Hecho coemperador por su padre.','battle','Muerto en Abrito con su padre.','child','Hijo de Decio.','c',{du:'alrededor de un mes'}],
+['Hostiliano','sol',[['^0251-06-15','%0251-07-15']],'pick','Hijo menor de Decio, adoptado y hecho coemperador por Galo.','nat','Murió de peste.','child','Hijo de Decio, adoptado por Galo.','c',{du:'alrededor de un mes'}],
+['Treboniano Galo','sol',[['^0251-06-15','%0253-08-01']],'force','Proclamado por el ejército tras Abrito.','kill','Asesinado por sus propias tropas en Interamna mientras Emiliano avanzaba.','none','Sin lazo con Decio.'],
+['Volusiano','sol',[['%0251-08-01','%0253-08-01']],'inh','Hecho coemperador por su padre.','kill','Asesinado con su padre.','child','Hijo de Galo.','c'],
+['Emiliano','sol',[['%0253-07-15','%0253-09-15']],'force','Gobernador de Mesia, proclamado tras vencer a los godos.','kill','Asesinado por sus tropas en Espoleto mientras Valeriano avanzaba.','none','Sin lazo con Galo.'],
+['Valeriano','lic',[['%0253-09-15','^0260-06-15']],'force','Comandante en el Rin, proclamado por sus tropas.','dep','Capturado por Sapor I de Persia cerca de Edesa; murió prisionero, el único emperador apresado vivo por un enemigo extranjero.','none','Sin lazo con Emiliano.'],
+['Galieno','lic',[['%0253-09-15','^0260-06-15',CO('coemperador con su padre')],['^0260-06-15','%0268-09-15']],'inh','Coemperador desde 253; reinó solo tras la captura de su padre, mientras la Galia y Palmira se separaban.','kill','Asesinado por sus propios oficiales mientras asediaba Milán.','child','Hijo de Valeriano.'],
+['Salonino','lic',[['%0260-09-01','%0260-10-01']],'inh','Proclamado en Colonia mientras Póstumo lo asediaba.','kill','Muerto cuando la ciudad lo entregó a Póstumo.','child','Hijo de Galieno.','c',{du:'alrededor de un mes'}],
+['Póstumo','brk',[['~0260-07-01','~0269-06-01']],'force','Gobernador en el Rin; fundó el Imperio galo secesionista.','kill','Muerto por sus tropas cuando no les dejó saquear Maguncia.','none','Emperador secesionista en la Galia.','k'],
+['Victorino','brk',[['~0269-06-01','~0271-03-01']],'force','Prefecto del pretorio del Imperio galo.','kill','Asesinado en Colonia por un oficial cuya esposa había seducido.','none','Emperador secesionista en la Galia.','k'],
+['Tétrico I','brk',[['~0271-03-01','~0274-03-01']],'pick','Gobernador de Aquitania, propuesto por la madre de Victorino.','abd','Se rindió a Aureliano en Châlons; perdonado, acabó como gobernador en Italia.','none','Emperador secesionista en la Galia.','k'],
+['Vabalato','brk',[['~0272-01-01','~0272-08-01']],'inh','Hijo de Odenato de Palmira; su madre Zenobia gobernó por él y se apoderó de Oriente.','dep','Capturado con Zenobia cuando Aureliano tomó Palmira.','none','Emperador secesionista en Palmira.','k',{du:'unos meses como augusto'}],
+['Claudio II','sol',[['%0268-09-15','%0270-08-15']],'force','Oficial del complot contra Galieno, proclamado por el ejército; venció a los godos en Naiso.','nat','Murió de peste en Sirmio.','none','Sin lazo con Galieno.'],
+['Quintilo','sol',[['%0270-08-15','%0270-09-15']],'pick','Proclamado por el Senado y las tropas de Italia.','sui','Murió en Aquilea, suicidado o asesinado, cuando el ejército se pasó a Aureliano.','sib','Hermano de Claudio II.','',{du:'alrededor de un mes'}],
+['Aureliano','sol',[['%0270-08-15','%0275-11-01']],'force','Jefe de caballería, proclamado por el ejército del Danubio; recuperó Palmira y la Galia y reunificó el imperio en 274.','kill','Asesinado cerca de Bizancio por oficiales que temían su castigo.','none','Sin lazo con Quintilo.'],
+['Tácito','sol',[['%0275-12-01','%0276-06-01']],'pick','Oficial anciano, elegido por el Senado según la tradición; más probablemente por el ejército.','nat','Murió en Capadocia, de fiebre o asesinado.','none','Sin lazo con Aureliano.'],
+['Floriano','sol',[['%0276-06-01','^0276-09-15']],'force','Tomó el poder sin esperar al Senado, mientras Probo era proclamado en Oriente.','kill','Muerto por sus propias tropas cerca de Tarso.','sib','Medio hermano, o quizá cuñado, de Tácito.','',{du:'88 días'}],
+['Probo','sol',[['%0276-06-01','%0282-09-15']],'force','Proclamado por los ejércitos de Oriente frente a Floriano.','kill','Asesinado por sus soldados en Sirmio.','none','Sin lazo con Floriano.'],
+['Caro','car',[['%0282-09-15','%0283-07-15']],'force','Prefecto del pretorio, proclamado por las tropas de Recia.','nat','Murió en Persia tras tomar Ctesifonte: de enfermedad, de una herida o, según las fuentes, por un rayo.','none','Sin lazo con Probo.'],
+['Carino','car',[['%0283-04-01','%0283-07-15',CO('coemperador con su padre')],['%0283-07-15','%0285-08-15']],'inh','Quedó al mando de Occidente cuando Caro marchó a Oriente; coemperador desde la primavera de 283.','kill','Ganó la batalla del Margo contra Diocleciano y luego fue asesinado, según se dice, por uno de sus oficiales.','child','Hijo de Caro.'],
+['Numeriano','car',[['%0283-07-15','^0284-11-15']],'inh','Hecho coemperador por su padre.','kill','Hallado muerto en su litera en la marcha de regreso de Persia; se culpó a su suegro, el prefecto Áper, a quien mató Diocleciano.','child','Hijo de Caro.','c'],
+['Diocleciano','tet',[['0284-11-20','%0285-08-15',RV('rival de Carino')],['%0285-08-15','0305-05-01']],'force','Jefe de la guardia, proclamado por el ejército de Oriente en Nicomedia; único gobernante tras la muerte de Carino. Compartió el poder con Maximiano desde 286 y añadió dos césares en 293.','abd','Abdicó con Maximiano; se retiró a su palacio de Split.','none','Sin lazo con Carino.'],
+['Maximiano','tet',[['0286-04-01','0305-05-01'],['^0306-11-01','0308-11-11']],'pick','Hecho coemperador por Diocleciano para Occidente.','sui','Abdicó con Diocleciano, volvió junto a su hijo Majencio, luego se rebeló contra Constantino y fue obligado a ahorcarse (310).','none','Colega de Diocleciano.','c'],
+['Carausio','brk',[['~0286-06-01','~0293-06-01']],'force','Almirante de la flota del Canal; se apoderó de Britania y del norte de la Galia.','kill','Asesinado por su ministro de finanzas, Alecto.','none','Emperador secesionista en Britania.','k'],
+['Alecto','brk',[['~0293-06-01','~0296-06-01']],'force','Asesinó a Carausio y se quedó con Britania.','battle','Muerto cuando Constancio I recuperó Britania.','none','Emperador secesionista en Britania.','k'],
+['Galerio','tet',[['0305-05-01','^0311-05-01']],'pick','César de Diocleciano desde 293; augusto principal tras su abdicación.','nat','Murió tras una larga enfermedad, días después de un edicto de tolerancia hacia los cristianos.','inlaw','Yerno de Diocleciano.'],
+['Constancio I','tet',[['0305-05-01','0306-07-25']],'pick','César de Maximiano desde 293; augusto de Occidente tras su abdicación.','nat','Murió en York, en campaña.','none','Colega de Galerio.','c'],
+['Severo II','tet',[['^0306-08-01','%0307-04-01']],'pick','Ascendido a augusto de Occidente por Galerio.','kill','Abandonado por su ejército al atacar a Majencio; se rindió y fue ejecutado.','none','Colega de Galerio.','c'],
+['Majencio','tet',[['0306-10-28','0312-10-28']],'force','Proclamado en Roma por los pretorianos; nunca reconocido por los demás emperadores.','battle','Se ahogó en el Tíber en su derrota ante Constantino en el puente Milvio.','child','Hijo de Maximiano.','k'],
+['Licinio','tet',[['0308-11-11','0324-09-19']],'pick','Hecho augusto por Galerio en la conferencia de Carnuntum; se quedó con Oriente en 313.','kill','Vencido por Constantino en Adrianópolis y Crisópolis; ejecutado en 325.','none','Colega de Galerio; cuñado de Constantino.','c'],
+['Domicio Alejandro','sol',[['~0308-01-01','~0310-01-01']],'force','Vicario de África, proclamado contra Majencio.','kill','Derrotado y estrangulado por el ejército de Majencio.','none','Usurpador en África.','k'],
+['Maximino II Daya','tet',[['~0310-01-01','%0313-07-15']],'pick','César de Galerio desde 305; tomó el título de augusto en 310.','nat','Vencido por Licinio; murió en Tarso.','neph','Sobrino de Galerio.','c'],
+['Constantino I','con',[['0306-07-25','^0311-05-01',CO('augusto en Occidente, reconocido como tal en 310')],['^0311-05-01','0337-05-22']],'force','Proclamado por el ejército de su padre en York en 306. A la muerte de Galerio, augusto principal; venció a Majencio en el puente Milvio (312) y a Licinio (324) y reunificó el imperio.','nat','Murió cerca de Nicomedia, bautizado en su lecho de muerte.','none','Sin lazo con Galerio. Hijo de Constancio I.'],
+['Valerio Valente','tet',[['^0316-10-15','%0317-01-01']],'pick','Hecho augusto por Licinio en su guerra con Constantino.','kill','Ejecutado cuando Licinio hizo la paz.','none','Nombrado por Licinio.','k'],
+['Martiniano','tet',[['^0324-07-15','0324-09-19']],'pick','Hecho augusto por Licinio en su última guerra con Constantino.','kill','Ejecutado en 325.','none','Nombrado por Licinio.','k'],
+['Constantino II','con',[['0337-09-09','^0340-04-01']],'inh','Proclamado con sus hermanos después de que el ejército matara a la mayoría de sus parientes varones; se quedó el extremo occidental.','battle','Muerto en una emboscada cerca de Aquilea al invadir las tierras de su hermano Constante.','child','Hijo de Constantino I.','c'],
+['Constante I','con',[['0337-09-09','^0350-01-18']],'inh','Proclamado con sus hermanos; se quedó Italia y África, y todo Occidente en 340.','kill','Derrocado por Magnencio y muerto cuando huía a Hispania.','child','Hijo de Constantino I.','c'],
+['Constancio II','con',[['0337-09-09','0361-11-03']],'inh','Proclamado con sus hermanos tras la matanza de sus parientes varones; se quedó Oriente, y todo el imperio desde 353.','nat','Murió de fiebre en Cilicia cuando marchaba contra Juliano, tras nombrarlo heredero.','child','Hijo de Constantino I.'],
+['Magnencio','sol',[['0350-01-18','0353-08-10']],'force','Jefe militar que derrocó a Constante en Occidente.','sui','Vencido en Mursa y en Mons Seleuci; se suicidó.','none','Usurpador en Occidente.','k'],
+['Vetranión','sol',[['0350-03-01','0350-12-25']],'force','Proclamado en el Danubio, quizá a instancias de la hermana de Constancio.','abd','Renunció a la púrpura ante Constancio en Naiso y se retiró.','none','Usurpador en el Danubio.','k'],
+['Nepociano','con',[['0350-06-03','0350-06-30']],'force','Se apoderó de Roma contra Magnencio.','kill','Muerto por las tropas de Magnencio.','none','Sobrino de Constantino I.','k',{du:'27 días'}],
+['Juliano','con',[['^0360-02-15','0361-11-03',RV('proclamado por sus tropas en París, rival de Constancio')],['0361-11-03','0363-06-26']],'force','Proclamado augusto por su ejército en la Galia en 360; la guerra civil solo se evitó por la muerte de Constancio.','battle','Herido de muerte luchando contra los persas cerca de Samarra.','cous','Primo de Constancio II; el último emperador pagano.'],
+['Joviano','sol',[['0363-06-27','0364-02-17']],'pick','Oficial elegido por los jefes del ejército en Persia.','nat','Hallado muerto en Dadastana, por los humos de un brasero o por comida en mal estado.','none','Sin lazo con Juliano.'],
+['Valentiniano I','vlt',[['0364-02-26','0375-11-17']],'pick','Oficial elegido por los jefes del ejército en Nicea; dio Oriente a su hermano.','nat','Murió de un ataque mientras gritaba a unos enviados de los cuados.','none','Sin lazo con Joviano.'],
+['Valente','vlt',[['0364-03-28','0375-11-17',CO('emperador en Oriente bajo su hermano')],['0375-11-17','0378-08-09']],'pick','Hecho coemperador para Oriente por su hermano; emperador principal tras su muerte.','battle','Muerto en Adrianópolis luchando contra los godos; su cuerpo nunca se encontró.','sib','Hermano de Valentiniano I.'],
+['Procopio','con',[['0365-09-28','0366-05-27']],'force','Se apoderó de Constantinopla contra Valente.','kill','Traicionado por sus oficiales y ejecutado.','none','Primo de Juliano por parte de madre.','k'],
+['Graciano','vlt',[['0367-08-24','0383-08-25']],'inh','Hecho augusto por su padre a los ocho años; principal en Occidente desde 375 y emperador principal tras Adrianópolis.','kill','Abandonado por su ejército en la revuelta de Magno Máximo; asesinado en Lyon.','child','Hijo de Valentiniano I.','c'],
+['Valentiniano II','vlt',[['0375-11-22','0392-05-15']],'inh','Proclamado a los cuatro años por el ejército de su padre; reinó en Occidente desde 388 bajo el general Arbogastes.','kill','Hallado ahorcado en Vienne; suicidio o asesinato.','child','Hijo de Valentiniano I.','c'],
+['Teodosio I','the',[['0379-01-19','0395-01-17']],'pick','General hecho augusto para Oriente por Graciano tras Adrianópolis.','nat','Murió en Milán, el último emperador que gobernó ambas mitades del imperio.','none','Sin lazo con Valente. Casado con Gala, hermana de Valentiniano II.'],
+['Magno Máximo','sol',[['0383-08-25','0388-08-28']],'force','Comandante en Britania, proclamado por sus tropas; derrocó a Graciano.','kill','Vencido por Teodosio y ejecutado en Aquilea.','none','Usurpador en Occidente.','k'],
+['Eugenio','sol',[['0392-08-22','0394-09-06']],'pick','Profesor de retórica alzado por el general Arbogastes.','kill','Vencido por Teodosio en el Frígido y decapitado.','none','Usurpador en Occidente.','k'],
+['Arcadio','the',[['0383-01-16','0395-01-17',CO('coemperador con su padre')],['0395-01-17','0408-05-01']],'inh','Coemperador desde 383; se quedó Oriente cuando el imperio se dividió definitivamente.','nat','Murió en Constantinopla.','child','Hijo de Teodosio I.'],
+['Honorio','the',[['0393-01-23','0423-08-15']],'inh','Coemperador desde 393; se quedó Occidente.','nat','Murió de enfermedad en Rávena.','child','Hijo de Teodosio I.','w'],
+['Constantino III','sol',[['~0407-01-01','~0411-09-01']],'force','Soldado proclamado en Britania; dominó la Galia e Hispania.','kill','Se rindió en Arlés y fue ejecutado.','none','Usurpador en Occidente.','wk'],
+['Teodosio II','the',[['0402-01-10','0408-05-01',CO('coemperador con su padre')],['0408-05-01','0450-07-28']],'inh','Coemperador siendo bebé; construyó las murallas terrestres de Constantinopla y el Código Teodosiano.','acc','Murió tras una caída del caballo.','child','Hijo de Arcadio.'],
+['Constancio III','the',[['0421-02-08','0421-09-02']],'pick','General hecho coemperador por Honorio, con cuya hermana Gala Placidia se había casado.','nat','Murió de enfermedad.','inlaw','Cuñado de Honorio.','w'],
+['Juan','sol',[['0423-11-20','%0425-05-01']],'pick','Alto funcionario proclamado en Roma a la muerte de Honorio.','kill','Capturado por un ejército de Oriente y ejecutado.','none','Usurpador en Occidente.','wk'],
+['Valentiniano III','the',[['0425-10-23','0455-03-16']],'inh','Instalado por un ejército de su primo Teodosio II.','kill','Asesinado en Roma por seguidores del general Aecio, al que él había matado.','neph','Sobrino de Honorio.','w'],
+['Marciano','the',[['0450-08-25','0457-01-27']],'pick','Oficial elegido por Pulqueria, hermana de Teodosio, que se casó con él, y por el general Aspar.','nat','Murió de enfermedad.','inlaw','Cuñado de Teodosio II por su matrimonio con Pulqueria.'],
+['Petronio Máximo','wst',[['0455-03-17','0455-05-31']],'force','Senador detrás del asesinato de Valentiniano III.','kill','Lapidado por una multitud romana cuando se acercaban los vándalos.','none','Emperador de Occidente.','w'],
+['Avito','wst',[['0455-07-09','0456-10-17']],'pick','Proclamado en la Galia con apoyo visigodo.','dep','Depuesto por Ricimero y Mayoriano; hecho obispo.','none','Emperador de Occidente.','w'],
+['Mayoriano','wst',[['0457-12-28','0461-08-02']],'pick','General elevado por Ricimero.','kill','Depuesto y ejecutado por Ricimero.','none','Emperador de Occidente.','w'],
+['Libio Severo','wst',[['0461-11-19','0465-11-14']],'pick','Senador alzado por Ricimero.','nat','Murió en Roma.','none','Emperador de Occidente.','w'],
+['Antemio','wst',[['0467-04-12','0472-07-11']],'pick','General de Oriente enviado por León I.','kill','Decapitado después de que Ricimero tomara Roma.','none','Emperador de Occidente.','w'],
+['Olibrio','wst',[['%0472-04-15','0472-11-02']],'pick','Senador alzado por Ricimero.','nat','Murió de hidropesía.','none','Emperador de Occidente.','w'],
+['Glicerio','wst',[['0473-03-03','0474-06-24']],'pick','Oficial alzado por el general Gundobado.','dep','Depuesto por Julio Nepote; hecho obispo.','none','Emperador de Occidente.','w'],
+['Julio Nepote','wst',[['0474-06-24','0475-08-28']],'pick','Gobernador de Dalmacia, enviado por León I.','dep','Expulsado por su general Orestes; mantuvo el título en Dalmacia hasta que lo asesinaron en 480.','none','Emperador de Occidente.','w'],
+['Rómulo Augústulo','wst',[['0475-10-31','0476-09-04']],'pick','Niño alzado por su padre Orestes.','dep','Depuesto por Odoacro, que envió las insignias imperiales a Constantinopla.','none','Último emperador de Occidente.','w'],
+['León I','leo',[['0457-02-07','0474-01-18']],'pick','Oficial elegido por el general Aspar, al que luego hizo matar.','nat','Murió de disentería.','none','Sin lazo con Marciano.'],
+['León II','leo',[['0473-11-17','0474-01-18',CO('coemperador con su abuelo')],['0474-01-18','^0474-11-15']],'inh','Coemperador a los seis años.','nat','Murió de enfermedad a los siete años.','grand','Nieto de León I.'],
+['Zenón','leo',[['0474-01-29','^0474-11-15',CO('coemperador con su hijo')],['^0474-11-15','0475-01-09'],['^0476-08-15','0491-04-09']],'pick','General isaurio y yerno de León I, coronado coemperador por su propio hijo pequeño a petición del Senado.','nat','Huyó del golpe de Basilisco en 475 y volvió en 476; murió de disentería o de epilepsia.','par','Padre de León II.'],
+['Basilisco','leo',[['0475-01-09','^0476-08-15']],'force','Tomó el trono en un golpe palaciego con su hermana Verina, viuda de León I.','dep','Depuesto al volver Zenón; murió de hambre con su familia en una fortaleza de Capadocia.','inlaw','Cuñado de León I; sin lazo de sangre con Zenón.'],
+['Anastasio I','leo',[['0491-04-11','0518-07-09']],'pick','Funcionario de palacio elegido por Ariadna, viuda de Zenón, que se casó con él.','nat','Murió hacia los 88 años.','inlaw','Se casó con la viuda de Zenón.'],
+['Justino I','jus',[['0518-07-10','0527-08-01']],'pick','Hijo de un campesino analfabeto que llegó a mandar la guardia de palacio; elegido por la corte.','nat','Murió de una vieja herida.','none','Sin lazo con Anastasio.'],
+['Justiniano I','jus',[['0527-04-01','0527-08-01',CO('coemperador con su tío')],['0527-08-01','0565-11-14']],'adopt','Sobrino de Justino, probablemente adoptado; reconquistó África e Italia y construyó Santa Sofía.','nat','Murió hacia los 83 años.','neph','Sobrino y probablemente hijo adoptivo de Justino I.'],
+['Justino II','jus',[['0565-11-14','0578-10-05']],'inh','Sobrino, presente cuando murió Justiniano; aclamado por el Senado.','nat','Enloqueció en 574; su esposa Sofía y Tiberio gobernaron por él hasta su muerte.','neph','Sobrino de Justiniano I.'],
+['Tiberio II','jus',[['0578-09-26','0578-10-05',CO('coemperador con Justino II')],['0578-10-05','0582-08-14']],'adopt','Jefe de la guardia, adoptado por Justino II y hecho césar en 574.','nat','Murió, según se dijo, por comida en mal estado.','adopt','Hijo adoptivo de Justino II.'],
+['Mauricio','jus',[['0582-08-13','0602-11-27']],'pick','General elegido por Tiberio en su lecho de muerte, que lo casó con su hija.','kill','Ejecutado por Focas tras ver matar a sus cinco hijos menores.','inlaw','Yerno de Tiberio II.'],
+['Focas','sol',[['0602-11-23','0610-10-05']],'force','Oficial subalterno al frente de un motín del ejército del Danubio.','kill','Derrocado por Heraclio y decapitado.','none','Sin lazo con Mauricio.'],
+['Heraclio','her',[['0610-10-05','0641-02-11']],'force','Hijo del exarca de África; navegó hasta Constantinopla y derrocó a Focas.','nat','Murió de enfermedad tras perder Siria y Egipto ante los árabes.','none','Sin lazo con Focas.'],
+['Heraclio Constantino','her',[['0613-01-22','0641-02-11',CO('coemperador con su padre')],['0641-02-11','0641-05-25']],'inh','Coemperador desde la infancia; compartió el trono con su medio hermano.','nat','Murió de tuberculosis; el rumor culpó a su madrastra Martina.','child','Hijo de Heraclio.'],
+['Heraclonas','her',[['0638-07-04','0641-05-25',CO('coemperador con su padre y su hermano')],['0641-05-25','%0641-11-05']],'inh','Hijo de Heraclio y Martina; reinó con ella tras la muerte de su medio hermano.','dep','Depuesto tras un motín; le cortaron la nariz y fue desterrado a Rodas.','sib','Medio hermano de Heraclio Constantino.'],
+['Constante II','her',[['^0641-09-15','0668-07-15']],'inh','Coronado a los once años bajo la presión del ejército y el Senado; emperador único tras la caída de Heraclonas.','kill','Asesinado en el baño en Siracusa.','neph','Sobrino de Heraclonas; hijo de Heraclio Constantino.'],
+['Constantino IV','her',[['0654-04-13','^0668-09-15',CO('coemperador con su padre')],['^0668-09-15','%0685-07-10']],'inh','Coemperador desde 654; derrotó el asedio árabe de Constantinopla.','nat','Murió de disentería.','child','Hijo de Constante II.'],
+['Justiniano II','her',[['^0685-07-15','~0695-06-01'],['%0705-08-21','0711-11-04']],'inh','Sucedió a su padre a los dieciséis años; volvió en 705 con ayuda búlgara, con una nariz de oro.','kill','Derrocado por primera vez en 695, con la nariz cortada; ejecutado en 711 por los hombres de Filípico, fin de la dinastía.','child','Hijo de Constantino IV.'],
+['Leoncio','sol',[['~0695-06-01','~0698-06-01']],'force','General que derrocó a Justiniano II.','dep','Derrocado, con la nariz cortada y enviado a un monasterio; ejecutado por Justiniano II en 706.','none','Sin lazo con Justiniano II.'],
+['Tiberio III','sol',[['~0698-06-01','%0705-08-21']],'force','Oficial naval proclamado por la flota tras la pérdida de Cartago.','kill','Capturado y ejecutado por Justiniano II a su regreso.','none','Sin lazo con Leoncio.'],
+['Filípico','sol',[['0711-11-04','0713-06-03']],'force','Oficial exiliado que encabezó la revuelta contra Justiniano II.','dep','Cegado y depuesto por oficiales del ejército del Opsikion.','none','Sin lazo con Justiniano II.'],
+['Anastasio II','sol',[['0713-06-04','%0715-10-01']],'pick','Secretario imperial elegido por los conjurados.','dep','Depuesto por el ejército y hecho monje; ejecutado en 719 tras intentar volver.','none','Sin lazo con Filípico.'],
+['Teodosio III','sol',[['%0715-10-01','0717-03-25']],'force','Funcionario de impuestos proclamado, contra su voluntad, por la flota rebelde.','abd','Abdicó en favor de León III y se hizo monje, luego obispo.','none','Sin lazo con Anastasio II.'],
+['León III','isa',[['0717-03-25','0741-06-18']],'force','General que marchó sobre Constantinopla; derrotó el gran asedio árabe de 717-718 e inició la iconoclasia.','nat','Murió de hidropesía.','none','Sin lazo con Teodosio III.'],
+['Constantino V','isa',[['0720-03-31','0741-06-18',CO('coemperador con su padre')],['0741-06-18','0775-09-14']],'inh','Coemperador desde la infancia; recuperó la capital de manos de Artabasdo en 743.','nat','Murió en campaña contra los búlgaros.','child','Hijo de León III.'],
+['Artabasdo','isa',[['^0741-06-15','0743-11-02']],'force','General y cuñado de Constantino V; se apoderó de Constantinopla.','dep','Cegado y enviado a un monasterio.','inlaw','Cuñado de Constantino V.','k'],
+['León IV','isa',[['0751-06-06','0775-09-14',CO('coemperador con su padre')],['0775-09-14','0780-09-08']],'inh','Coemperador desde la infancia.','nat','Murió de fiebre, según se dijo por llevar una corona enjoyada.','child','Hijo de Constantino V.'],
+['Constantino VI','isa',[['0776-04-14','0780-09-08',CO('coemperador con su padre')],['0780-09-08','0797-08-19']],'inh','Sucedió a los nueve años bajo su madre Irene.','dep','Cegado por orden de su madre en la misma sala donde había nacido; murió de las heridas.','child','Hijo de León IV.'],
+['Irene','isa',[['0797-08-19','0802-10-31']],'force','Hizo cegar a su hijo y reinó sola, la primera mujer que gobernó el imperio en su propio nombre.','dep','Depuesta por Nicéforo; desterrada a Lesbos.','par','Madre de Constantino VI.'],
+['Nicéforo I','nik',[['0802-10-31','0811-07-26']],'force','Ministro de finanzas que derrocó a Irene en un golpe palaciego.','battle','Muerto por los búlgaros en Pliska; el kan Krum convirtió su cráneo en copa.','none','Sin lazo con Irene.'],
+['Estauracio','nik',[['0803-12-25','0811-07-26',CO('coemperador con su padre')],['0811-07-28','0811-10-02']],'inh','Coemperador desde 803; herido en Pliska.','abd','Paralizado por su herida; obligado a abdicar, se hizo monje.','child','Hijo de Nicéforo I.'],
+['Miguel I Rangabé','nik',[['0811-10-02','0813-07-11']],'force','Proclamado por funcionarios y oficiales frente a su cuñado moribundo.','abd','Abdicó tras la derrota ante los búlgaros en Versinikia; se hizo monje.','inlaw','Cuñado de Estauracio.'],
+['León V','sol',[['0813-07-11','0820-12-25']],'force','General proclamado por el ejército tras Versinikia.','kill','Asesinado en una capilla del palacio el día de Navidad.','none','Sin lazo con Miguel I.'],
+['Miguel II','amo',[['0820-12-25','0829-10-02']],'force','General condenado de León, sacado de la cárcel, aún encadenado, por los hombres que asesinaron a León.','nat','Murió de una enfermedad renal.','none','Sin lazo con León V.'],
+['Teófilo','amo',[['0821-05-12','0829-10-02',CO('coemperador con su padre')],['0829-10-02','0842-01-20']],'inh','Coemperador desde 821.','nat','Murió de disentería.','child','Hijo de Miguel II.'],
+['Miguel III','amo',[['0840-05-16','0842-01-20',CO('coemperador con su padre')],['0842-01-20','0867-09-24']],'inh','Sucedió a los dos años bajo su madre Teodora, que restauró los iconos en 843.','kill','Asesinado en su alcoba por Basilio, su coemperador y favorito.','child','Hijo de Teófilo.'],
+['Basilio I','mac',[['0866-05-26','0867-09-24',CO('coemperador con Miguel III')],['0867-09-24','0886-08-29']],'force','Mozo de cuadra de origen campesino que se convirtió en favorito de Miguel III, fue adoptado y coronado coemperador, y luego lo asesinó.','acc','Murió tras un accidente de caza, arrastrado por un ciervo.','adopt','Hijo adoptivo de Miguel III.'],
+['León VI','mac',[['0870-01-06','0886-08-29',CO('coemperador con su padre')],['0886-08-29','0912-05-11']],'inh','Coemperador desde 870; los rumores lo hacían hijo de Miguel III.','nat','Murió de enfermedad.','child','Hijo de Basilio I.'],
+['Alejandro','mac',[['^0879-10-01','0912-05-11',CO('coemperador con su padre y su hermano')],['0912-05-11','0913-06-06']],'inh','Coemperador desde 879.','nat','Murió de agotamiento tras un partido de polo.','sib','Hermano de León VI.'],
+['Constantino VII','mac',[['0908-05-15','0913-06-06',CO('coemperador con su padre y su tío')],['0913-06-06','0920-12-17'],['0920-12-17','0944-12-20',CO('emperador menor bajo Romano I')],['0944-12-20','0959-11-09']],'inh','Nacido en la cámara de púrpura, de ahí Porfirogéneta; sucedió a los siete años y Romano I lo apartó durante 24 años.','nat','Murió de enfermedad.','neph','Sobrino de Alejandro.'],
+['Romano I Lecapeno','mm',[['0920-12-17','0944-12-20']],'force','Almirante que tomó el palacio, casó a su hija con el niño Constantino VII y se hizo coronar emperador principal.','dep','Depuesto por sus propios hijos y enviado a un monasterio.','inlaw','Suegro de Constantino VII.'],
+['Romano II','mac',[['0945-04-06','0959-11-09',CO('coemperador con su padre')],['0959-11-09','0963-03-15']],'inh','Coemperador desde 945.','nat','Murió joven, quizá envenenado.','child','Hijo de Constantino VII.'],
+['Nicéforo II Focas','mm',[['0963-08-16','0969-12-11']],'force','Gran general proclamado por su ejército; se casó con Teófano, viuda de Romano II, y reinó por encima de sus hijos pequeños.','kill','Asesinado en su alcoba por su sobrino Tzimisces, con la ayuda de Teófano.','inlaw','Se casó con la viuda de Romano II.'],
+['Juan I Tzimisces','mm',[['0969-12-11','0976-01-10']],'force','Asesinó a su tío Nicéforo; se casó con Teodora, hija de Constantino VII, para unirse a la dinastía.','nat','Murió de enfermedad, quizá envenenado.','neph','Sobrino de Nicéforo II.'],
+['Basilio II','mac',[['0960-04-22','0976-01-10',CO('emperador menor bajo su padre y sus padrastros')],['0976-01-10','1025-12-15']],'inh','Coemperador desde 960, por fin emperador principal a los dieciocho años; conquistó Bulgaria.','nat','Murió soltero y sin hijos.','inlaw','Hijastro de Nicéforo II; sobrino político de Juan I.'],
+['Constantino VIII','mac',[['0962-03-30','1025-12-15',CO('emperador menor junto a su hermano')],['1025-12-15','1028-11-12']],'inh','Coemperador durante 63 años antes de reinar.','nat','Murió tras casar a su hija Zoe con Romano Argiro.','sib','Hermano de Basilio II.'],
+['Romano III Argiro','mm',[['1028-11-12','1034-04-11']],'pick','Prefecto de la ciudad obligado por el moribundo Constantino VIII a divorciarse y casarse con Zoe.','kill','Hallado ahogado en el baño, según se dijo por orden de Zoe.','inlaw','Yerno de Constantino VIII.'],
+['Miguel IV','mm',[['1034-04-12','1041-12-10']],'pick','Joven amante de Zoe; ella se casó con él el día en que murió Romano.','nat','Murió de epilepsia e hidropesía, tras hacerse monje.','spouse','Segundo marido de la viuda de Romano III.'],
+['Miguel V','mm',[['1041-12-13','1042-04-21']],'adopt','Sobrino de Miguel IV, adoptado por Zoe.','dep','Derrocado por un levantamiento en Constantinopla tras desterrar a Zoe; cegado y hecho monje.','neph','Sobrino de Miguel IV.'],
+['Zoe','mac',[['1042-04-21','1042-06-11'],['1042-06-11','^1050-06-15',CO('emperatriz junto a su tercer marido')]],'force','Traída de vuelta por el pueblo de Constantinopla, que no aceptó su destierro, para reinar con su hermana Teodora.','nat','Murió en 1050, aún emperatriz.','par','Madre adoptiva de Miguel V.'],
+['Constantino IX Monómaco','mm',[['1042-06-11','1055-01-11']],'pick','Senador elegido por Zoe como su tercer marido.','nat','Murió de enfermedad.','spouse','Tercer marido de Zoe.'],
+['Teodora','mac',[['1042-04-21','1042-06-11',CO('coemperatriz con su hermana')],['1055-01-11','1056-08-31']],'force','Tomó el poder con la guardia de palacio a la muerte de Constantino IX, la última de la línea macedonia.','nat','Murió tras designar a Miguel VI.','inlaw','Cuñada de Constantino IX.'],
+['Miguel VI','sol',[['1056-08-22','1057-08-30']],'pick','Anciano funcionario elegido por Teodora en su lecho de muerte.','abd','Cedió ante Isaac Comneno tras la revuelta de los generales; se hizo monje.','none','Sin lazo con Teodora.'],
+['Isaac I Comneno','kom',[['1057-09-01','1059-11-22']],'force','General proclamado por el ejército de Oriente.','abd','Abdicó por enfermedad y se hizo monje.','none','Sin lazo con Miguel VI.'],
+['Constantino X Ducas','duk',[['1059-11-23','1067-05-23']],'pick','Designado por Isaac I al abdicar.','nat','Murió de enfermedad.','none','Sin lazo con Isaac I.'],
+['Eudoxia Macrembolitisa','duk',[['1067-05-23','1067-12-31']],'pick','Reinó como regente de sus hijos, como había dispuesto Constantino X.','dep','Se casó con Romano Diógenes, rompiendo su juramento de no volver a casarse; enviada a un convento en 1071.','spouse','Viuda de Constantino X.'],
+['Romano IV Diógenes','sol',[['1068-01-01','1071-08-26']],'pick','General elegido por Eudoxia, que se casó con él.','dep','Capturado por los selyúcidas en Manzikert; liberado, fue depuesto y cegado, y murió de ello.','spouse','Segundo marido de Eudoxia.'],
+['Miguel VII Ducas','duk',[['~1060-01-01','1071-10-01',CO('emperador menor bajo su padre y su padrastro')],['1071-10-01','%1078-03-31']],'inh','Proclamado emperador único por su tío Juan Ducas tras Manzikert.','abd','Obligado a abdicar por las revueltas; se hizo monje.','inlaw','Hijastro de Romano IV.'],
+['Nicéforo III Botaniates','sol',[['1078-04-03','1081-04-01']],'force','General que marchó sobre la capital; se casó con la esposa de Miguel VII, María de Alania.','abd','Abdicó en favor de Alejo Comneno; se hizo monje.','inlaw','Se casó con la esposa de Miguel VII.'],
+['Alejo I Comneno','kom',[['1081-04-01','1118-08-15']],'force','General que tomó Constantinopla con su ejército; sobrino de Isaac I, casado con una Ducas.','nat','Murió de enfermedad.','none','Sin lazo con Nicéforo III.'],
+['Juan II Comneno','kom',[['^1092-09-15','1118-08-15',CO('coemperador con su padre')],['1118-08-15','1143-04-08']],'inh','Se apoderó del palacio mientras su padre moría, frente a su madre y su hermana Ana.','acc','Murió de una herida de su propia flecha envenenada mientras cazaba.','child','Hijo de Alejo I.'],
+['Manuel I Comneno','kom',[['1143-04-08','1180-09-24']],'inh','Hijo menor, elegido en el lecho de muerte de su padre por delante de un hermano mayor.','nat','Murió de fiebre.','child','Hijo de Juan II.'],
+['Alejo II Comneno','kom',[['~1171-01-01','1180-09-24',CO('coemperador con su padre')],['1180-09-24','%1183-09-15']],'inh','Sucedió a los once años.','kill','Estrangulado por orden de Andrónico.','child','Hijo de Manuel I.'],
+['Andrónico I Comneno','kom',[['%1183-09-15','1185-09-12']],'force','Primo exiliado de Manuel; tomó el poder como regente y luego hizo matar al niño emperador.','kill','Linchado por el pueblo de Constantinopla.','cous','Primo de Alejo II (una generación por encima).'],
+['Isaac II Ángelo','ang',[['1185-09-12','1195-04-08'],['1203-07-19','%1204-01-27',CO('restaurado junto a su hijo')]],'force','Proclamado en Santa Sofía por la multitud alzada contra Andrónico.','dep','Cegado y depuesto por su hermano en 1195; restaurado por los cruzados en 1203, depuesto de nuevo, murió.','cous','Primo lejano de Andrónico I, a través de Alejo I.'],
+['Alejo III Ángelo','ang',[['1195-04-08','1203-07-17']],'force','Cegó y depuso a su hermano.','dep','Huyó cuando atacó la Cuarta Cruzada; más tarde capturado y enviado a un monasterio.','sib','Hermano de Isaac II.'],
+['Alejo IV Ángelo','ang',[['1203-07-19','1204-01-27']],'force','Traído de vuelta por la Cuarta Cruzada con su padre ciego.','kill','Estrangulado en prisión por Alejo V.','neph','Sobrino de Alejo III.'],
+['Alejo V Ducas','sol',[['1204-01-28','1204-04-12']],'force','Cortesano que encabezó una revuelta contra el títere de los cruzados.','kill','Huyó cuando los cruzados tomaron la ciudad; capturado y arrojado desde la columna de Teodosio.','inlaw','Yerno de Alejo III; sin lazo con Alejo IV.'],
+['Teodoro I Láscaris','las',[['%1204-08-15','^1221-11-15']],'force','Yerno de Alejo III; organizó la resistencia en Nicea y fue coronado en 1208.','nat','Murió de enfermedad.','none','Sin lazo con Alejo V.'],
+['Juan III Vatatzés','las',[['^1221-12-15','1254-11-03']],'pick','Heredero elegido y yerno de Teodoro I, por delante de los hermanos de este.','nat','Murió de epilepsia.','inlaw','Yerno de Teodoro I.'],
+['Teodoro II Láscaris','las',[['1254-11-03','1258-08-16']],'inh','Hijo único.','nat','Murió de epilepsia.','child','Hijo de Juan III.'],
+['Juan IV Láscaris','las',[['1258-08-16','1259-01-01'],['1259-01-01','1261-12-25',CO('emperador menor bajo Miguel VIII')]],'inh','Sucedió a los siete años.','dep','Cegado por orden de Miguel VIII el día en que cumplía once años; vivió como monje.','child','Hijo de Teodoro II.'],
+['Miguel VIII Paleólogo','pal',[['1259-01-01','1282-12-11']],'force','Regente que se hizo coronar coemperador y luego emperador principal; recuperó Constantinopla en 1261.','nat','Murió en campaña en Tracia.','none','Sin lazo cercano con Juan IV; descendiente de Alejo III.'],
+['Andrónico II Paleólogo','pal',[['1272-11-08','1282-12-11',CO('coemperador con su padre')],['1282-12-11','1328-05-24']],'inh','Coemperador desde 1272.','dep','Depuesto por su nieto tras una guerra civil; se hizo monje.','child','Hijo de Miguel VIII.'],
+['Miguel IX Paleólogo','pal',[['1294-05-21','1320-10-12']],'inh','Coemperador con su padre.','nat','Murió antes que su padre, de pena, según se dijo, por la muerte violenta de su hijo Manuel.','child','Hijo de Andrónico II.','c'],
+['Andrónico III Paleólogo','pal',[['1328-05-24','1341-06-15']],'force','Ganó una guerra civil contra su abuelo.','nat','Murió de enfermedad.','grand','Nieto de Andrónico II.'],
+['Juan V Paleólogo','pal',[['1341-06-15','1347-02-08'],['1347-02-08','1354-12-10',CO('emperador menor bajo Juan VI')],['1354-12-10','1376-08-12'],['1379-07-01','1390-04-14'],['1390-09-17','1391-02-16']],'inh','Sucedió a los nueve años; su reinado lo interrumpieron Juan VI, su hijo Andrónico IV y su nieto Juan VII.','nat','Murió de enfermedad, después de que el sultán otomano lo obligara a derribar sus nuevas fortificaciones.','child','Hijo de Andrónico III.'],
+['Juan VI Cantacuceno','kan',[['1341-10-26','1347-02-08',RV('proclamado contra la regencia de Ana de Saboya')],['1347-02-08','1354-12-10']],'force','Regente que ganó una guerra civil contra la madre del niño Juan V y se convirtió en emperador principal.','abd','Obligado a abdicar; se hizo monje y escribió una historia de su tiempo.','inlaw','Suegro de Juan V.'],
+['Mateo Cantacuceno','kan',[['^1353-04-15','^1357-12-15']],'inh','Coronado coemperador por su padre.','abd','Renunció a su pretensión tras ser capturado.','child','Hijo de Juan VI.','c'],
+['Andrónico IV Paleólogo','pal',[['1376-08-12','1379-07-01']],'force','Se rebeló con ayuda otomana y genovesa y encarceló a su padre.','dep','Expulsado cuando su padre escapó; más tarde recibió un infantazgo en Selimbria.','child','Hijo de Juan V.'],
+['Juan VII Paleólogo','pal',[['1390-04-14','1390-09-17']],'force','Tomó Constantinopla a su abuelo con apoyo otomano.','dep','Expulsado por su tío Manuel II; luego regente (1399-1403) y señor de Tesalónica.','grand','Nieto de Juan V.'],
+['Manuel II Paleólogo','pal',[['1373-09-25','1391-02-16',CO('coemperador con su padre')],['1391-02-16','1425-07-21']],'inh','Coemperador desde 1373; recorrió Europa occidental buscando ayuda contra los otomanos.','nat','Murió como monje tras un ataque.','child','Hijo de Juan V.'],
+['Juan VIII Paleólogo','pal',[['1425-07-21','1448-10-31']],'inh','Hijo mayor; aceptó la unión con la Iglesia de Occidente en Florencia en 1439.','nat','Murió sin hijos.','child','Hijo de Manuel II.'],
+['Constantino XI Paleólogo','pal',[['1449-01-06','1453-05-29']],'inh','Hermano, elegido con el respaldo de su madre; proclamado en Mistrá.','battle','Murió luchando cuando los otomanos asaltaron Constantinopla; su cuerpo nunca se identificó.','sib','Hermano de Juan VIII.']
+].map(r=>{const f=r[9]||'',o=r[10]||{};const all=/[kcw]/.test(f);return {n:r[0],h:r[1],s:r[2].map(([a,b,x])=>({a,b,x:Object.assign(all?{s:1,k:f.includes('k')?1:0}:{},x||{})})),a:r[3],an:r[4],e:r[5],en:r[6],r:r[7],rn:r[8],k:f.includes('k'),co:f.includes('c'),w:f.includes('w'),side:all,du:o.du}});
+
+const GAP=[['0337-05-22','0337-09-09','Interregno','los hijos de Constantino reinan sin el título de augusto'],['0378-08-09','0379-01-19','Sin emperador en Oriente','Graciano gobierna desde Occidente'],['1204-04-12','%1204-08-15','Cae Constantinopla','la Cuarta Cruzada funda un Imperio latino; el gobierno romano sigue en el exilio en Nicea']];
+
+const EV=[
+['9','Bosque de Teutoburgo','tres legiones perdidas en Germania'],
+['64','Gran incendio de Roma',''],
+['79','Erupción del Vesubio','Pompeya sepultada'],
+['117','Máxima extensión','Trajano llega al golfo Pérsico'],
+['165','Peste antonina',''],
+['212','Ciudadanía para todos','los hombres libres del imperio'],
+['260','Captura de Valeriano','la Galia y Palmira se separan'],
+['274','Imperio reunificado','por Aureliano'],
+['293','Tetrarquía','dos augustos, dos césares'],
+['312','Puente Milvio','Constantino toma Roma'],
+['330','Constantinopla','la nueva capital'],
+['378','Adrianópolis','los godos matan a Valente'],
+['395','División definitiva','Oriente y Occidente'],
+['410','Saqueo de Roma','por los godos de Alarico'],
+['476','Fin de Occidente','depuesto Rómulo Augústulo'],
+['537','Santa Sofía','la iglesia de Justiniano'],
+['636','Yarmuk','Siria, perdida ante los árabes'],
+['717','Asedio de Constantinopla','los árabes, rechazados'],
+['800','Carlomagno','un emperador rival en Occidente'],
+['843','Restauración de los iconos','fin de la iconoclasia'],
+['1018','Conquista de Bulgaria','por Basilio II'],
+['1054','Cisma','Roma y Constantinopla'],
+['1071','Manzikert','Anatolia se abre a los turcos'],
+['1096','Primera Cruzada',''],
+['1204','Cuarta Cruzada','Saqueo de Constantinopla'],
+['1261','Recuperación de Constantinopla','por Miguel VIII'],
+['1354','Los otomanos en Europa','toma de Galípoli'],
+['1453','Caída de Constantinopla','29 de mayo']
+];
+
+const PX=10,TOP=14;
+const cum=[0,31,59,90,120,151,181,212,243,273,304,334];
+const P=d=>{const m=d.match(/^([~^%]?)(-?\d+)-(\d+)-(\d+)$/);return {p:m[1],y:+m[2],m:+m[3],d:+m[4]}};
+const fy=window.fy_=d=>{const o=P(d);return o.y+(cum[o.m-1]+o.d-1)/365.25};
+const Y0=-30,Y1=1456;
+const utc=d=>{const o=P(d);const t=new Date(0);t.setUTCFullYear(o.y,o.m-1,o.d);t.setUTCHours(0,0,0,0);return t.getTime()};
+const YT=y=>y<=0?(1-y)+' a. C.':y<100?y+' d. C.':''+y;
+const isMain=s=>!s.x.s;
+const mainSpans=m=>m.side?m.s:m.s.filter(isMain);
+const reignSpans=m=>m.side?m.s:m.s.filter(s=>!s.x.k);
+const days=m=>reignSpans(m).reduce((t,s)=>t+(utc(s.b)-utc(s.a))/864e5,0);
+const appx=m=>reignSpans(m).some(s=>/^[~^%]/.test(s.a)||/^[~^%]/.test(s.b));
+const fmt=d=>{const y=Math.floor(d/365.2425),mo=Math.floor((d-y*365.2425)/30.44);if(!y&&!mo)return Math.round(d)+(Math.round(d)==1?' día':' días');return[y?y+(y==1?' año':' años'):'',mo?mo+(mo==1?' mes':' meses'):''].filter(Boolean).join(' ')};
+const dsum=sp=>sp.reduce((t,s)=>t+(utc(s.b)-utc(s.a))/864e5,0);
+const ap=sp=>sp.some(s=>/^[~^%]/.test(s.a)||/^[~^%]/.test(s.b));
+const dur=m=>m.du||((ap(mainSpans(m))?'unos ':'')+fmt(dsum(mainSpans(m))));
+const durAll=m=>(appx(m)?'unos ':'')+fmt(days(m));
+const hasCo=m=>!m.side&&m.s.some(s=>s.x.s&&!s.x.k);
+const MN=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const du=d=>{const t=fd(d);return (/^\d/.test(t)?'del ':'de ')+t};const au=d=>{const t=fd(d);return (/^\d/.test(t)?'al ':'a ')+t};const fd=d=>{const o=P(d);const y=YT(o.y);return o.p=='~'?'c. '+y:o.p=='^'?MN[o.m-1]+' de '+y:o.p=='%'?'c. '+MN[o.m-1]+' de '+y:o.d+' de '+MN[o.m-1]+' de '+y};
+const y4=d=>{const o=P(d);return (o.p=='~'?'c. ':'')+(o.y<=0?(1-o.y)+' a. C.':''+o.y)};
+const yr=s=>{const a=y4(s.a),b=y4(s.b);if(a==b)return a;return a+'–'+b.replace(/^c\. /,(a.startsWith('c.')?'':'c. '))};
+const st={a:'all',e:'all',sel:-1};
+const ok=m=>(st.a=='all'||m.a==st.a)&&(st.e=='all'||m.e==st.e);
+const tag=m=>m.k?' · disputado':m.w?' · emperador de Occidente':m.co?' · corregente':'';
+
+window.M_=M;
+/* succession set */
+const core=M.filter(m=>!m.side).map(m=>({m,t:fy(m.s.find(isMain).a)})).sort((a,b)=>a.t-b.t).map(o=>o.m),succ=core.slice(1);
+const cnt=(set,f)=>set.filter(f).length;
+const nChild=cnt(succ,m=>m.r=='child'),nAd=cnt(succ,m=>m.r=='adopt'),nOut=cnt(succ,m=>['none','inlaw','spouse'].includes(m.r));
+const nKill=cnt(core,m=>m.e=='kill'),nBat=cnt(core,m=>m.e=='battle'),nDep=cnt(core,m=>m.e=='dep'),nSui=cnt(core,m=>m.e=='sui'),nAbd=cnt(core,m=>m.e=='abd');
+const words=n=>({2:'dos',3:'tres',4:'cuatro',5:'cinco',6:'seis',7:'siete',8:'ocho',9:'nueve',10:'diez',11:'once',12:'doce'}[n]||n);
+const cap1=s=>s[0].toUpperCase()+s.slice(1);
+const pct=(a,b)=>Math.round(a/b*100)+'%';
+document.getElementById('find').textContent=`El poder pasó de padre a hijo solo en ${nChild} de ${succ.length} sucesiones de Augusto a Constantino XI, y a un hijo adoptivo en otras ${nAd}. ${nOut} veces fue a un hombre o una mujer sin lazo de sangre con el último emperador.`;
+document.getElementById('hs').innerHTML=[[pct(nChild,succ.length),'de las sucesiones pasaron de padre a hijo'],[nKill+' de '+core.length,'emperadores fueron asesinados o ejecutados'],[nDep+nAbd,'fueron depuestos, cegados, capturados u obligados a abdicar'],[nBat+nSui,`murieron en batalla (${nBat}) o se suicidaron (${nSui})`]].map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
+document.getElementById('succ-n').textContent=`En las ${succ.length} sucesiones de la columna principal, de ${succ[0].n} a ${succ[succ.length-1].n}; sin contar corregentes, rivales ni emperadores de Occidente posteriores a 395. Una vuelta al trono (Zenón, Justiniano II, Juan V) no se cuenta de nuevo.`;
+
+/* overview strip */
+const ov=document.getElementById('ov');
+const segs=core.flatMap(m=>mainSpans(m).map(s=>[s.a,s.b,m.h])).concat(GAP.map(g=>[g[0],g[1],''])).sort((a,b)=>fy(a[0])-fy(b[0]));
+let cur=Y0,ovh='';
+segs.forEach(([a,b,h])=>{const fa=fy(a),fb=fy(b);if(fa>cur)ovh+=`<i style="width:${(fa-cur)/(Y1-Y0)*100}%;background:transparent"></i>`;if(fb>cur){ovh+=`<i style="width:${(fb-Math.max(fa,cur))/(Y1-Y0)*100}%;background:${h?H[h][1]:'transparent'}"></i>`;cur=fb}});
+ov.innerHTML=ovh;
+document.getElementById('ovx').innerHTML=[[-26,'27 a. C.'],[250,'250'],[500,'500'],[750,'750'],[1000,'1000'],[1250,'1250'],[1453,'1453']].map(([y,l])=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${l}</span>`).join('');
+ov.addEventListener('click',ev=>{const r=ov.getBoundingClientRect();const y=Y0+(ev.clientX-r.left)/r.width*(Y1-Y0);const rv=document.getElementById('river');window.scrollTo({top:rv.getBoundingClientRect().top+scrollY+Y(y)-80,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+const used=new Set(M.map(m=>m.h));
+document.getElementById('keys').innerHTML=Object.entries(H).filter(([k])=>used.has(k)).map(([k,[n,c]])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')+'<span><i style="background:repeating-linear-gradient(45deg,#999 0 3px,transparent 3px 6px)"></i>Disputado</span>';
+
+/* river: a true, proportional scale (PX pixels per year everywhere). Labels sit beside their reign; where reigns crowd, a label drops to a shorter form, and co-rulers and rivals are named inside the label of the reign they began in. */
+const river=document.getElementById('river');
+const Y=t=>TOP+(t-Y0)*PX;window.PX_=PX;
+let html='<svg id="lines"></svg>';
+for(let y=10;y<Y1;y+=10){if(y%100)html+=`<div class="ck" style="top:${Y(y)}px">${y%50?'':y}</div>`}
+html+=`<div class="ck c" style="top:${Y(1)}px">1 d. C.</div>`;
+for(let y=100;y<Y1;y+=100)html+=`<div class="ck c" style="top:${Y(y)}px">${y}</div>`;
+html+=EV.map(([y,t,d],i)=>`<div class="ev" data-e="${i}" style="top:${Y(+y)}px"><b>${y} ${t}</b>${d?'<br>'+d:''}</div>`).join('');
+// side lanes
+const sides=[];M.forEach((m,i)=>m.s.forEach((s,j)=>{if(s.x.s)sides.push({i,j,a:fy(s.a),b:Math.max(fy(s.b),fy(s.a)+.6)})}));
+sides.sort((p,q)=>p.a-q.a);const laneEnd=[];
+sides.forEach(o=>{let l=laneEnd.findIndex(e=>e<=o.a+1e-6);if(l<0){l=laneEnd.length;laneEnd.push(0)}laneEnd[l]=o.b;M[o.i].s[o.j].ln=l});
+document.documentElement.style.setProperty('--nl',laneEnd.length);
+const items=[];
+M.forEach((m,i)=>m.s.forEach((s,j)=>{const t=fy(s.a),top=Y(t),h=Math.max(3,Y(fy(s.b))-top);
+ html+=`<button id="b${i}_${j}" class="blk${s.x.s?' side':''}${s.x.k?' k':''}${m.w?' w':''}" data-i="${i}" style="top:${top}px;height:${h}px;background-color:${H[m.h][1]}${s.x.s?';--ln:'+s.ln:''}" aria-label="${m.n}, ${yr(s)}${s.x.l?', '+s.x.l:''}${tag(m)}"></button>`;
+ if(!s.x.s){const firstMain=m.s.findIndex(isMain);items.push({i,j,t,id:`b${i}_${j}`,ret:j!=firstMain,with:[]})}
+}));
+items.sort((a,b)=>a.t-b.t);
+// attach every side span to the main reign it began in
+M.forEach((m,i)=>m.s.forEach((s,j)=>{if(!s.x.s)return;const t=fy(s.a);let k=0;for(let n=0;n<items.length;n++)if(items[n].t<=t+1e-9)k=n;items[k].with.push({i,j,t,g:s.x.k?'k':m.w?'w':'c'})}));
+GAP.forEach(([a,b,t,d],g)=>{const g0=Y(fy(a)),g1=Y(fy(b));html+=`<div id="g${g}" class="blk int" style="top:${g0}px;height:${Math.max(3,g1-g0)}px"></div>`;items.push({int:1,t:fy(a),id:'g'+g,tt:t,d:`${y4(a)}${y4(b)==y4(a)?'':'–'+y4(b)}${d?' · '+d:''}`})});
+items.sort((a,b)=>a.t-b.t);
+const GN={c:'Con',k:'Rivales',w:'En Occidente'};
+const wl=o=>{const by={c:[],k:[],w:[]};o.with.sort((p,q)=>p.t-q.t).forEach(w=>by[w.g].push(w));return Object.entries(by).filter(([g,a])=>a.length).map(([g,a])=>`<span class="g${g}">${GN[g]}: ${a.map(w=>{const m=M[w.i],s=m.s[w.j];return `<button class="sn${w.g=='k'?' k':''}${m.w?' w':''}" data-i="${w.i}" data-b="b${w.i}_${w.j}">${m.n}</button><span class="wy"> ${yr(s)}</span>`}).join(', ')}</span>`).join(' · ')};
+html+=items.map((o,n)=>{if(o.int)return `<div class="lb int" data-n="${n}"><b>${o.tt}</b> <small class="yd">${o.d}</small></div>`;
+ const m=M[o.i],s=m.s[o.j],w=wl(o);
+ const yd=o.ret?`de vuelta en el trono ${yr(s)}`:`${mainSpans(m).map(yr).join(', ')}<span class="du"> · ${dur(m)}</span>`;
+ return `<div class="lb" data-n="${n}"><button class="nm" data-i="${o.i}">${m.n}</button> <small class="yd">${yd}</small>${o.ret?'':`<small class="rl">${m.rn.replace(/\.$/,'')}</small>`}${w?`<small class="wl">${w}</small>`:''}</div>`}).join('');
+river.innerHTML=html;
+const lbs=[...river.querySelectorAll('.lb')];
+const evs=[...river.querySelectorAll('.ev')];
+const svg=document.getElementById('lines');
+const H1=Y(Y1)+60;
+let maxDrift=0;window.__d=()=>maxDrift;
+function layout(){
+ const hs=[0,1,2].map(md=>{lbs.forEach(l=>{l.classList.remove('m1','m2');if(md)l.classList.add('m'+md)});return lbs.map(l=>l.offsetHeight)});
+ const T=lbs.map(l=>Y(items[l.dataset.n].t)-3);
+ let last=-1e9;maxDrift=0;
+ const MD=[];
+ lbs.forEach((l,k)=>{const y=Math.max(T[k],last+2);const next=k+1<lbs.length?T[k+1]:1e9;
+  let md=2;for(const c of [0,1])if(y+hs[c][k]+2<=next+14){md=c;break}
+  MD[k]=md;l.classList.remove('m1','m2');if(md)l.classList.add('m'+md);last=y+hs[md][k]});
+ // place labels in groups centred on their reigns, so crowding spreads up as well as down
+ const G=[];
+ lbs.forEach((l,k)=>{const h=hs[MD[k]][k]+2;let g={top:T[k],h,ks:[k],off:[0]};
+  while(G.length){const p=G[G.length-1];if(p.top+p.h<=g.top)break;G.pop();
+   const ks=p.ks.concat(g.ks),off=p.off.concat(g.off.map(o=>o+p.h));
+   const top=ks.reduce((a,kk,n)=>a+T[kk]-off[n],0)/ks.length;g={top,h:p.h+g.h,ks,off}}
+  G.push(g)});
+ last=-1e9;maxDrift=0;
+ G.forEach(g=>{g.ks.forEach((k,n)=>{const y=Math.max(0,g.top)+g.off[n];lbs[k].style.top=y+'px';maxDrift=Math.max(maxDrift,Math.abs(y-T[k]));last=y+hs[MD[k]][k]})});
+ const HH=Math.max(H1,last+20);river.style.height=HH+'px';
+ let le=-1e9;
+ evs.forEach(e=>{const base=Y(+EV[e.dataset.e][0])-3;const y=Math.max(base,le+6);e.style.top=y+'px';le=y+e.offsetHeight});
+ const W=river.clientWidth;svg.setAttribute('width',W);svg.setAttribute('height',HH);svg.setAttribute('viewBox',`0 0 ${W} ${HH}`);
+ const lx=lbs[0]?lbs[0].offsetLeft:0;
+ const blkL=river.querySelector('.blk:not(.side)').offsetLeft;
+ svg.innerHTML=lbs.map(l=>{const o=items[l.dataset.n];const b=document.getElementById(o.id);const x1=b.offsetLeft+b.offsetWidth;const y1=b.offsetTop+Math.min(b.offsetHeight/2,8);const y2=l.offsetTop+11;return `<path d="M${x1} ${y1} L${lx-4} ${y2} L${lx} ${y2}" fill="none" stroke="var(--mute)" stroke-width="1" opacity=".55"/>`}).join('')+
+ evs.map(e=>{const y=Y(+EV[e.dataset.e][0]);const ye=e.offsetTop+10;const x0=e.offsetLeft+e.offsetWidth+3;return e.offsetWidth?`<path d="M${x0} ${ye} L${blkL-8} ${y}" fill="none" stroke="var(--gold)" stroke-width="1.5"/><circle cx="${blkL-8}" cy="${y}" r="3" fill="var(--gold)"/>`:''}).join('');
+}
+let rw=0;const ro=new ResizeObserver(()=>{if(river.clientWidth!=rw){rw=river.clientWidth;layout()}});ro.observe(river);
+(document.fonts?document.fonts.ready:Promise.resolve()).then(layout);
+
+/* filters */
+const mkChips=(id,obj,key)=>{const el=document.getElementById(id);el.insertAdjacentHTML('beforeend',[['all','Todos'],...Object.entries(obj)].map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k=='all'}">${l}</button>`).join(''));el.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;st[key]=b.dataset.k;el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));paint()})};
+mkChips('f-acc',A,'a');mkChips('f-end',E,'e');
+function paint(){river.querySelectorAll('.blk[data-i],.nm,.sn').forEach(b=>{const i=+b.dataset.i;b.classList.toggle('dim',!ok(M[i]));b.classList.toggle('sel',i==st.sel)})}
+
+/* panel */
+const panel=document.getElementById('panel');
+function show(i,open){
+ st.sel=i;const m=M[i];
+ document.getElementById('p-n').textContent=m.n;
+ const main=mainSpans(m).map(s=>fd(s.a)+(s.b==s.a?'':' '+au(s.b))).join(';<br>');
+ const extra=m.side?'':m.s.filter(s=>s.x.s).map(s=>`<br><small>${cap1(s.x.l)}: ${du(s.a)} ${au(s.b)}</small>`).join('');
+ document.getElementById('p-m').innerHTML=`<i class="sw" style="background:${H[m.h][1]}"></i>${['sol','civ','brk','wst','mm'].includes(m.h)?'':'Dinastía: '}${H[m.h][0]}${tag(m)}<br>`+main+(hasCo(m)?`<br><b>${dur(m)}</b> como emperador único o principal; ${durAll(m)} contando la corregencia`:`<br><b>${dur(m)}</b> como emperador`)+extra;
+ document.getElementById('p-r').textContent=m.rn;
+ document.getElementById('p-a').innerHTML=`<span class="tag">${A[m.a]}</span>`+m.an;
+ document.getElementById('p-e').innerHTML=`<span class="tag">${E[m.e]}</span>`+m.en;
+ if(open)panel.classList.add('on');
+ paint();
+}
+river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)show(+b.dataset.i,true)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+document.getElementById('q').addEventListener('keydown',ev=>{if(ev.key!='Enter')return;const q=fold(ev.target.value.trim());if(!q)return;let i=M.findIndex(m=>fold(m.n)==q);if(i<0)i=M.findIndex(m=>fold(m.n).includes(q));if(i<0)return;show(i,true);const l=river.querySelector(`.nm[data-i="${i}"]`)||river.querySelector(`.sn[data-i="${i}"]`);l.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});l.focus({preventScroll:true})});
+
+/* stats */
+const bars=(obj,key,hi,set)=>{const c=Object.keys(obj).map(k=>[k,set.filter(m=>m[key]==k).length]).filter(x=>x[1]);const mx=Math.max(...c.map(x=>x[1]));return c.map(([k,n])=>`<div class="br"><span>${obj[k]}</span><i class="${hi.includes(k)?'hi':''}" style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('')};
+document.getElementById('b-rel').innerHTML=bars(R,'r',['adopt','none','inlaw','spouse'],succ);
+document.getElementById('b-acc').innerHTML=bars(A,'a',['adopt','force'],core);
+document.getElementById('b-end').innerHTML=bars(E,'e',['kill','battle','dep','abd','sui'],core);
+document.getElementById('s1').textContent=nChild+' de '+succ.length;
+document.getElementById('s1t').textContent=`sucesiones pasaron de padre a hijo. Otras ${words(nAd)} fueron a un hijo adoptivo, y ${nOut} a un hombre o una mujer sin lazo de sangre con el último emperador.`;
+const nForce=cnt(core,m=>m.a=='force');
+document.getElementById('s2').textContent=nForce+' de '+core.length;
+document.getElementById('s2t').textContent='emperadores tomaron el poder por la fuerza: proclamados por las tropas, por un golpe palaciego o tras ganar una guerra civil.';
+const lost=nKill+nBat+nDep+nAbd+nSui;
+document.getElementById('s3').textContent=lost+' de '+core.length;
+document.getElementById('s3t').textContent=`perdieron el trono, o la vida, por asesinato o ejecución (${nKill}), en batalla (${nBat}), por deposición (${nDep}), abdicación (${nAbd}) o suicidio (${nSui}).`;
+document.getElementById('evl').innerHTML=EV.map(([y,t,d])=>`<li><b>${y}</b> ${t}${d?': '+d:''}</li>`).join('');
+
+if(matchMedia('(min-width:1000px)').matches)show(M.findIndex(m=>m.n=='Augusto'),false);
+}
+</script>
+</body>
+</html>
