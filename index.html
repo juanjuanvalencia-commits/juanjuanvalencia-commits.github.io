@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timelines</title>
-<meta name="description" content="An index of history timelines: Roman consuls from 509 BCE to 541 CE, Roman emperors from Augustus to Constantine XI, monarchs of England and Britain since 1066, French monarchs from Clovis to Louis-Philippe, the branches of the House of Habsburg, the French Revolution week by week, the Second World War week by week, and every El Niño and La Niña since 1950.">
+<meta name="description" content="An index of history timelines: the dynasties and pharaohs of ancient Egypt from 3200 to 30 BCE, Roman consuls from 509 BCE to 541 CE, Roman emperors from Augustus to Constantine XI, monarchs of England and Britain since 1066, French monarchs from Clovis to Louis-Philippe, the branches of the House of Habsburg, the French Revolution week by week, the Second World War week by week, and every El Niño and La Niña since 1950.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -27,7 +27,7 @@ header p{color:var(--mute);margin:10px 0 0;max-width:60ch}
 </style>
 <header class="in">
 <h1>Timelines</h1>
-<p>History, laid out against time. The strip below places every timeline in the last two and a half thousand years; each card then draws its own span to a closer scale. Open one by its title.</p>
+<p>History, laid out against time. The strip below places every timeline in the last five thousand years; each card then draws its own span to a closer scale. Open one by its title.</p>
 </header>
 
 <style>
@@ -64,6 +64,9 @@ footer{color:var(--mute);font-size:15px;padding-block:40px}
 {
 const U='juanjuanvalencia-commits';
 const K=[
+ {repo:'egypt-dynasties',src:'https://github.com/juanjuanvalencia-commits/juanjuanvalencia-commits.github.io/tree/main/egypt-dynasties',title:'Ancient Egypt, dynasty by dynasty',from:-3200,to:-30,c:'#7a5c2e',
+  d:'Every dynasty and every dated pharaoh of ancient Egypt on one true-to-scale timeline, from Narmer to Cleopatra VII, with the rival kings, Hyksos, high priests and Kushites of the intermediate periods side by side, on Ian Shaw\'s Oxford History chronology.',
+  span:'c. 3200 – 30 BCE',ticks:[[-3200,'3200 BCE'],[-2000,'2000 BCE'],[-1000,'1000 BCE'],[-30,'30 BCE']],langs:[['EN','#en'],['ES','#es'],['FR','#fr']]},
  {repo:'roman-consuls',src:'https://github.com/juanjuanvalencia-commits/juanjuanvalencia-commits.github.io/tree/main/roman-consuls',title:'Roman consuls, 509 BCE to 541 CE',from:-509,to:541,c:'#7c2d3a',
   d:'Every consul of Rome on one true-to-scale timeline, from Brutus and Collatinus to Basilius: the consular tribunes and decemvirs, the suffect consuls who multiplied under the emperors, the emperors who took the office themselves, and how the magistracy that named the year became an honour that could be bought.',
   span:'509 BCE – 541 CE',ticks:[[-509,'509 BCE'],[-250,'250 BCE'],[1,'1 CE'],[300,'300 CE'],[541,'541 CE']],langs:[['EN','#en'],['ES','#es'],['FR','#fr']]},
@@ -92,9 +95,9 @@ const K=[
   d:'Every El Niño and La Niña since 1950 on one true-to-scale timeline, from NOAA\'s Oceanic Niño Index: how strong each episode was and what it did, from Peru\'s fisheries and India\'s monsoon to Australia\'s floods, famine in the Horn of Africa and record global heat.',
   span:'1950 – today',ticks:[1950,1970,1990,2010,'today'],langs:[['EN','#en'],['ES','#es'],['FR','#fr']]}
 ];
-const NOW=new Date().getFullYear()+new Date().getMonth()/12,MIN=-520,MAX=NOW;
+const NOW=new Date().getFullYear()+new Date().getMonth()/12,MIN=-3220,MAX=NOW;
 const pc=y=>(y-MIN)/(MAX-MIN)*100;
-document.getElementById('axis').innerHTML=[[-509,'509 BCE'],[500,'500 CE'],[1000,'1000'],[1500,'1500'],[MAX,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');
+document.getElementById('axis').innerHTML=[[-3200,'3200 BCE'],[-1500,'1500 BCE'],[1,'1 CE'],[1000,'1000'],[MAX,'today']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');
 document.getElementById('ovw').style.height=K.length*10+'px';
 document.getElementById('ovw').innerHTML=K.map((t,n)=>`<i style="top:${n*10+2}px;left:${pc(t.pre||t.from)}%;width:${pc(t.to)-pc(t.pre||t.from)}%;background:${t.c}"></i>`).join('');
 const zoom=t=>{const lo=t.pre||t.from,hi=t.to,z=y=>((y=='today'?NOW:y)-lo)/(hi-lo)*100;return {z,lo}};
