@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>/*lang*/{const h=location.hash,p={"#en":"./","#es":"es.html"}[h];if(p)location.replace(p)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Habsbourg, branche par branche</title>
+<meta name="description" content="Frise chronologique à l'échelle de la maison de Habsbourg, du château de Habsbourg (v. 1025) à 1918 : les comtes, les lignes albertine et léopoldine, Styrie et Tyrol, Espagne, Autriche, Habsbourg-Lorraine, Toscane, Modène et Mexique, avec la lignée du dernier empereur tracée à travers les branches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131113);--ink:light-dark(#1a1517,#f2eded);--mute:light-dark(#625a5c,#b2a9ab);--line:light-dark(#e6e1e2,#2f2829);--soft:light-dark(#f6f3f3,#1d191a);--head:light-dark(#1b1714,#0c0a09);--gold:light-dark(#a87604,#e5b53c);--crown:light-dark(#c89b10,#e5b53c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Site"><a href="https://juanjuanvalencia-commits.github.io/">← Toutes les chronologies</a><span class="langs" aria-label="Langue"><a href="./" lang="en" hreflang="en">EN</a><a href="es.html" lang="es" hreflang="es">ES</a><b aria-current="true" lang="fr">FR</b></span></nav>
+
+<style>
+header{background:var(--head);color:#fff;border-bottom:6px solid #e5b53c}
+header h1{font-size:clamp(34px,5vw,52px)}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35;max-width:62ch;margin:12px 0 0}
+header .src{font-size:15px;opacity:.88;max-width:75ch}
+#hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px 24px;margin-top:20px;max-width:940px}
+#hs div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px}
+#hs b{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05;color:#f0c64a}
+#hs span{font-size:15px;opacity:.92}
+#ov{position:relative;margin-top:22px;background:rgba(255,255,255,.07);border-radius:4px}
+#ov i{position:absolute;height:7px;border-radius:2px}
+#ov u{position:absolute;top:0;bottom:0;border-left:2px solid #fff;opacity:.9}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%);white-space:nowrap}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<header class="band"><div class="in">
+<h1>Les Habsbourg, branche par branche</h1>
+<p id="find">La maison n'a pas suivi une seule ligne. Elle n'a cessé de se diviser, et neuf fois un héritage a dû sauter vers une autre branche. Le dernier empereur descend, à presque chaque embranchement depuis 1291, d'un fils cadet.</p>
+<div id="hs"></div>
+<p class="src">Chaque colonne est une branche de la maison, tracée à une seule et même échelle réelle : des années égales ont des longueurs égales, du château de Habsbourg vers 1025 à la fin de la monarchie en 1918. Le fil sombre suit la lignée de Charles Ier, le dernier empereur, et montre où il saute d'une branche à l'autre. Cliquez ou touchez un souverain pour les détails.</p>
+<div id="ov" role="img" aria-label="Vue d'ensemble des branches de 1025 à 1918"></div>
+<div id="ovx" aria-hidden="true"></div>
+</div></header>
+
+<style>
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+#keys span{white-space:nowrap}@media(max-width:379px){#keys span{white-space:normal}}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#keys .th{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink);margin-right:5px;vertical-align:3px}
+#keys .kc{display:inline-block;width:5px;height:14px;background:var(--crown);margin-right:5px;vertical-align:-2px}
+#keys .kj{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--crown);color:#1a1517;font-size:11px;font-weight:700;margin-right:5px}
+#keys .hz{background:repeating-linear-gradient(45deg,var(--mute) 0 3px,transparent 3px 6px)!important}
+.scl{margin-top:8px;font-size:14px;color:var(--mute)}
+</style>
+<section class="band" style="padding-bottom:10px"><div class="in">
+<div id="keys"></div>
+<p class="scl" id="scl"></p>
+</div></section>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 340px}}
+#river{position:relative;overflow-x:clip}
+#river svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.yr{position:absolute;left:0;font-size:12px;color:var(--mute);line-height:1;transform:translateY(-50%)}
+.yr.c{font-weight:700;color:var(--ink);font-size:13px}
+.gl{position:absolute;right:0;border-top:1px solid var(--line)}
+.gl.c{border-top:1px dashed color-mix(in srgb,var(--mute) 45%,transparent)}
+.blk{position:absolute;border:0;padding:0;border-radius:2px;cursor:pointer;min-height:3px;box-shadow:0 -2px 0 var(--bg)}
+.blk.hz{background-image:repeating-linear-gradient(45deg,transparent 0 3px,var(--bg) 3px 6px)!important;opacity:.8}
+.lb{position:absolute;line-height:1.2;padding:1px 3px;border-radius:3px;background:var(--bg)}
+.lb .nm{font-size:15px;font-weight:700;border:0;background:none;padding:0;cursor:pointer;text-align:left;line-height:1.2}
+.lb small{display:block;font-size:13px;color:var(--mute)}.nw{white-space:nowrap}
+@media(max-width:379px){.wrap{padding-inline:10px}.lb small{font-size:10px!important}.lb .nm{font-size:11.5px!important}.lb.sq .nm{font-size:10px!important;letter-spacing:-.3px}.lb.tag.sq{font-size:9px}}
+.lb.tag{hyphens:auto;font:700 12px/1.2 "Source Sans 3",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);border-left:4px solid;padding:2px 4px;background:var(--soft)}
+.lb.tag small{text-transform:none;letter-spacing:0;font-weight:600}
+.lb:hover{background:var(--soft)}
+.nm.sel{outline:2px solid var(--gold);border-radius:3px}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2}
+.cr{position:absolute;width:5px;background:var(--crown);border-radius:1px}
+.cr.r{background:repeating-linear-gradient(0deg,var(--crown) 0 4px,transparent 4px 7px)}
+.cr.a{background:color-mix(in srgb,var(--crown) 55%,var(--mute))}
+.jm{position:absolute;width:20px;height:20px;border-radius:50%;background:var(--crown);color:#1a1517;border:2px solid var(--bg);font:700 11px/16px system-ui,sans-serif;text-align:center;padding:0;cursor:pointer;z-index:3;transform:translateY(-50%)}
+.jm::before{content:"";position:absolute;inset:-12px}
+.jm.sel{outline:3px solid var(--ink)}
+.ev{position:absolute;left:0;text-align:right;font-size:14px;line-height:1.25;color:var(--mute)}
+.ev b{color:var(--ink);font-weight:700}
+.ev.j b{color:var(--gold)}
+@media(max-width:599px){.lb{padding:1px 2px}.lb .nm{font-size:13px}.lb small{font-size:11.5px}.lb.tag{font-size:10.5px;letter-spacing:0;border-left-width:3px;text-transform:none}.lb.sq .nm{font-size:11px;letter-spacing:-.2px}.lb.tag.sq{font-size:9.5px}.yr{font-size:11px}.yr.c{font-size:12px}}
+</style>
+<div class="wrap">
+<div id="river" aria-label="Branches de la maison de Habsbourg, les plus anciennes en haut"></div>
+
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--crown);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(26px,3.2vw,34px)}
+#p-m{margin:8px 0 10px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag2{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin:0 6px 4px 0}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Fermer">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl id="p-d"></dl>
+</aside>
+</div>
+
+<style>
+#jumps{background:var(--soft)}
+#jl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 36px}
+#jl li{display:grid;grid-template-columns:30px 1fr;gap:10px}
+#jl .n{width:26px;height:26px;border-radius:50%;background:var(--crown);color:#1a1517;font:700 13px/26px system-ui,sans-serif;text-align:center}
+#jl b{display:block}
+#anc{columns:2 300px;padding-left:20px}
+#anc li{margin-bottom:3px;break-inside:avoid}
+</style>
+<section class="band" id="jumps"><div class="in">
+<h2>Où l'héritage a sauté</h2>
+<p style="margin-top:0;color:var(--mute);max-width:75ch">Chaque fois qu'une ligne s'éteignait ou se retirait, ses terres ou sa couronne passaient de côté à une autre branche. Ce sont les moments numérotés sur la frise.</p>
+<ol id="jl"></ol>
+<h3 style="font-size:22px;margin:34px 0 8px">Le fil : de Radbot à Charles Ier</h3>
+<p style="margin-top:0;max-width:75ch">Le fil sombre est la lignée de Charles Ier, le dernier empereur, de père en fils sauf une fois, par Marie-Thérèse. Il suit chaque ancêtre à partir de la mort de son prédécesseur, et passe donc par la branche à laquelle cet ancêtre appartenait ; François-Charles, Charles-Louis et Othon n'ont jamais régné, si bien qu'à partir de 1835 il court à côté des empereurs. Depuis 1291, il passe onze fois par un fils cadet et une fois par une fille (marqués ◆).</p>
+<ol id="anc"></ol>
+</div></section>
+
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+</style>
+<section class="band" id="notes"><div class="in">
+<h2>Ce qu'elle montre et ce qu'elle laisse de côté</h2>
+<h3>L'échelle</h3>
+<p>Le temps descend la page à un rythme fixe, le même pour chaque siècle : <span id="ppy"></span> Les premiers comtes, mal documentés, occupent autant de place par année que les empereurs du XIXe siècle : le long passage calme du haut est donc réel.</p>
+<h3>Colonnes et branches</h3>
+<p>Les colonnes sont des places sur la page, pas des dynasties : quand une branche s'éteint, sa colonne est reprise par une branche ultérieure, et chaque branche est nommée là où elle commence. Chaque barre représente le chef de la branche, pas chacun de ses membres : les frères qui ont gouverné ensemble (Albert II et Othon, Frédéric III et Albert VI, les fils de Léopold III avant 1406) sont cités dans les détails, sans être tracés à part. Les comtes de Habsbourg-Laufenbourg forment une seule barre. Beaucoup de lignes cadettes mineures sont omises, dont les lignes archiducales tardives de Teschen et des palatins de Hongrie.</p>
+<h3>La bande dorée</h3>
+<p>La bande étroite à côté des années indique quand un Habsbourg (à partir de 1745, un Habsbourg-Lorraine) était roi des Romains ou empereur du Saint-Empire. La royauté de Frédéric le Beau, disputée avec Louis de Bavière, est en tirets. À partir de 1806, elle indique l'empereur d'Autriche, titre pris par François en 1804. Les vides sont les années où la couronne alla à d'autres maisons : 1291–98, 1308–1438 hormis Frédéric, et 1742–45 sous le Wittelsbach Charles VII.</p>
+<h3>Dates</h3>
+<p>Les barres vont du moment où un souverain devint chef de sa branche jusqu'à sa mort, son abdication ou sa déposition ; les détails donnent les autres dates (roi des Romains, empereur, corégence). Le début de Radbot est approximatif, tiré de la construction du château de Habsbourg vers 1025. Les barres hachurées sont des prétentions ou un exil : la prétention de l'archiduc Charles au trône d'Espagne sous le nom de « Charles III » (1703–14) et les années de Ferdinand III de Toscane à Salzbourg et Wurtzbourg (1801–14).</p>
+<h3>Sources et degré de confiance</h3>
+<p>Articles de Wikipédia* sur les comtes de Habsbourg, le traité de Neuberg, la ligne léopoldine, l'Autriche intérieure, chacun des souverains, le grand-duché de Toscane et la maison d'Autriche-Este ; le Dictionnaire historique de la Suisse (DHS) pour la ligne de Laufenbourg ; les tables généalogiques des Habsbourg d'europeanheraldry.org pour les premiers comtes. *Rédigée collectivement ; vérifié en décembre 2026. Là où les sources diffèrent de quelques jours ou d'un an (le traité de Neuberg, 9 ou 25 septembre 1379 ; la mort d'Albert IV, 1239 ou 1240 ; la restauration de Ferdinand III en Toscane, avril ou mai 1814), la frise retient la date usuelle. Les descriptions de la façon dont chaque souverain prit et perdit le pouvoir sont des résumés de Claude.</p>
+</div></section>
+
+<script>
+{
+const C=(l,d)=>`light-dark(${l},${d})`;
+// Branches: id: [name, colour, column, from, to, note]
+const B={
+ hab:["Comtes de Habsbourg, puis ducs d'Autriche",C("#6a4ce2","#9887ef"),1,1025,1379,"La maison indivise : comtes en Argovie et en Alsace, autour du château de Habsbourg, jusqu'à ce que Rodolphe Ier gagne l'Autriche et la Styrie en 1278–82."],
+ lau:["Habsbourg-Laufenbourg",C("#8f8a86","#8f8a86"),0,1239,1408,"Une ligne cadette de comtes sur le Rhin supérieur, issue du premier partage de la famille (1232–39)."],
+ alb:["Ligne albertine",C("#f47230","#e76624"),1,1379,1457,"La ligne aînée issue du traité de Neuberg (1379) : l'Autriche proprement dite, en amont et en aval de l'Enns."],
+ leo:["Ligne léopoldine",C("#008a17","#0aac23"),2,1379,1406,"La ligne cadette issue du traité de Neuberg : Styrie, Carinthie, Carniole, Tyrol et terres souabes."],
+ sty:["Ligne styrienne (d'Autriche intérieure)",C("#008a17","#0aac23"),2,1406,1519,"Issue du partage des terres léopoldines (1406–11) : Styrie, Carinthie et Carniole. Elle prit l'Autriche en 1457 et réunifia la maison en 1490."],
+ tyr:["Ligne tyrolienne",C("#00b894","#00a888"),3,1406,1490,"Issue du partage des terres léopoldines : Tyrol et Autriche antérieure."],
+ spa:["Bourgogne et Espagne",C("#ec4647","#eb6263"),0,1482,1700,"La ligne aînée après 1521 : les Pays-Bas bourguignons dès 1482, l'Espagne dès 1516, avec Naples, la Sicile, Milan et les Amériques."],
+ aut:["Ligne autrichienne",C("#257de0","#338ced"),1,1521,1740,"Issue de la cession des terres autrichiennes par Charles Quint à son frère Ferdinand (1521–22) : l'Autriche, et dès 1526 la Bohême et la Hongrie, avec la couronne impériale dès 1556."],
+ ia:["Autriche intérieure",C("#008a17","#0aac23"),2,1564,1619,"Issue du partage de 1564 entre les fils de Ferdinand Ier : Styrie, Carinthie, Carniole et Gorizia, gouvernées depuis Graz."],
+ ty2:["Tyrol et Autriche antérieure",C("#00b894","#00a888"),3,1564,1595,"Issue du partage de 1564, gouvernés depuis Innsbruck."],
+ ty3:["Ligne tyrolienne cadette",C("#00b894","#00a888"),3,1626,1665,"Tyrol et Autriche antérieure, attribués à Léopold V."],
+ hl:["Habsbourg-Lorraine",C("#f2a600","#d28e05"),1,1740,1918,"La ligne de Marie-Thérèse et de François-Étienne de Lorraine : la maison qui régna sur l'Autriche jusqu'en 1918."],
+ tus:["Toscane",C("#ee7fac","#e24d8b"),2,1737,1860,"Le grand-duché, donné à François-Étienne de Lorraine en 1737 ; à partir de 1765, la ligne des cadets de Habsbourg-Lorraine."],
+ mod:["Autriche-Este (Modène)",C("#a1887f","#a1887f"),3,1814,1859,"Descendants de Ferdinand-Charles, fils de Marie-Thérèse, et de l'héritière d'Este, Marie-Béatrice, mariés en 1771."],
+ mex:["Mexique",C("#8a1c2b","#c0485a"),3,1864,1867,"Le Second Empire mexicain, installé avec des troupes françaises."]
+};
+// Rulers. s: spans [from,to,branch,{h:hatched,ln:column}], n name, t titles, a how they came to it, e how it ended, k years as King of the Romans or emperor, y display years, an: ancestor of Charles I, ys: younger son
+const R=[
+ {n:"Radbot",s:[[1025,1045,"hab"]],y:"v. 1025–1045",an:1,t:"Comte en Argovie et dans le Klettgau. Bâtit le château de Habsbourg vers 1025 et fonda l'abbaye de Muri en 1027.",a:"Petit-fils de Guntram le Riche, comte en Brisgau, le plus ancien ancêtre connu avec quelque certitude.",e:"Mort en 1045."},
+ {n:"Werner Ier",s:[[1045,1096,"hab"]],an:1,t:"Comte ; avec sa famille, protecteur de l'abbaye de Muri.",a:"Fils de Radbot.",e:"Mort le 11 novembre 1096."},
+ {n:"Otton II",s:[[1096,1111,"hab"]],an:1,t:"Comte ; il serait le premier à s'être dit comte de Habsbourg.",a:"Fils de Werner Ier.",e:"Assassiné le 8 novembre 1111, au retour de la campagne d'Henri V en Hongrie."},
+ {n:"Werner II",s:[[1111,1167,"hab"]],an:1,t:"Comte de Habsbourg.",a:"Fils d'Otton II.",e:"Mort près de Tusculum, en Italie, le 19 août 1167."},
+ {n:"Albert III le Riche",sn:"Albert III",s:[[1167,1199,"hab"]],an:1,t:"Comte de Habsbourg.",a:"Fils de Werner II.",e:"Mort en 1199."},
+ {n:"Rodolphe II le Débonnaire",sn:"Rodolphe II",s:[[1199,1232,"hab"]],an:1,t:"Comte de Habsbourg.",a:"Fils d'Albert III.",e:"Mort en 1232 ; ses fils se partagèrent les terres."},
+ {n:"Albert IV le Sage",sn:"Albert IV",s:[[1232,1239,"hab"]],an:1,t:"Comte de Habsbourg. Partagea les terres, puis les divisa, avec son frère Rodolphe III, fondateur de la ligne de Laufenbourg (1232–39).",a:"Fils de Rodolphe II.",e:"Mort en croisade, en Terre sainte, en 1239 ou 1240."},
+ {n:"De Rodolphe III à Jean IV",s:[[1239,1408,"lau"]],y:"1239–1408",t:"Comtes de Habsbourg-Laufenbourg sur le Rhin supérieur, descendants de Rodolphe III le Taciturne (mort en 1249). Une sous-branche tint le comté de Neu-Kybourg, à l'ouest de l'Aar, à partir de 1269 environ.",a:"Rodolphe III était un fils cadet de Rodolphe II et l'oncle du roi Rodolphe Ier.",e:"Jean IV, dernier mâle de la ligne, mourut en 1408."},
+ {n:"Rodolphe Ier",s:[[1239,1291,"hab"]],k:"Roi des Romains 1273–91",an:1,t:"Comte de Habsbourg dès 1239. Élu roi des Romains en 1273 ; vainquit Ottokar II de Bohême au Marchfeld (1278) et donna en 1282 l'Autriche et la Styrie à ses fils.",a:"Fils d'Albert IV.",e:"Mort à Spire le 15 juillet 1291. Les électeurs écartèrent son fils Albert."},
+ {n:"Albert Ier",s:[[1291,1308,"hab"]],k:"Roi des Romains 1298–1308",an:1,t:"Duc d'Autriche et de Styrie dès 1282 (avec son frère Rodolphe II jusqu'en 1283). Roi des Romains en 1298, après avoir vaincu Adolphe de Nassau.",a:"Fils de Rodolphe Ier.",e:"Assassiné par son neveu Jean le Parricide près de Windisch, le 1er mai 1308. La couronne quitta la maison pour 130 ans."},
+ {n:"Frédéric le Beau",s:[[1308,1330,"hab"]],k:"Roi des Romains rival 1314–30, coroi dès 1325",t:"Duc d'Autriche avec ses frères Léopold Ier, Albert II, Henri et Othon. Élu roi par une partie des électeurs en 1314 contre Louis de Bavière ; capturé à Mühldorf (1322) ; fait coroi en 1325.",a:"Fils d'Albert Ier. Son frère aîné Rodolphe, roi de Bohême, était mort en 1307.",e:"Mort à Gutenstein le 13 janvier 1330, sans fils."},
+ {n:"Albert II le Boiteux",sn:"Albert II",s:[[1330,1358,"hab"]],an:1,ys:1,t:"Duc d'Autriche et de Styrie (avec son frère Othon le Joyeux jusqu'en 1339) ; gagna la Carinthie et la Carniole en 1335.",a:"Frère cadet de Frédéric le Beau.",e:"Mort à Vienne le 20 juillet 1358."},
+ {n:"Rodolphe IV le Fondateur",sn:"Rodolphe IV",s:[[1358,1365,"hab"]],t:"Duc d'Autriche. Fit forger le Privilegium Maius (1358–59) pour revendiquer le rang d'archiduc ; gagna le Tyrol (1363) ; fonda l'université de Vienne (1365).",a:"Fils aîné d'Albert II.",e:"Mort à Milan le 27 juillet 1365, à 25 ans, sans enfants."},
+ {n:"Albert III",s:[[1365,1379,"hab"],[1379,1395,"alb"]],t:"Duc d'Autriche, régnant avec son frère Léopold III jusqu'à ce que le traité de Neuberg (1379) partage les terres. Il garda l'Autriche proprement dite.",a:"Frère de Rodolphe IV.",e:"Mort à Laxenbourg le 29 août 1395."},
+ {n:"Albert IV",s:[[1395,1404,"alb"]],t:"Duc d'Autriche.",a:"Fils d'Albert III.",e:"Mort en 1404, après une campagne en Moravie."},
+ {n:"Albert V",s:[[1404,1439,"alb"]],k:"Roi des Romains (sous le nom d'Albert II) 1438–39",t:"Duc d'Autriche dès l'âge de sept ans. Épousa Élisabeth, fille de l'empereur Sigismond de Luxembourg ; en 1438, roi de Hongrie, de Bohême et des Romains. La couronne revint à la maison et y resta jusqu'en 1740.",a:"Fils d'Albert IV.",e:"Mort de dysenterie en campagne contre les Ottomans, le 27 octobre 1439."},
+ {n:"Ladislas le Posthume",sn:"Ladislas",s:[[1440,1457,"alb"]],t:"Né quatre mois après la mort de son père. Duc d'Autriche, roi de Hongrie et de Bohême, longtemps sous la tutelle de Frédéric III.",a:"Fils d'Albert V.",e:"Mort à Prague le 23 novembre 1457, à 17 ans et célibataire. La ligne albertine s'éteignit."},
+ {n:"Léopold III",s:[[1379,1386,"leo"]],an:1,ys:1,t:"Duc, avec Albert III dès 1365. À Neuberg (1379), prit la Styrie, la Carinthie, la Carniole, le Tyrol et les terres souabes.",a:"Fils cadet d'Albert II ; frère d'Albert III.",e:"Tué par les Suisses à la bataille de Sempach, le 9 juillet 1386."},
+ {n:"Guillaume",s:[[1386,1406,"leo"]],t:"Chef de la ligne léopoldine, régnant avec ses frères Léopold IV, Ernest et Frédéric IV.",a:"Fils aîné de Léopold III.",e:"Mort le 15 juillet 1406, sans enfants. Ses frères divisèrent la ligne."},
+ {n:"Ernest de Fer",s:[[1406,1424,"sty"]],an:1,ys:1,t:"Duc de Styrie, de Carinthie et de Carniole (Autriche intérieure), d'abord avec son frère Léopold IV, mort en 1411.",a:"Frère cadet de Guillaume ; fils de Léopold III.",e:"Mort à Bruck an der Mur le 10 juin 1424."},
+ {n:"Frédéric III",s:[[1424,1493,"sty"]],k:"Roi des Romains 1440, empereur 1452–93",an:1,t:"Duc d'Autriche intérieure dès 1424, avec son frère Albert VI. Roi des Romains en 1440 ; couronné empereur à Rome en 1452, le dernier empereur couronné là. Prit l'Autriche à l'extinction de la ligne albertine (1457).",a:"Fils d'Ernest de Fer.",e:"Mort à Linz le 19 août 1493."},
+ {n:"Maximilien Ier",s:[[1493,1519,"sty"]],k:"Roi des Romains 1486, empereur élu 1508–19",an:1,t:"Épousa Marie de Bourgogne (1477). Roi des Romains en 1486 ; reprit le Tyrol à Sigismond en 1490, réunifiant la maison, et régna sur toutes ses terres dès 1493. Les mariages espagnols de ses enfants firent de son petit-fils Charles l'héritier de l'Espagne.",a:"Fils de Frédéric III.",e:"Mort à Wels le 12 janvier 1519."},
+ {n:"Frédéric IV",s:[[1406,1439,"tyr"]],t:"« Frédéric à la poche vide » : comte de Tyrol et seigneur de l'Autriche antérieure. Mis au ban pour avoir aidé l'antipape Jean XXIII à fuir le concile de Constance (1415) ; perdit l'Argovie, avec le château de Habsbourg lui-même, au profit des Suisses.",a:"Fils cadet de Léopold III.",e:"Mort à Innsbruck le 24 juin 1439."},
+ {n:"Sigismond",s:[[1439,1490,"tyr"]],t:"Comte, puis archiduc, de Tyrol, sous la tutelle de Frédéric III jusqu'en 1446. Riche de l'argent tyrolien, et lourdement endetté.",a:"Fils de Frédéric IV.",e:"Céda le Tyrol et l'Autriche antérieure à Maximilien en 1490 ; mort le 4 mars 1496 sans enfants légitimes."},
+ {n:"Philippe le Beau",s:[[1482,1506,"spa"]],an:1,t:"Duc de Bourgogne et seigneur des Pays-Bas dès l'âge de trois ans, à la mort de sa mère Marie. Épousa Jeanne de Castille (1496) ; roi de Castille en 1506.",a:"Fils de Maximilien Ier.",e:"Mort à Burgos le 25 septembre 1506, à 28 ans."},
+ {n:"Charles Quint",s:[[1506,1556,"spa"]],k:"Empereur 1519–56",t:"Seigneur des Pays-Bas en 1506, roi d'Espagne (Castille et Aragon) en 1516, élu empereur en 1519 et couronné à Bologne en 1530. Céda les terres autrichiennes à son frère Ferdinand (1521–22).",a:"Fils aîné de Philippe le Beau.",e:"Abdiqua : les Pays-Bas (1555) et l'Espagne (16 janvier 1556) en faveur de son fils Philippe, l'Empire en faveur de Ferdinand (1556, accepté en 1558). Mort à Yuste le 21 septembre 1558."},
+ {n:"Philippe II",s:[[1556,1598,"spa"]],t:"Roi d'Espagne, de Naples, de Sicile et des Pays-Bas ; roi de Portugal dès 1580.",a:"Fils de Charles Quint.",e:"Mort à l'Escurial le 13 septembre 1598."},
+ {n:"Philippe III",s:[[1598,1621,"spa"]],t:"Roi d'Espagne et de Portugal.",a:"Fils de Philippe II.",e:"Mort le 31 mars 1621."},
+ {n:"Philippe IV",s:[[1621,1665,"spa"]],t:"Roi d'Espagne. Perdit le Portugal (1640) et reconnut les Provinces-Unies en Westphalie (1648).",a:"Fils de Philippe III.",e:"Mort le 17 septembre 1665."},
+ {n:"Charles II",s:[[1665,1700,"spa"]],t:"Roi d'Espagne dès l'âge de trois ans ; maladif et sans enfants, aboutissement de générations de mariages entre proches parents.",a:"Fils de Philippe IV.",e:"Mort le 1er novembre 1700. Son testament laissa l'Espagne au Bourbon Philippe d'Anjou."},
+ {n:"Charles « III » (prétendant)",sn:"« Charles III »",s:[[1703,1714,"aut",{h:1,ln:0}]],y:"1703–1714",t:"L'archiduc Charles, proclamé roi d'Espagne à Vienne en 1703, se battit pour le trône dans la guerre de Succession d'Espagne, tenant Barcelone.",a:"Fils cadet de l'empereur Léopold Ier.",e:"Devint empereur sous le nom de Charles VI en 1711 ; la guerre prit fin pour l'Autriche à Rastatt (1714). Il ne reconnut Philippe V qu'en 1725."},
+ {n:"Ferdinand Ier",s:[[1521,1564,"aut"]],k:"Roi des Romains 1531, empereur 1556–64",an:1,ys:1,t:"Archiduc d'Autriche en 1521. Roi de Bohême et de Hongrie en 1526, après la mort de son beau-frère Louis II à Mohács. Roi des Romains en 1531 ; empereur dès 1556 (accepté en 1558).",a:"Frère cadet de Charles Quint ; né et élevé en Espagne.",e:"Mort à Vienne le 25 juillet 1564, partageant ses terres entre trois fils."},
+ {n:"Maximilien II",s:[[1564,1576,"aut"]],k:"Empereur 1564–76",t:"Empereur ; tolérant envers les protestants.",a:"Fils aîné de Ferdinand Ier.",e:"Mort à Ratisbonne le 12 octobre 1576."},
+ {n:"Rodolphe II",s:[[1576,1612,"aut"]],k:"Empereur 1576–1612",t:"Empereur, régnant depuis Prague ; protecteur de Tycho Brahe et de Kepler. Contraint de céder l'Autriche, la Hongrie et la Moravie à son frère Matthias en 1608.",a:"Fils de Maximilien II.",e:"Mort à Prague le 20 janvier 1612, célibataire."},
+ {n:"Matthias",s:[[1612,1619,"aut"]],k:"Empereur 1612–19",t:"Empereur ; maître de l'Autriche et de la Hongrie depuis 1608.",a:"Frère de Rodolphe II.",e:"Mort le 20 mars 1619, sans enfants, au début de la guerre de Trente Ans."},
+ {n:"Ferdinand II",s:[[1590,1619,"ia"],[1619,1637,"aut"]],k:"Empereur 1619–37",an:1,t:"Archiduc d'Autriche intérieure dès 1590, sous régence jusqu'en 1595. Empereur en 1619 ; sa recatholicisation de la Bohême déclencha la guerre de Trente Ans.",a:"Fils de Charles II d'Autriche intérieure ; cousin de Matthias.",e:"Mort à Vienne le 15 février 1637."},
+ {n:"Ferdinand III",s:[[1637,1657,"aut"]],k:"Empereur 1637–57",an:1,t:"Empereur ; conclut la paix de Westphalie (1648). Son fils aîné Ferdinand IV, roi des Romains en 1653, mourut avant lui, en 1654.",a:"Fils de Ferdinand II.",e:"Mort le 2 avril 1657."},
+ {n:"Léopold Ier",s:[[1657,1705,"aut"]],k:"Empereur 1658–1705",an:1,ys:1,t:"Empereur dès 1658. Reprit le Tyrol en 1665 ; Vienne tint face aux Ottomans en 1683, et la Hongrie fut reconquise.",a:"Fils cadet de Ferdinand III.",e:"Mort le 5 mai 1705."},
+ {n:"Joseph Ier",s:[[1705,1711,"aut"]],k:"Empereur 1705–11",t:"Empereur.",a:"Fils aîné de Léopold Ier.",e:"Mort de la variole le 17 avril 1711, sans fils."},
+ {n:"Charles VI",s:[[1711,1740,"aut"]],k:"Empereur 1711–40",an:1,ys:1,t:"Empereur. Sa Pragmatique Sanction (1713) permit à une fille d'hériter de toutes ses terres.",a:"Frère cadet de Joseph Ier ; auparavant le prétendant « Charles III » d'Espagne.",e:"Mort le 20 octobre 1740, dernier Habsbourg mâle de l'ancienne maison."},
+ {n:"Charles II d'Autriche intérieure",sn:"Charles II",s:[[1564,1590,"ia"]],an:1,ys:1,t:"Archiduc de Styrie, de Carinthie, de Carniole et de Gorizia, régnant depuis Graz ; fonda l'université de Graz (1585).",a:"Fils cadet de Ferdinand Ier.",e:"Mort à Graz le 10 juillet 1590."},
+ {n:"Ferdinand de Tyrol",s:[[1564,1595,"ty2"]],t:"Archiduc de Tyrol et d'Autriche antérieure, régnant depuis Innsbruck et Ambras ; auparavant gouverneur de Bohême (1547–67).",a:"Deuxième fils de Ferdinand Ier.",e:"Mort le 24 janvier 1595. Ses fils nés de Philippine Welser ne pouvaient hériter : le Tyrol revint à la ligne principale."},
+ {n:"Léopold V",s:[[1626,1632,"ty3"]],t:"Gouverneur du Tyrol dès 1619 ; archiduc régnant de plein droit dès 1626, l'année où il épousa Claude de Médicis.",a:"Fils de Charles II d'Autriche intérieure ; frère de Ferdinand II.",e:"Mort à Schwaz le 13 septembre 1632."},
+ {n:"Ferdinand-Charles",s:[[1632,1662,"ty3"]],t:"Archiduc de Tyrol, sous la régence de sa mère Claude de Médicis jusqu'en 1646.",a:"Fils de Léopold V.",e:"Mort le 30 décembre 1662."},
+ {n:"Sigismond-François",s:[[1662,1665,"ty3"]],t:"Archiduc de Tyrol.",a:"Frère de Ferdinand-Charles.",e:"Mort en 1665 sans enfants. Le Tyrol revint à Léopold Ier."},
+ {n:"Marie-Thérèse",s:[[1740,1780,"hl"]],an:1,dt:1,t:"Archiduchesse d'Autriche, reine de Hongrie et de Bohême. Mena la guerre de Succession d'Autriche (1740–48) et perdit la Silésie au profit de la Prusse. Son mari François-Étienne de Lorraine fut empereur de 1745 à 1765, et leur fils Joseph corégent dès 1765.",a:"Fille de Charles VI, héritière en vertu de la Pragmatique Sanction.",e:"Morte à Vienne le 29 novembre 1780."},
+ {n:"Joseph II",s:[[1780,1790,"hl"]],k:"Empereur 1765–90",t:"Empereur dès 1765 et corégent avec sa mère ; seul souverain dès 1780, despote éclairé et réformateur.",a:"Fils aîné de Marie-Thérèse.",e:"Mort le 20 février 1790, sans enfants."},
+ {n:"Léopold II",s:[[1765,1790,"tus"],[1790,1792,"hl"]],k:"Empereur 1790–92",an:1,ys:1,t:"Grand-duc de Toscane 1765–90, où il abolit la peine de mort (1786). Empereur en 1790.",a:"Frère cadet de Joseph II.",e:"Mort le 1er mars 1792."},
+ {n:"François II",s:[[1792,1835,"hl"]],k:"Empereur 1792–1806 ; empereur d'Autriche (sous le nom de François Ier) 1804–35",an:1,t:"Le dernier empereur du Saint-Empire (1792–1806) ; prit le titre d'empereur d'Autriche en 1804.",a:"Fils aîné de Léopold II.",e:"Mort le 2 mars 1835."},
+ {n:"Ferdinand Ier",ix:"Ferdinand Ier d'Autriche",s:[[1835,1848,"hl"]],k:"Empereur d'Autriche 1835–48",t:"Empereur d'Autriche ; épileptique, un conseil gouvernait pour lui.",a:"Fils aîné de François II.",e:"Abdiqua à Olmütz le 2 décembre 1848, pendant la révolution."},
+ {n:"François-Joseph",s:[[1848,1916,"hl"]],k:"Empereur d'Autriche 1848–1916",t:"Empereur d'Autriche ; roi de Hongrie en vertu du compromis de 1867. Perdit la Lombardie (1859) et la guerre contre la Prusse (1866).",a:"Neveu de Ferdinand Ier ; son père François-Charles s'effaça.",e:"Mort à Schönbrunn le 21 novembre 1916, à 86 ans."},
+ {n:"Charles Ier",s:[[1916,1918,"hl"]],k:"Empereur d'Autriche 1916–18",an:1,t:"Empereur d'Autriche et, sous le nom de Charles IV, roi de Hongrie.",a:"Petit-neveu de François-Joseph ; fils de l'archiduc Othon.",e:"Renonça à toute part au gouvernement le 11 novembre 1918 ; exilé ; mort à Madère le 1er avril 1922."},
+ {n:"François-Étienne",s:[[1737,1765,"tus"]],k:"Empereur (François Ier) 1745–65",t:"Duc de Lorraine (1729–37), qu'il céda en échange de la Toscane. Épousa Marie-Thérèse (1736) ; empereur sous le nom de François Ier.",a:"Pas un Habsbourg : de la maison de Lorraine. Avec Marie-Thérèse, fondateur de Habsbourg-Lorraine.",e:"Mort à Innsbruck le 18 août 1765."},
+ {n:"Ferdinand III",ix:"Ferdinand III de Toscane",s:[[1790,1801,"tus"],[1801,1814,"tus",{h:1}],[1814,1824,"tus"]],y:"1790–1801, 1814–1824",t:"Grand-duc de Toscane. Chassé par les Français en 1799 et contraint de renoncer en 1801 ; électeur de Salzbourg (1803–05) puis de Wurtzbourg (1805–14), les années hachurées ; restauré en 1814.",a:"Fils de Léopold II.",e:"Mort à Florence le 18 juin 1824."},
+ {n:"Léopold II",ix:"Léopold II de Toscane",s:[[1824,1859,"tus"]],t:"Grand-duc de Toscane.",a:"Fils de Ferdinand III.",e:"Abdiqua le 21 juillet 1859, après la victoire de la France et du Piémont sur l'Autriche."},
+ {n:"Ferdinand IV",s:[[1859,1860,"tus"]],y:"1859–1860",t:"Grand-duc de Toscane, de nom seulement.",a:"Fils de Léopold II de Toscane.",e:"Déposé le 16 août 1859 ; la Toscane fut annexée au Piémont-Sardaigne le 22 mars 1860."},
+ {n:"François IV",s:[[1814,1846,"mod"]],t:"Duc de Modène et de Reggio, restauré après Napoléon.",a:"Petit-fils de Marie-Thérèse, par son fils Ferdinand-Charles et l'héritière d'Este, Marie-Béatrice.",e:"Mort le 21 janvier 1846."},
+ {n:"François V",s:[[1846,1859,"mod"]],t:"Duc de Modène.",a:"Fils de François IV.",e:"S'enfuit en juin 1859 ; Modène rejoignit la nouvelle Italie. Mort en 1875, dernier de sa ligne, il laissa le nom d'Este à François-Ferdinand."},
+ {n:"Maximilien",ix:"Maximilien du Mexique",s:[[1864,1867,"mex"]],t:"Empereur du Mexique dès le 10 avril 1864, installé avec des troupes françaises ; auparavant vice-roi de Lombardie-Vénétie (1857–59).",a:"Frère cadet de François-Joseph.",e:"Capturé à Querétaro le 15 mai 1867 et fusillé le 19 juin 1867."}
+];
+// Habsburg on the Holy Roman throne (k), contested (r), Emperor of Austria (a)
+const CR=[[1273.75,1291.5,"k"],[1298.5,1308.33,"k"],[1314.8,1330.04,"r"],[1438.25,1740.8,"k"],[1745.7,1806.6,"k"],[1806.6,1918.86,"a"]];
+// Jumps: year, title, text
+const J=[
+ [1457.9,"Fin de la ligne albertine","Ladislas le Posthume mourut à 17 ans, célibataire. L'Autriche passa à son cousin styrien Frédéric III (et, jusqu'en 1463, au frère de Frédéric, Albert VI)."],
+ [1490.2,"Le Tyrol revient","Sigismond de Tyrol, sans enfants et endetté, céda le Tyrol et l'Autriche antérieure à Maximilien. Pour la première fois depuis 1379, un seul homme tenait toutes les terres des Habsbourg."],
+ [1619.2,"Un empereur venu de Graz","Matthias mourut sans enfants, et aucun de ses frères n'avait de fils légitime. Les couronnes passèrent à son cousin Ferdinand d'Autriche intérieure, et la ligne de Graz devint la ligne principale."],
+ [1665.5,"Le Tyrol revient encore","La ligne tyrolienne cadette s'éteignit avec Sigismond-François. Le Tyrol et l'Autriche antérieure revinrent à l'empereur Léopold Ier."],
+ [1700.8,"Fin de la ligne espagnole","Charles II d'Espagne mourut sans enfants. Son testament désigna le Bourbon Philippe d'Anjou ; les Habsbourg d'Autriche se battirent pour le trône au profit de l'archiduc Charles, et perdirent."],
+ [1740.8,"Par une fille","Charles VI mourut sans fils, dernier mâle de l'ancienne maison. En vertu de la Pragmatique Sanction, sa fille Marie-Thérèse hérita ; avec son mari François-Étienne de Lorraine, la maison devint Habsbourg-Lorraine."],
+ [1790.15,"Un empereur venu de Florence","Joseph II mourut sans enfants. Son frère Léopold, grand-duc de Toscane depuis 25 ans, vint à Vienne et devint empereur."],
+ [1848.92,"De l'oncle au neveu","Ferdinand Ier abdiqua pendant la révolution. Son frère François-Charles s'effaça, et le fils de celui-ci, François-Joseph, âgé de 18 ans, devint empereur."],
+ [1916.89,"Du grand-oncle au petit-neveu","Rodolphe, fils unique de François-Joseph, était mort à Mayerling (1889) et son héritier, son neveu François-Ferdinand, fut abattu à Sarajevo (1914). Le trône passa au neveu de François-Ferdinand, Charles."]
+];
+// Events beside the river (desktop)
+const EV=[
+ [1025,"Construction du château de Habsbourg en Argovie"],[1027,"Fondation de l'abbaye de Muri"],[1096,"Otton II, réputé le premier à se dire comte de Habsbourg"],
+ [1232,"<b>Partage :</b> ligne de Laufenbourg (1232–39)"],[1273.75,"Rodolphe Ier élu roi des Romains"],[1278.65,"Bataille du Marchfeld"],[1282,"L'Autriche et la Styrie aux fils de Rodolphe"],
+ [1308.33,"Assassinat d'Albert Ier ; la couronne est perdue"],[1335,"Gain de la Carinthie et de la Carniole"],[1363,"Gain du Tyrol"],
+ [1379.7,"<b>Partage :</b> traité de Neuberg"],[1386.5,"Sempach : Léopold III tué"],[1406.5,"<b>Partage :</b> Styrie et Tyrol"],[1415,"Argovie et château de Habsbourg perdus face aux Suisses"],
+ [1438.25,"Albert V élu roi : la couronne est reprise"],[1452.2,"Frédéric III couronné à Rome"],[1477.6,"Maximilien épouse Marie de Bourgogne"],
+ [1496.8,"Philippe épouse Jeanne de Castille"],[1516.1,"Charles hérite de l'Espagne"],[1521.3,"<b>Partage :</b> l'Autriche à Ferdinand (1521–22)"],[1526.65,"Mohács : Bohême et Hongrie"],
+ [1556,"Abdication de Charles Quint"],[1564.55,"<b>Partage :</b> entre les fils de Ferdinand"],[1580,"L'Espagne prend le Portugal"],[1618.4,"Défenestration de Prague"],
+ [1648.8,"Paix de Westphalie"],[1683.7,"Siège de Vienne"],[1713.3,"Pragmatique Sanction"],[1736.1,"Marie-Thérèse épouse François-Étienne"],
+ [1765.6,"<b>Partage :</b> la Toscane à Léopold"],[1804.6,"Proclamation de l'empire d'Autriche"],[1806.6,"Dissolution du Saint-Empire"],[1814.8,"Le congrès de Vienne rétablit la Toscane et Modène"],
+ [1859.5,"Solferino : Lombardie, Toscane et Modène perdues"],[1866.5,"Sadowa ; compromis de 1867 avec la Hongrie"],[1889.1,"Mayerling : mort du prince héritier Rodolphe"],[1914.5,"Sarajevo : François-Ferdinand abattu"],[1918.86,"Fin de la monarchie"]
+];
+// Line of descent of Charles I: [year from which the thread sits in this column]
+const TH=[[1025,1],[1379.7,2],[1519.05,0],[1521.3,1],[1564.55,2],[1619.2,1],[1780.9,2],[1790.15,1],[1918.86,1]];
+const ANC=[["Radbot","†1045"],["Werner Ier","†1096"],["Otton II","†1111"],["Werner II","†1167"],["Albert III le Riche","†1199"],["Rodolphe II le Débonnaire","†1232"],["Albert IV le Sage","†1239/40"],["Rodolphe Ier","†1291"],["Albert Ier","†1308"],["Albert II le Boiteux ◆","†1358"],["Léopold III ◆","†1386"],["Ernest de Fer ◆","†1424"],["Frédéric III","†1493"],["Maximilien Ier","†1519"],["Philippe le Beau","†1506"],["Ferdinand Ier ◆","†1564"],["Charles II d'Autriche intérieure ◆","†1590"],["Ferdinand II","†1637"],["Ferdinand III","†1657"],["Léopold Ier ◆","†1705"],["Charles VI ◆","†1740"],["Marie-Thérèse ◆ (fille)","†1780"],["Léopold II ◆","†1792"],["François II","†1835"],["Archiduc François-Charles ◆ (n'a pas régné)","†1878"],["Archiduc Charles-Louis ◆ (n'a pas régné)","†1896"],["Archiduc Othon ◆ (n'a pas régné)","†1906"],["Charles Ier","†1922"]];
+
+const Y0=1020,Y1=1925;
+const river=document.getElementById('river'),panel=document.getElementById('panel');
+const fy=v=>Math.floor(v);
+const yrs=r=>{if(r.y)return r.y;const m=[];for(const s of r.s){const l=m[m.length-1];if(l&&l[1]==s[0])l[1]=s[1];else m.push([s[0],s[1]])}return m.map(s=>`${fy(s[0])}–${fy(s[1])}`).join(', ')};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+// header stats
+const crown=CR.filter(c=>c[2]=='k').reduce((s,c)=>s+c[1]-c[0],0);
+document.getElementById('hs').innerHTML=[[`${1918-1025}`,'ans, de v. 1025 à 1918'],[Object.keys(B).length,'lignes et branches tracées'],[J.length,'fois un héritage a sauté de branche'],[Math.round(crown),'ans sur le trône du Saint-Empire']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+// overview: proportional horizontal strip
+{const ov=document.getElementById('ov'),pc=y=>(y-1025)/(1918.86-1025)*100;ov.style.height='46px';
+ let h='';for(const r of R)for(const s of r.s){const b=B[s[2]],ln=(s[3]&&s[3].ln!=null)?s[3].ln:b[2];h+=`<i style="top:${5+ln*10}px;left:${pc(s[0])}%;width:${Math.max(.15,pc(s[1])-pc(s[0]))}%;background:${b[1]};${s[3]&&s[3].h?'opacity:.5':''}"></i>`}
+ ov.innerHTML=h;document.getElementById('ovx').innerHTML=[[1025,'v. 1025'],[1200,'1200'],[1400,'1400'],[1600,'1600'],[1800,'1800'],[1918.86,'1918']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');}
+// key
+{const seen=new Set(),k=[];for(const id in B){const [n,c]=B[id];const g=n.replace(/^Younger /,'').replace(/ and Further Austria/,'').replace(/^Inner Austria$/,'Ligne styrienne (d\'Autriche intérieure)').replace(/^Tyrolean line$/,'Tyrol');if(seen.has(c))continue;seen.add(c);k.push(`<span><i style="background:${c}"></i>${({sty:'Léopoldine, styrienne, d\'Autriche intérieure',leo:'Léopoldine, styrienne, d\'Autriche intérieure',tyr:'Tyrol (trois lignes)'})[id]||n}</span>`)}
+ k.push('<span><b class="th"></b>Lignée de Charles Ier</span>','<span><b class="kc"></b>Empereur ou roi des Romains Habsbourg</span>','<span><b class="kj">1</b>L\'héritage saute de branche</span>','<span><i class="hz"></i>Prétention ou exil</span>');
+ document.getElementById('keys').innerHTML=k.join('');}
+
+// river layout
+let ppy=5,lastW=0;
+const Yp=y=>30+(y-Y0)*ppy;
+function place(items,gap){ // cluster layout: keeps each group centred on its wanted positions, never overlapping
+ items.sort((a,b)=>a.d-b.d);const cl=[];
+ const calc=c=>{let off=0,s=0;for(const it of c.its){s+=it.d-off;off+=it.h+gap}c.h=off;c.top=s/c.its.length;if(c.min!=null)c.top=Math.max(c.top,c.min)};
+ for(const it of items){const c={its:[it]};calc(c);cl.push(c);
+  while(cl.length>1){const p=cl[cl.length-2],q=cl[cl.length-1];if(p.top+p.h<=q.top)break;p.its=p.its.concat(q.its);cl.pop();calc(p)}}
+ let fl=0;for(const c of cl){c.top=Math.max(c.top,fl);let y=c.top;for(const it of c.its){it.y=y;y+=it.h+gap}fl=y}
+}
+function draw(){
+ const W=river.clientWidth;if(!W)return;
+ ppy=innerWidth<600?4:5;
+ const evw=W>=640?Math.min(200,Math.round(W*.24)):0, ax=innerWidth<380?40:innerWidth<600?48:62, lanes=4;
+ const lw=(W-evw-ax-8)/lanes, bw=innerWidth<600?7:12;
+ const lx=i=>evw+ax+8+i*lw;
+ const H=Yp(Y1)+20;river.style.height=H+'px';
+ let html='',svg='';
+ // grid and years
+ for(let y=1050;y<=1900;y+=50){const c=y%100==0;html+=`<div class="gl${c?' c':''}" style="left:${evw}px;top:${Yp(y)}px;${c?'':'width:'+(ax-6)+'px;right:auto'}"></div><div class="yr${c?' c':''}" style="left:${evw}px;top:${Yp(y)-7}px">${y}</div>`}
+ // crown strip
+ for(const [a,b,t] of CR)html+=`<div class="cr ${t}" style="left:${evw+ax-3}px;top:${Yp(a)}px;height:${(b-a)*ppy}px" title="${t=='a'?'Empereur d\'Autriche':t=='r'?'Roi des Romains contesté':'Roi des Romains ou empereur Habsbourg'}"></div>`;
+ // blocks and labels per column
+ const per=[[],[],[],[]];
+ R.forEach((r,i)=>r.s.forEach((s,si)=>{const b=B[s[2]],o=s[3]||{},ln=o.ln!=null?o.ln:b[2];
+  html+=`<button class="blk${o.h?' hz':''}" data-i="${i}" aria-label="${esc(r.n)}, ${yrs(r)}" style="left:${lx(ln)+2}px;width:${bw}px;top:${Yp(s[0])}px;height:${Math.max(3,(s[1]-s[0])*ppy)}px;background:${b[1]}"></button>`;
+  if(si==0||(r.s[si-1][2]!=s[2]&&B[r.s[si-1][2]][2]!=ln))per[ln].push({k:'r',i,ln,d:Yp(s[0])-2,at:Yp(s[0]),bt:Math.min(Yp(s[1]),Yp(s[0])+8)});
+ }));
+ for(const id in B){const b=B[id];per[b[2]].push({k:'b',id,ln:b[2],d:Yp(b[3])-26,at:Yp(b[3]),bt:Yp(b[3])+4})}
+ // measure labels
+ const meas=document.createElement('div');meas.style.cssText='position:absolute;visibility:hidden;left:0;top:0';river.innerHTML='';river.appendChild(meas);
+ const lab=it=>{if(it.k=='b'){const b=B[it.id];return `<div class="lb tag" style="border-color:${b[1]};POS">${esc(b[0])}<small>${fy(b[3])}–${fy(b[4])}</small></div>`}
+  const r=R[it.i];return `<div class="lb" style="POS"><button class="nm" data-i="${it.i}">${esc(innerWidth<600&&r.sn||r.n).replace(/(Maximi|Sigis)/g,'$1\u00AD')}</button><small>${yrs(r).split(', ').map(t=>t.replace(/([0-9–]+)$/,'<span class="nw">$1</span>')).join(', ')}</small></div>`};
+ const labW=lw-bw-(innerWidth<600?9:12);
+ for(const col of per){for(const it of col){it.html=lab(it)}
+  meas.innerHTML=col.map(it=>it.html.replace('POS','width:'+labW+'px;position:static')).join('');
+  [...meas.children].forEach((el,j)=>{if(el.scrollWidth>el.clientWidth+1){el.classList.add('sq');col[j].html=col[j].html.replace('class="lb','class="sq lb')}});
+  [...meas.children].forEach((el,j)=>col[j].h=el.offsetHeight);
+  // branch tag goes above its first ruler: give tags a tiny priority by nudging wanted position
+  place(col,3);
+  for(const it of col){const x=lx(it.ln)+bw+(innerWidth<600?4:6);html+=it.html.replace('POS','left:'+x+'px;top:'+it.y+'px;width:'+labW+'px');
+   const mid=it.y+Math.min(9,it.h/2);if(Math.abs(it.y+2-it.at)>5&&it.k=='r')svg+=`<path d="M${lx(it.ln)+2+bw} ${it.at+2}L${x} ${mid}" stroke="currentColor" stroke-opacity=".45" fill="none"/>`}}
+ meas.remove();
+ // thread
+ let p='';const cx=ln=>lx(ln)-2;
+ for(let k=0;k<TH.length-1;k++){const [y,ln]=TH[k],[y2,ln2]=TH[k+1];p+=(k?'L':'M')+cx(ln)+' '+Yp(y)+'L'+cx(ln)+' '+Yp(y2);if(ln2!=ln)p+='L'+cx(ln2)+' '+Yp(y2)}
+ svg=`<path d="${p}" stroke="var(--bg)" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="${p}" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linejoin="round"/>`+svg;
+ // jump markers on the year axis
+ J.forEach((j,n)=>{html+=`<button class="jm" data-j="${n}" aria-label="Saut ${n+1} : ${esc(j[1])}, ${fy(j[0])}" style="left:${evw+ax-(innerWidth<600?23:28)}px;top:${Yp(j[0])}px">${n+1}</button>`});
+ // events
+ if(evw){const ev=EV.map(([y,t])=>({y0:y,t,d:Yp(y)-9,j:0})).concat(J.map((j,n)=>({y0:j[0],t:`<b>${n+1}. ${esc(j[1])}</b>`,d:Yp(j[0])-9,j:1})));
+  meas.innerHTML='';river.appendChild(meas);meas.innerHTML=ev.map(e=>`<div class="ev" style="position:static;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`).join('');[...meas.children].forEach((el,j)=>ev[j].h=el.offsetHeight);meas.remove();
+  place(ev,4);for(const e of ev)html+=`<div class="ev${e.j?' j':''}" style="top:${e.y}px;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`;}
+ river.innerHTML=`<svg width="${W}" height="${H}" style="color:var(--mute)">${svg}</svg>`+html;
+ document.getElementById('ppy').textContent=`${ppy} pixels pour chaque année sur cet écran : un siècle fait donc ${ppy*100} pixels.`;
+ document.getElementById('scl').textContent=`Échelle : un an = ${ppy} px, un siècle = ${ppy*100} px, la même de haut en bas.`;
+ if(sel!=null)mark();
+}
+let sel=null,selJ=null;
+function mark(){river.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));
+ if(sel!=null)river.querySelectorAll(`[data-i="${sel}"]`).forEach(e=>e.classList.add('sel'));
+ if(selJ!=null)river.querySelectorAll(`[data-j="${selJ}"]`).forEach(e=>e.classList.add('sel'))}
+function show(i,open){const r=R[i];sel=i;selJ=null;mark();
+ const bs=[...new Set(r.s.map(s=>s[2]))];
+ document.getElementById('p-n').textContent=r.n;
+ document.getElementById('p-m').innerHTML=`<b>${yrs(r)}</b><br>`+bs.map(b=>`<span class="tag2"><span class="sw" style="background:${B[b][1]}"></span>${esc(B[b][0])}</span>`).join('')+(r.an?`<span class="tag2">Ancêtre de Charles Ier${r.ys?' · fils cadet':r.dt?' · fille':''}</span>`:'');
+ document.getElementById('p-d').innerHTML=[['Titres et règne',r.t],r.k?['Roi des Romains ou empereur',r.k]:null,['Comment le pouvoir lui vint',r.a],['Comment cela finit',r.e],['Branche',bs.map(b=>`${esc(B[b][0])} : ${esc(B[b][5])}`).join('<br>')]].filter(Boolean).map(([a,b])=>`<dt>${a}</dt><dd>${b.startsWith('<')||b.includes('<br>')?b:esc(b)}</dd>`).join('');
+ if(open)panel.classList.add('on')}
+function showJ(n){const j=J[n];sel=null;selJ=n;mark();
+ document.getElementById('p-n').textContent=`${n+1}. ${j[1]}`;document.getElementById('p-m').innerHTML=`<b>${fy(j[0])}</b>`;
+ document.getElementById('p-d').innerHTML=`<dt>Ce qui s'est passé</dt><dd>${esc(j[2])}</dd>`;panel.classList.add('on')}
+river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)return show(+b.dataset.i,true);const j=ev.target.closest('[data-j]');if(j)showJ(+j.dataset.j)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+document.getElementById('jl').innerHTML=J.map((j,n)=>`<li><span class="n">${n+1}</span><div><b>${fy(j[0])} : ${esc(j[1])}</b>${esc(j[2])}</div></li>`).join('');
+document.getElementById('anc').innerHTML=ANC.map(([a,b])=>`<li>${esc(a)} <span style="color:var(--mute)">${b}</span></li>`).join('');
+draw();
+if(document.fonts)document.fonts.ready.then(draw);
+let rt;addEventListener('resize',()=>{if(river.clientWidth==lastW)return;clearTimeout(rt);rt=setTimeout(()=>{lastW=river.clientWidth;draw()},120)});
+if(matchMedia('(min-width:1000px)').matches)show(R.findIndex(r=>r.n=='Rodolphe Ier'),false);
+}
+</script>
+</body>
+</html>

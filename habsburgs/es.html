@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/*lang*/{const h=location.hash,p={"#en":"./","#fr":"fr.html"}[h];if(p)location.replace(p)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Los Habsburgo, rama a rama</title>
+<meta name="description" content="Cronología a escala real de la casa de Habsburgo, del castillo de Habsburgo (c. 1025) a 1918: los condes, las líneas albertina y leopoldina, Estiria y Tirol, España, Austria, Habsburgo-Lorena, Toscana, Módena y México, con la línea de ascendencia del último emperador trazada a través de las ramas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131113);--ink:light-dark(#1a1517,#f2eded);--mute:light-dark(#625a5c,#b2a9ab);--line:light-dark(#e6e1e2,#2f2829);--soft:light-dark(#f6f3f3,#1d191a);--head:light-dark(#1b1714,#0c0a09);--gold:light-dark(#a87604,#e5b53c);--crown:light-dark(#c89b10,#e5b53c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Sitio"><a href="https://juanjuanvalencia-commits.github.io/">← Todas las cronologías</a><span class="langs" aria-label="Idioma"><a href="./" lang="en" hreflang="en">EN</a><b aria-current="true" lang="es">ES</b><a href="fr.html" lang="fr" hreflang="fr">FR</a></span></nav>
+
+<style>
+header{background:var(--head);color:#fff;border-bottom:6px solid #e5b53c}
+header h1{font-size:clamp(34px,5vw,52px)}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35;max-width:62ch;margin:12px 0 0}
+header .src{font-size:15px;opacity:.88;max-width:75ch}
+#hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px 24px;margin-top:20px;max-width:940px}
+#hs div{border-top:2px solid rgba(255,255,255,.5);padding-top:6px}
+#hs b{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(28px,3.4vw,38px);line-height:1.05;color:#f0c64a}
+#hs span{font-size:15px;opacity:.92}
+#ov{position:relative;margin-top:22px;background:rgba(255,255,255,.07);border-radius:4px}
+#ov i{position:absolute;height:7px;border-radius:2px}
+#ov u{position:absolute;top:0;bottom:0;border-left:2px solid #fff;opacity:.9}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%);white-space:nowrap}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<header class="band"><div class="in">
+<h1>Los Habsburgo, rama a rama</h1>
+<p id="find">La casa no siguió una sola línea. Se dividió una y otra vez, y nueve veces una herencia tuvo que saltar a otra rama. El último emperador desciende, en casi cada bifurcación desde 1291, de un hijo menor.</p>
+<div id="hs"></div>
+<p class="src">Cada columna es una rama de la casa, dibujada a una misma escala real: años iguales ocupan longitudes iguales, desde el castillo de Habsburgo hacia 1025 hasta el fin de la monarquía en 1918. El hilo oscuro sigue la línea de ascendencia de Carlos I, el último emperador, y muestra dónde salta de una rama a otra. Haz clic o toca un gobernante para ver los detalles.</p>
+<div id="ov" role="img" aria-label="Vista general de las ramas de 1025 a 1918"></div>
+<div id="ovx" aria-hidden="true"></div>
+</div></header>
+
+<style>
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+#keys span{white-space:nowrap}@media(max-width:379px){#keys span{white-space:normal}}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+#keys .th{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink);margin-right:5px;vertical-align:3px}
+#keys .kc{display:inline-block;width:5px;height:14px;background:var(--crown);margin-right:5px;vertical-align:-2px}
+#keys .kj{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--crown);color:#1a1517;font-size:11px;font-weight:700;margin-right:5px}
+#keys .hz{background:repeating-linear-gradient(45deg,var(--mute) 0 3px,transparent 3px 6px)!important}
+.scl{margin-top:8px;font-size:14px;color:var(--mute)}
+</style>
+<section class="band" style="padding-bottom:10px"><div class="in">
+<div id="keys"></div>
+<p class="scl" id="scl"></p>
+</div></section>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 340px}}
+#river{position:relative;overflow-x:clip}
+#river svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.yr{position:absolute;left:0;font-size:12px;color:var(--mute);line-height:1;transform:translateY(-50%)}
+.yr.c{font-weight:700;color:var(--ink);font-size:13px}
+.gl{position:absolute;right:0;border-top:1px solid var(--line)}
+.gl.c{border-top:1px dashed color-mix(in srgb,var(--mute) 45%,transparent)}
+.blk{position:absolute;border:0;padding:0;border-radius:2px;cursor:pointer;min-height:3px;box-shadow:0 -2px 0 var(--bg)}
+.blk.hz{background-image:repeating-linear-gradient(45deg,transparent 0 3px,var(--bg) 3px 6px)!important;opacity:.8}
+.lb{position:absolute;line-height:1.2;padding:1px 3px;border-radius:3px;background:var(--bg)}
+.lb .nm{font-size:15px;font-weight:700;border:0;background:none;padding:0;cursor:pointer;text-align:left;line-height:1.2}
+.lb small{display:block;font-size:13px;color:var(--mute)}.nw{white-space:nowrap}
+@media(max-width:379px){.wrap{padding-inline:10px}.lb small{font-size:10px!important}.lb .nm{font-size:11.5px!important}.lb.sq .nm{font-size:10px!important;letter-spacing:-.3px}.lb.tag.sq{font-size:9px}}
+.lb.tag{hyphens:auto;font:700 12px/1.2 "Source Sans 3",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);border-left:4px solid;padding:2px 4px;background:var(--soft)}
+.lb.tag small{text-transform:none;letter-spacing:0;font-weight:600}
+.lb:hover{background:var(--soft)}
+.nm.sel{outline:2px solid var(--gold);border-radius:3px}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2}
+.cr{position:absolute;width:5px;background:var(--crown);border-radius:1px}
+.cr.r{background:repeating-linear-gradient(0deg,var(--crown) 0 4px,transparent 4px 7px)}
+.cr.a{background:color-mix(in srgb,var(--crown) 55%,var(--mute))}
+.jm{position:absolute;width:20px;height:20px;border-radius:50%;background:var(--crown);color:#1a1517;border:2px solid var(--bg);font:700 11px/16px system-ui,sans-serif;text-align:center;padding:0;cursor:pointer;z-index:3;transform:translateY(-50%)}
+.jm::before{content:"";position:absolute;inset:-12px}
+.jm.sel{outline:3px solid var(--ink)}
+.ev{position:absolute;left:0;text-align:right;font-size:14px;line-height:1.25;color:var(--mute)}
+.ev b{color:var(--ink);font-weight:700}
+.ev.j b{color:var(--gold)}
+@media(max-width:599px){.lb{padding:1px 2px}.lb .nm{font-size:13px}.lb small{font-size:11.5px}.lb.tag{font-size:10.5px;letter-spacing:0;border-left-width:3px;text-transform:none}.lb.sq .nm{font-size:11px;letter-spacing:-.2px}.lb.tag.sq{font-size:9.5px}.yr{font-size:11px}.yr.c{font-size:12px}}
+</style>
+<div class="wrap">
+<div id="river" aria-label="Ramas de la casa de Habsburgo, las más antiguas arriba"></div>
+
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--crown);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(26px,3.2vw,34px)}
+#p-m{margin:8px 0 10px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag2{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin:0 6px 4px 0}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Cerrar">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl id="p-d"></dl>
+</aside>
+</div>
+
+<style>
+#jumps{background:var(--soft)}
+#jl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 36px}
+#jl li{display:grid;grid-template-columns:30px 1fr;gap:10px}
+#jl .n{width:26px;height:26px;border-radius:50%;background:var(--crown);color:#1a1517;font:700 13px/26px system-ui,sans-serif;text-align:center}
+#jl b{display:block}
+#anc{columns:2 300px;padding-left:20px}
+#anc li{margin-bottom:3px;break-inside:avoid}
+</style>
+<section class="band" id="jumps"><div class="in">
+<h2>Dónde saltó la herencia</h2>
+<p style="margin-top:0;color:var(--mute);max-width:75ch">Cada vez que una línea se extinguía o se apartaba, sus tierras o su corona pasaban de lado a otra rama. Son los momentos marcados con números en la cronología.</p>
+<ol id="jl"></ol>
+<h3 style="font-size:22px;margin:34px 0 8px">El hilo: de Radbot a Carlos I</h3>
+<p style="margin-top:0;max-width:75ch">El hilo oscuro es la línea de ascendencia de Carlos I, el último emperador, de padre a hijo salvo una vez, a través de María Teresa. Sigue a cada antepasado desde la muerte de su predecesor, así que pasa por la rama a la que perteneciera ese antepasado; Francisco Carlos, Carlos Luis y Otón nunca reinaron, así que desde 1835 corre junto a los emperadores. Desde 1291 pasa once veces por un hijo menor y una vez por una hija (marcado con ◆).</p>
+<ol id="anc"></ol>
+</div></section>
+
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+</style>
+<section class="band" id="notes"><div class="in">
+<h2>Qué muestra y qué deja fuera</h2>
+<h3>La escala</h3>
+<p>El tiempo baja por la página a un ritmo fijo, el mismo en todos los siglos: <span id="ppy"></span> Los primeros condes, de los que se sabe poco, ocupan tanto espacio por año como los emperadores del siglo XIX, así que el largo tramo tranquilo de arriba es real.</p>
+<h3>Columnas y ramas</h3>
+<p>Las columnas son lugares en la página, no dinastías: cuando una rama se extingue, una posterior reutiliza su columna, y cada rama se nombra donde empieza. Cada barra es el jefe de esa rama, no cada miembro: los hermanos que gobernaron juntos (Alberto II y Otón, Federico III y Alberto VI, los hijos de Leopoldo III antes de 1406) se nombran en los detalles, no se dibujan aparte. Los condes de Habsburgo-Laufenburg se dibujan como una sola barra. Se omiten muchas líneas menores, entre ellas las líneas archiducales posteriores de Teschen y de los palatinos de Hungría.</p>
+<h3>La franja dorada</h3>
+<p>La franja estrecha junto a los años marca cuándo un Habsburgo (desde 1745, un Habsburgo-Lorena) fue rey de romanos o emperador del Sacro Imperio. La realeza de Federico el Hermoso, disputada con Luis de Baviera, va en trazos. Desde 1806 marca al emperador de Austria, título que Francisco adoptó en 1804. Los huecos son los años en que la corona fue a otras casas: 1291–98, 1308–1438 salvo Federico, y 1742–45 con el Wittelsbach Carlos VII.</p>
+<h3>Fechas</h3>
+<p>Las barras van desde que un gobernante pasó a ser jefe de su rama hasta su muerte, abdicación o deposición; los detalles dan las demás fechas (rey de romanos, emperador, corregencia). El inicio de Radbot es aproximado, tomado de la construcción del castillo de Habsburgo hacia 1025. Las barras rayadas son pretensiones o exilio: la pretensión del archiduque Carlos al trono de España como «Carlos III» (1703–14) y los años de Fernando III de Toscana en Salzburgo y Wurzburgo (1801–14).</p>
+<h3>Fuentes y cuánto fiarse de ellas</h3>
+<p>Artículos de Wikipedia* sobre los condes de Habsburgo, el Tratado de Neuberg, la línea leopoldina, Austria Interior, cada gobernante, el gran ducado de Toscana y la casa de Austria-Este; el Diccionario Histórico de Suiza (HLS) para la línea de Laufenburg; las tablas genealógicas de los Habsburgo de europeanheraldry.org para los primeros condes. *Editada colectivamente; comprobado en diciembre de 2026. Donde las fuentes difieren en unos días o un año (el Tratado de Neuberg, 9 o 25 de septiembre de 1379; la muerte de Alberto IV, 1239 o 1240; la restauración de Fernando III en Toscana, abril o mayo de 1814), la cronología usa la fecha habitual. Las descripciones de cómo cada gobernante tomó y perdió el poder son resúmenes de Claude.</p>
+</div></section>
+
+<script>
+{
+const C=(l,d)=>`light-dark(${l},${d})`;
+// Branches: id: [name, colour, column, from, to, note]
+const B={
+ hab:["Condes de Habsburgo, luego duques de Austria",C("#6a4ce2","#9887ef"),1,1025,1379,"La casa sin dividir: condes en Argovia y Alsacia, en torno al castillo de Habsburgo, hasta que Rodolfo I ganó Austria y Estiria en 1278–82."],
+ lau:["Habsburgo-Laufenburg",C("#8f8a86","#8f8a86"),0,1239,1408,"Una línea menor de condes en el Alto Rin, desde la primera división de la familia (1232–39)."],
+ alb:["Línea albertina",C("#f47230","#e76624"),1,1379,1457,"La línea mayor desde el Tratado de Neuberg (1379): Austria propiamente dicha, por encima y por debajo del Enns."],
+ leo:["Línea leopoldina",C("#008a17","#0aac23"),2,1379,1406,"La línea menor desde el Tratado de Neuberg: Estiria, Carintia, Carniola, Tirol y las tierras suabas."],
+ sty:["Línea estiria (de Austria Interior)",C("#008a17","#0aac23"),2,1406,1519,"Desde el reparto de las tierras leopoldinas (1406–11): Estiria, Carintia y Carniola. Tomó Austria en 1457 y reunificó la casa en 1490."],
+ tyr:["Línea tirolesa",C("#00b894","#00a888"),3,1406,1490,"Desde el reparto de las tierras leopoldinas: Tirol y Austria Anterior."],
+ spa:["Borgoña y España",C("#ec4647","#eb6263"),0,1482,1700,"La línea mayor después de 1521: los Países Bajos borgoñones desde 1482, España desde 1516, con Nápoles, Sicilia, Milán y América."],
+ aut:["Línea austriaca",C("#257de0","#338ced"),1,1521,1740,"Desde la cesión de las tierras austriacas por Carlos V a su hermano Fernando (1521–22): Austria, y desde 1526 Bohemia y Hungría, con la corona imperial desde 1556."],
+ ia:["Austria Interior",C("#008a17","#0aac23"),2,1564,1619,"Desde el reparto de 1564 entre los hijos de Fernando I: Estiria, Carintia, Carniola y Gorizia, gobernadas desde Graz."],
+ ty2:["Tirol y Austria Anterior",C("#00b894","#00a888"),3,1564,1595,"Desde el reparto de 1564, gobernados desde Innsbruck."],
+ ty3:["Línea tirolesa menor",C("#00b894","#00a888"),3,1626,1665,"Tirol y Austria Anterior, concedidos a Leopoldo V."],
+ hl:["Habsburgo-Lorena",C("#f2a600","#d28e05"),1,1740,1918,"La línea de María Teresa y Francisco Esteban de Lorena: la casa que gobernó Austria hasta 1918."],
+ tus:["Toscana",C("#ee7fac","#e24d8b"),2,1737,1860,"El gran ducado, dado a Francisco Esteban de Lorena en 1737; desde 1765, la línea de los segundogénitos de Habsburgo-Lorena."],
+ mod:["Austria-Este (Módena)",C("#a1887f","#a1887f"),3,1814,1859,"Descendientes de Fernando Carlos, hijo de María Teresa, y de la heredera de los Este, María Beatriz, casados en 1771."],
+ mex:["México",C("#8a1c2b","#c0485a"),3,1864,1867,"El Segundo Imperio Mexicano, instaurado con tropas francesas."]
+};
+// Rulers. s: spans [from,to,branch,{h:hatched,ln:column}], n name, t titles, a how they came to it, e how it ended, k years as King of the Romans or emperor, y display years, an: ancestor of Charles I, ys: younger son
+const R=[
+ {n:"Radbot",s:[[1025,1045,"hab"]],y:"c. 1025–1045",an:1,t:"Conde en Argovia y Klettgau. Construyó el castillo de Habsburgo hacia 1025 y fundó la abadía de Muri en 1027.",a:"Nieto de Guntram el Rico, conde en Brisgovia, el antepasado más antiguo conocido con cierta seguridad.",e:"Murió en 1045."},
+ {n:"Werner I",s:[[1045,1096,"hab"]],an:1,t:"Conde; con su familia, patrono de la abadía de Muri.",a:"Hijo de Radbot.",e:"Murió el 11 de noviembre de 1096."},
+ {n:"Otón II",s:[[1096,1111,"hab"]],an:1,t:"Conde; se cree que fue el primero en llamarse conde de Habsburgo.",a:"Hijo de Werner I.",e:"Asesinado el 8 de noviembre de 1111, tras volver de la campaña de Enrique V en Hungría."},
+ {n:"Werner II",s:[[1111,1167,"hab"]],an:1,t:"Conde de Habsburgo.",a:"Hijo de Otón II.",e:"Murió cerca de Túsculo, en Italia, el 19 de agosto de 1167."},
+ {n:"Alberto III el Rico",sn:"Alberto III",s:[[1167,1199,"hab"]],an:1,t:"Conde de Habsburgo.",a:"Hijo de Werner II.",e:"Murió en 1199."},
+ {n:"Rodolfo II el Bondadoso",sn:"Rodolfo II",s:[[1199,1232,"hab"]],an:1,t:"Conde de Habsburgo.",a:"Hijo de Alberto III.",e:"Murió en 1232; sus hijos se repartieron las tierras."},
+ {n:"Alberto IV el Sabio",sn:"Alberto IV",s:[[1232,1239,"hab"]],an:1,t:"Conde de Habsburgo. Compartió y luego repartió las tierras con su hermano Rodolfo III, fundador de la línea de Laufenburg (1232–39).",a:"Hijo de Rodolfo II.",e:"Murió en la cruzada, en Tierra Santa, en 1239 o 1240."},
+ {n:"De Rodolfo III a Juan IV",s:[[1239,1408,"lau"]],y:"1239–1408",t:"Condes de Habsburgo-Laufenburg en el Alto Rin, descendientes de Rodolfo III el Taciturno (muerto en 1249). Una subrama tuvo el condado de Neu-Kyburg, al oeste del Aar, desde hacia 1269.",a:"Rodolfo III era hijo menor de Rodolfo II y tío del rey Rodolfo I.",e:"Juan IV, el último varón de la línea, murió en 1408."},
+ {n:"Rodolfo I",s:[[1239,1291,"hab"]],k:"Rey de romanos 1273–91",an:1,t:"Conde de Habsburgo desde 1239. Elegido rey de romanos en 1273; venció a Otakar II de Bohemia en el Marchfeld (1278) y en 1282 dio Austria y Estiria a sus hijos.",a:"Hijo de Alberto IV.",e:"Murió en Espira el 15 de julio de 1291. Los electores pasaron por alto a su hijo Alberto."},
+ {n:"Alberto I",s:[[1291,1308,"hab"]],k:"Rey de romanos 1298–1308",an:1,t:"Duque de Austria y Estiria desde 1282 (con su hermano Rodolfo II hasta 1283). Rey de romanos en 1298, tras vencer a Adolfo de Nassau.",a:"Hijo de Rodolfo I.",e:"Asesinado por su sobrino Juan el Parricida cerca de Windisch, el 1 de mayo de 1308. La corona salió de la casa durante 130 años."},
+ {n:"Federico el Hermoso",s:[[1308,1330,"hab"]],k:"Rey de romanos rival 1314–30, correy desde 1325",t:"Duque de Austria con sus hermanos Leopoldo I, Alberto II, Enrique y Otón. Elegido rey por parte de los electores en 1314 frente a Luis de Baviera; capturado en Mühldorf (1322); hecho correy en 1325.",a:"Hijo de Alberto I. Su hermano mayor Rodolfo, rey de Bohemia, había muerto en 1307.",e:"Murió en Gutenstein el 13 de enero de 1330, sin hijo varón."},
+ {n:"Alberto II el Cojo",sn:"Alberto II",s:[[1330,1358,"hab"]],an:1,ys:1,t:"Duque de Austria y Estiria (con su hermano Otón el Alegre hasta 1339); ganó Carintia y Carniola en 1335.",a:"Hermano menor de Federico el Hermoso.",e:"Murió en Viena el 20 de julio de 1358."},
+ {n:"Rodolfo IV el Fundador",sn:"Rodolfo IV",s:[[1358,1365,"hab"]],t:"Duque de Austria. Mandó falsificar el Privilegium Maius (1358–59) para reclamar el rango de archiduque; ganó el Tirol (1363); fundó la Universidad de Viena (1365).",a:"Hijo mayor de Alberto II.",e:"Murió en Milán el 27 de julio de 1365, a los 25 años, sin hijos."},
+ {n:"Alberto III",s:[[1365,1379,"hab"],[1379,1395,"alb"]],t:"Duque de Austria, gobernó junto con su hermano Leopoldo III hasta que el Tratado de Neuberg (1379) dividió las tierras. Se quedó con Austria propiamente dicha.",a:"Hermano de Rodolfo IV.",e:"Murió en Laxenburg el 29 de agosto de 1395."},
+ {n:"Alberto IV",s:[[1395,1404,"alb"]],t:"Duque de Austria.",a:"Hijo de Alberto III.",e:"Murió en 1404, tras una campaña en Moravia."},
+ {n:"Alberto V",s:[[1404,1439,"alb"]],k:"Rey de romanos (como Alberto II) 1438–39",t:"Duque de Austria desde los siete años. Casado con Isabel, hija del emperador Segismundo de Luxemburgo; en 1438, rey de Hungría, de Bohemia y de romanos. La corona volvió a la casa y siguió en ella hasta 1740.",a:"Hijo de Alberto IV.",e:"Murió de disentería en campaña contra los otomanos, el 27 de octubre de 1439."},
+ {n:"Ladislao el Póstumo",sn:"Ladislao",s:[[1440,1457,"alb"]],t:"Nació cuatro meses después de morir su padre. Duque de Austria, rey de Hungría y de Bohemia, durante años bajo la tutela de Federico III.",a:"Hijo de Alberto V.",e:"Murió en Praga el 23 de noviembre de 1457, a los 17 años y soltero. La línea albertina se extinguió."},
+ {n:"Leopoldo III",s:[[1379,1386,"leo"]],an:1,ys:1,t:"Duque, junto con Alberto III desde 1365. En Neuberg (1379) se quedó con Estiria, Carintia, Carniola, el Tirol y las tierras suabas.",a:"Hijo menor de Alberto II; hermano de Alberto III.",e:"Muerto por los suizos en la batalla de Sempach, el 9 de julio de 1386."},
+ {n:"Guillermo",s:[[1386,1406,"leo"]],t:"Jefe de la línea leopoldina, gobernó con sus hermanos Leopoldo IV, Ernesto y Federico IV.",a:"Hijo mayor de Leopoldo III.",e:"Murió el 15 de julio de 1406, sin hijos. Sus hermanos dividieron la línea."},
+ {n:"Ernesto el de Hierro",s:[[1406,1424,"sty"]],an:1,ys:1,t:"Duque de Estiria, Carintia y Carniola (Austria Interior), al principio compartidas con su hermano Leopoldo IV, que murió en 1411.",a:"Hermano menor de Guillermo; hijo de Leopoldo III.",e:"Murió en Bruck an der Mur el 10 de junio de 1424."},
+ {n:"Federico III",s:[[1424,1493,"sty"]],k:"Rey de romanos 1440, emperador 1452–93",an:1,t:"Duque de Austria Interior desde 1424, con su hermano Alberto VI. Rey de romanos en 1440; coronado emperador en Roma en 1452, el último emperador coronado allí. Tomó Austria cuando se extinguió la línea albertina (1457).",a:"Hijo de Ernesto el de Hierro.",e:"Murió en Linz el 19 de agosto de 1493."},
+ {n:"Maximiliano I",s:[[1493,1519,"sty"]],k:"Rey de romanos 1486, emperador electo 1508–19",an:1,t:"Se casó con María de Borgoña (1477). Rey de romanos en 1486; tomó el Tirol de manos de Segismundo en 1490, reunificando la casa, y gobernó todas sus tierras desde 1493. Los matrimonios españoles de sus hijos hicieron de su nieto Carlos el heredero de España.",a:"Hijo de Federico III.",e:"Murió en Wels el 12 de enero de 1519."},
+ {n:"Federico IV",s:[[1406,1439,"tyr"]],t:"«Federico el de los Bolsillos Vacíos»: conde del Tirol y señor de Austria Anterior. Proscrito por ayudar al antipapa Juan XXIII a huir del Concilio de Constanza (1415); perdió Argovia, con el propio castillo de Habsburgo, ante los suizos.",a:"Hijo menor de Leopoldo III.",e:"Murió en Innsbruck el 24 de junio de 1439."},
+ {n:"Segismundo",s:[[1439,1490,"tyr"]],t:"Conde, y luego archiduque, del Tirol, bajo la tutela de Federico III hasta 1446. Rico gracias a la plata tirolesa, y muy endeudado.",a:"Hijo de Federico IV.",e:"Cedió el Tirol y Austria Anterior a Maximiliano en 1490; murió el 4 de marzo de 1496 sin hijos legítimos."},
+ {n:"Felipe el Hermoso",s:[[1482,1506,"spa"]],an:1,t:"Duque de Borgoña y señor de los Países Bajos desde los tres años, cuando murió su madre María. Se casó con Juana de Castilla (1496); rey de Castilla en 1506.",a:"Hijo de Maximiliano I.",e:"Murió en Burgos el 25 de septiembre de 1506, a los 28 años."},
+ {n:"Carlos V",s:[[1506,1556,"spa"]],k:"Emperador 1519–56",t:"Señor de los Países Bajos en 1506, rey de España (Castilla y Aragón) en 1516, elegido emperador en 1519 y coronado en Bolonia en 1530. Cedió las tierras austriacas a su hermano Fernando (1521–22).",a:"Hijo mayor de Felipe el Hermoso.",e:"Abdicó: los Países Bajos (1555) y España (16 de enero de 1556) en su hijo Felipe, el imperio en Fernando (1556, aceptado en 1558). Murió en Yuste el 21 de septiembre de 1558."},
+ {n:"Felipe II",s:[[1556,1598,"spa"]],t:"Rey de España, Nápoles, Sicilia y los Países Bajos; rey de Portugal desde 1580.",a:"Hijo de Carlos V.",e:"Murió en El Escorial el 13 de septiembre de 1598."},
+ {n:"Felipe III",s:[[1598,1621,"spa"]],t:"Rey de España y Portugal.",a:"Hijo de Felipe II.",e:"Murió el 31 de marzo de 1621."},
+ {n:"Felipe IV",s:[[1621,1665,"spa"]],t:"Rey de España. Perdió Portugal (1640) y reconoció a la República de las Provincias Unidas en Westfalia (1648).",a:"Hijo de Felipe III.",e:"Murió el 17 de septiembre de 1665."},
+ {n:"Carlos II",s:[[1665,1700,"spa"]],t:"Rey de España desde los tres años; enfermizo y sin hijos, final de generaciones de matrimonios entre parientes cercanos.",a:"Hijo de Felipe IV.",e:"Murió el 1 de noviembre de 1700. Su testamento dejó España al Borbón Felipe de Anjou."},
+ {n:"Carlos «III» (pretendiente)",sn:"«Carlos III»",s:[[1703,1714,"aut",{h:1,ln:0}]],y:"1703–1714",t:"El archiduque Carlos, proclamado rey de España en Viena en 1703, luchó por el trono en la guerra de Sucesión española y dominó Barcelona.",a:"Hijo menor del emperador Leopoldo I.",e:"Fue emperador como Carlos VI en 1711; la guerra terminó para Austria en Rastatt (1714). No reconoció a Felipe V hasta 1725."},
+ {n:"Fernando I",s:[[1521,1564,"aut"]],k:"Rey de romanos 1531, emperador 1556–64",an:1,ys:1,t:"Archiduque de Austria en 1521. Rey de Bohemia y de Hungría en 1526, tras morir su cuñado Luis II en Mohács. Rey de romanos en 1531; emperador desde 1556 (aceptado en 1558).",a:"Hermano menor de Carlos V; nacido y criado en España.",e:"Murió en Viena el 25 de julio de 1564, repartiendo sus tierras entre tres hijos."},
+ {n:"Maximiliano II",s:[[1564,1576,"aut"]],k:"Emperador 1564–76",t:"Emperador; tolerante con los protestantes.",a:"Hijo mayor de Fernando I.",e:"Murió en Ratisbona el 12 de octubre de 1576."},
+ {n:"Rodolfo II",s:[[1576,1612,"aut"]],k:"Emperador 1576–1612",t:"Emperador, gobernó desde Praga; mecenas de Tycho Brahe y Kepler. Obligado a ceder Austria, Hungría y Moravia a su hermano Matías en 1608.",a:"Hijo de Maximiliano II.",e:"Murió en Praga el 20 de enero de 1612, soltero."},
+ {n:"Matías",s:[[1612,1619,"aut"]],k:"Emperador 1612–19",t:"Emperador; gobernaba Austria y Hungría desde 1608.",a:"Hermano de Rodolfo II.",e:"Murió el 20 de marzo de 1619, sin hijos, cuando empezaba la guerra de los Treinta Años."},
+ {n:"Fernando II",s:[[1590,1619,"ia"],[1619,1637,"aut"]],k:"Emperador 1619–37",an:1,t:"Archiduque de Austria Interior desde 1590, bajo regentes hasta 1595. Emperador en 1619; su recatolización de Bohemia desencadenó la guerra de los Treinta Años.",a:"Hijo de Carlos II de Austria Interior; primo de Matías.",e:"Murió en Viena el 15 de febrero de 1637."},
+ {n:"Fernando III",s:[[1637,1657,"aut"]],k:"Emperador 1637–57",an:1,t:"Emperador; firmó la Paz de Westfalia (1648). Su hijo mayor Fernando IV, rey de romanos en 1653, murió antes que él, en 1654.",a:"Hijo de Fernando II.",e:"Murió el 2 de abril de 1657."},
+ {n:"Leopoldo I",s:[[1657,1705,"aut"]],k:"Emperador 1658–1705",an:1,ys:1,t:"Emperador desde 1658. Recuperó el Tirol en 1665; Viena resistió a los otomanos en 1683 y se reconquistó Hungría.",a:"Hijo menor de Fernando III.",e:"Murió el 5 de mayo de 1705."},
+ {n:"José I",s:[[1705,1711,"aut"]],k:"Emperador 1705–11",t:"Emperador.",a:"Hijo mayor de Leopoldo I.",e:"Murió de viruela el 17 de abril de 1711, sin hijo varón."},
+ {n:"Carlos VI",s:[[1711,1740,"aut"]],k:"Emperador 1711–40",an:1,ys:1,t:"Emperador. Su Pragmática Sanción (1713) permitió a una hija heredar todas sus tierras.",a:"Hermano menor de José I; antes, el pretendiente «Carlos III» de España.",e:"Murió el 20 de octubre de 1740, último varón Habsburgo de la casa antigua."},
+ {n:"Carlos II de Austria Interior",sn:"Carlos II",s:[[1564,1590,"ia"]],an:1,ys:1,t:"Archiduque de Estiria, Carintia, Carniola y Gorizia, gobernó desde Graz; fundó la Universidad de Graz (1585).",a:"Hijo menor de Fernando I.",e:"Murió en Graz el 10 de julio de 1590."},
+ {n:"Fernando del Tirol",s:[[1564,1595,"ty2"]],t:"Archiduque del Tirol y de Austria Anterior, gobernó desde Innsbruck y Ambras; antes, gobernador de Bohemia (1547–67).",a:"Segundo hijo de Fernando I.",e:"Murió el 24 de enero de 1595. Sus hijos con Filipina Welser no podían heredar, así que el Tirol volvió a la línea principal."},
+ {n:"Leopoldo V",s:[[1626,1632,"ty3"]],t:"Gobernador del Tirol desde 1619; archiduque reinante por derecho propio desde 1626, año en que se casó con Claudia de Médici.",a:"Hijo de Carlos II de Austria Interior; hermano de Fernando II.",e:"Murió en Schwaz el 13 de septiembre de 1632."},
+ {n:"Fernando Carlos",s:[[1632,1662,"ty3"]],t:"Archiduque del Tirol, con su madre Claudia de Médici como regente hasta 1646.",a:"Hijo de Leopoldo V.",e:"Murió el 30 de diciembre de 1662."},
+ {n:"Segismundo Francisco",s:[[1662,1665,"ty3"]],t:"Archiduque del Tirol.",a:"Hermano de Fernando Carlos.",e:"Murió en 1665 sin hijos. El Tirol volvió a Leopoldo I."},
+ {n:"María Teresa",s:[[1740,1780,"hl"]],an:1,dt:1,t:"Archiduquesa de Austria, reina de Hungría y de Bohemia. Libró la guerra de Sucesión austriaca (1740–48) y perdió Silesia ante Prusia. Su marido Francisco Esteban de Lorena fue emperador de 1745 a 1765, y su hijo José, corregente desde 1765.",a:"Hija de Carlos VI, heredera según la Pragmática Sanción.",e:"Murió en Viena el 29 de noviembre de 1780."},
+ {n:"José II",s:[[1780,1790,"hl"]],k:"Emperador 1765–90",t:"Emperador desde 1765 y corregente con su madre; único gobernante desde 1780, un déspota ilustrado reformista.",a:"Hijo mayor de María Teresa.",e:"Murió el 20 de febrero de 1790, sin hijos."},
+ {n:"Leopoldo II",s:[[1765,1790,"tus"],[1790,1792,"hl"]],k:"Emperador 1790–92",an:1,ys:1,t:"Gran duque de Toscana 1765–90, donde abolió la pena de muerte (1786). Emperador en 1790.",a:"Hermano menor de José II.",e:"Murió el 1 de marzo de 1792."},
+ {n:"Francisco II",s:[[1792,1835,"hl"]],k:"Emperador 1792–1806; emperador de Austria (como Francisco I) 1804–35",an:1,t:"El último emperador del Sacro Imperio (1792–1806); adoptó el título de emperador de Austria en 1804.",a:"Hijo mayor de Leopoldo II.",e:"Murió el 2 de marzo de 1835."},
+ {n:"Fernando I",ix:"Fernando I de Austria",s:[[1835,1848,"hl"]],k:"Emperador de Austria 1835–48",t:"Emperador de Austria; epiléptico, con un consejo que gobernaba por él.",a:"Hijo mayor de Francisco II.",e:"Abdicó en Olmütz el 2 de diciembre de 1848, durante la revolución."},
+ {n:"Francisco José",s:[[1848,1916,"hl"]],k:"Emperador de Austria 1848–1916",t:"Emperador de Austria; rey de Hungría según el Compromiso de 1867. Perdió Lombardía (1859) y la guerra con Prusia (1866).",a:"Sobrino de Fernando I; su padre Francisco Carlos se apartó.",e:"Murió en Schönbrunn el 21 de noviembre de 1916, a los 86 años."},
+ {n:"Carlos I",s:[[1916,1918,"hl"]],k:"Emperador de Austria 1916–18",an:1,t:"Emperador de Austria y, como Carlos IV, rey de Hungría.",a:"Sobrino nieto de Francisco José; hijo del archiduque Otón.",e:"Renunció a toda participación en el gobierno el 11 de noviembre de 1918; exiliado; murió en Madeira el 1 de abril de 1922."},
+ {n:"Francisco Esteban",s:[[1737,1765,"tus"]],k:"Emperador (Francisco I) 1745–65",t:"Duque de Lorena (1729–37), que cedió a cambio de Toscana. Se casó con María Teresa (1736); emperador como Francisco I.",a:"No era Habsburgo, sino de la casa de Lorena. Con María Teresa, fundador de Habsburgo-Lorena.",e:"Murió en Innsbruck el 18 de agosto de 1765."},
+ {n:"Fernando III",ix:"Fernando III de Toscana",s:[[1790,1801,"tus"],[1801,1814,"tus",{h:1}],[1814,1824,"tus"]],y:"1790–1801, 1814–1824",t:"Gran duque de Toscana. Expulsado por los franceses en 1799 y obligado a renunciar en 1801; elector de Salzburgo (1803–05) y de Wurzburgo (1805–14), los años rayados; restaurado en 1814.",a:"Hijo de Leopoldo II.",e:"Murió en Florencia el 18 de junio de 1824."},
+ {n:"Leopoldo II",ix:"Leopoldo II de Toscana",s:[[1824,1859,"tus"]],t:"Gran duque de Toscana.",a:"Hijo de Fernando III.",e:"Abdicó el 21 de julio de 1859, después de que Francia y el Piamonte vencieran a Austria."},
+ {n:"Fernando IV",s:[[1859,1860,"tus"]],y:"1859–1860",t:"Gran duque de Toscana, solo de nombre.",a:"Hijo de Leopoldo II de Toscana.",e:"Depuesto el 16 de agosto de 1859; Toscana fue anexionada al Piamonte-Cerdeña el 22 de marzo de 1860."},
+ {n:"Francisco IV",s:[[1814,1846,"mod"]],t:"Duque de Módena y Reggio, restaurado tras Napoleón.",a:"Nieto de María Teresa, por su hijo Fernando Carlos y la heredera de los Este, María Beatriz.",e:"Murió el 21 de enero de 1846."},
+ {n:"Francisco V",s:[[1846,1859,"mod"]],t:"Duque de Módena.",a:"Hijo de Francisco IV.",e:"Huyó en junio de 1859; Módena se unió a la nueva Italia. Murió en 1875, el último de su línea, y dejó el nombre de Este a Francisco Fernando."},
+ {n:"Maximiliano",ix:"Maximiliano de México",s:[[1864,1867,"mex"]],t:"Emperador de México desde el 10 de abril de 1864, instaurado con tropas francesas; antes, virrey de Lombardía-Venecia (1857–59).",a:"Hermano menor de Francisco José.",e:"Capturado en Querétaro el 15 de mayo de 1867 y fusilado el 19 de junio de 1867."}
+];
+// Habsburg on the Holy Roman throne (k), contested (r), Emperor of Austria (a)
+const CR=[[1273.75,1291.5,"k"],[1298.5,1308.33,"k"],[1314.8,1330.04,"r"],[1438.25,1740.8,"k"],[1745.7,1806.6,"k"],[1806.6,1918.86,"a"]];
+// Jumps: year, title, text
+const J=[
+ [1457.9,"Fin de la línea albertina","Ladislao el Póstumo murió a los 17 años, soltero. Austria pasó a su primo estirio Federico III (y, hasta 1463, al hermano de Federico, Alberto VI)."],
+ [1490.2,"Vuelve el Tirol","Segismundo del Tirol, sin hijos y endeudado, cedió el Tirol y Austria Anterior a Maximiliano. Por primera vez desde 1379, un solo hombre tenía todas las tierras de los Habsburgo."],
+ [1619.2,"Un emperador de Graz","Matías murió sin hijos, y ninguno de sus hermanos tenía un hijo legítimo. Las coronas pasaron a su primo Fernando de Austria Interior, y la línea de Graz se convirtió en la línea principal."],
+ [1665.5,"El Tirol vuelve otra vez","La línea tirolesa menor se extinguió con Segismundo Francisco. El Tirol y Austria Anterior pasaron al emperador Leopoldo I."],
+ [1700.8,"Fin de la línea española","Carlos II de España murió sin hijos. Su testamento eligió al Borbón Felipe de Anjou; los Habsburgo austriacos lucharon por el trono para el archiduque Carlos y perdieron."],
+ [1740.8,"A través de una hija","Carlos VI murió sin hijo varón, último varón de la casa antigua. Según la Pragmática Sanción heredó su hija María Teresa; con su marido Francisco Esteban de Lorena, la casa pasó a ser Habsburgo-Lorena."],
+ [1790.15,"Un emperador de Florencia","José II murió sin hijos. Su hermano Leopoldo, gran duque de Toscana durante 25 años, llegó a Viena y fue emperador."],
+ [1848.92,"De tío a sobrino","Fernando I abdicó durante la revolución. Su hermano Francisco Carlos se apartó, y el hijo de este, Francisco José, de 18 años, fue emperador."],
+ [1916.89,"De tío abuelo a sobrino nieto","Rodolfo, el único hijo de Francisco José, había muerto en Mayerling (1889), y su heredero, su sobrino Francisco Fernando, fue asesinado a tiros en Sarajevo (1914). El trono pasó al sobrino de Francisco Fernando, Carlos."]
+];
+// Events beside the river (desktop)
+const EV=[
+ [1025,"Se construye el castillo de Habsburgo en Argovia"],[1027,"Se funda la abadía de Muri"],[1096,"Otón II, considerado el primero en llamarse conde de Habsburgo"],
+ [1232,"<b>División:</b> línea de Laufenburg (1232–39)"],[1273.75,"Rodolfo I, elegido rey de romanos"],[1278.65,"Batalla del Marchfeld"],[1282,"Austria y Estiria, para los hijos de Rodolfo"],
+ [1308.33,"Asesinato de Alberto I; se pierde la corona"],[1335,"Se ganan Carintia y Carniola"],[1363,"Se gana el Tirol"],
+ [1379.7,"<b>División:</b> Tratado de Neuberg"],[1386.5,"Sempach: muere Leopoldo III"],[1406.5,"<b>División:</b> Estiria y Tirol"],[1415,"Argovia y el castillo de Habsburgo, perdidos ante los suizos"],
+ [1438.25,"Alberto V, elegido rey: se recupera la corona"],[1452.2,"Federico III, coronado en Roma"],[1477.6,"Maximiliano se casa con María de Borgoña"],
+ [1496.8,"Felipe se casa con Juana de Castilla"],[1516.1,"Carlos hereda España"],[1521.3,"<b>División:</b> Austria para Fernando (1521–22)"],[1526.65,"Mohács: Bohemia y Hungría"],
+ [1556,"Abdica Carlos V"],[1564.55,"<b>División:</b> reparto entre los hijos de Fernando"],[1580,"España se queda con Portugal"],[1618.4,"Defenestración de Praga"],
+ [1648.8,"Paz de Westfalia"],[1683.7,"Sitio de Viena"],[1713.3,"Pragmática Sanción"],[1736.1,"María Teresa se casa con Francisco Esteban"],
+ [1765.6,"<b>División:</b> Toscana para Leopoldo"],[1804.6,"Se proclama el Imperio austriaco"],[1806.6,"Se disuelve el Sacro Imperio"],[1814.8,"El Congreso de Viena restaura Toscana y Módena"],
+ [1859.5,"Solferino: se pierden Lombardía, Toscana y Módena"],[1866.5,"Sadowa; Compromiso de 1867 con Hungría"],[1889.1,"Mayerling: muere el príncipe heredero Rodolfo"],[1914.5,"Sarajevo: asesinato de Francisco Fernando"],[1918.86,"Fin de la monarquía"]
+];
+// Line of descent of Charles I: [year from which the thread sits in this column]
+const TH=[[1025,1],[1379.7,2],[1519.05,0],[1521.3,1],[1564.55,2],[1619.2,1],[1780.9,2],[1790.15,1],[1918.86,1]];
+const ANC=[["Radbot","m.1045"],["Werner I","m.1096"],["Otón II","m.1111"],["Werner II","m.1167"],["Alberto III el Rico","m.1199"],["Rodolfo II el Bondadoso","m.1232"],["Alberto IV el Sabio","m.1239/40"],["Rodolfo I","m.1291"],["Alberto I","m.1308"],["Alberto II el Cojo ◆","m.1358"],["Leopoldo III ◆","m.1386"],["Ernesto el de Hierro ◆","m.1424"],["Federico III","m.1493"],["Maximiliano I","m.1519"],["Felipe el Hermoso","m.1506"],["Fernando I ◆","m.1564"],["Carlos II de Austria Interior ◆","m.1590"],["Fernando II","m.1637"],["Fernando III","m.1657"],["Leopoldo I ◆","m.1705"],["Carlos VI ◆","m.1740"],["María Teresa ◆ (hija)","m.1780"],["Leopoldo II ◆","m.1792"],["Francisco II","m.1835"],["Archiduque Francisco Carlos ◆ (no reinó)","m.1878"],["Archiduque Carlos Luis ◆ (no reinó)","m.1896"],["Archiduque Otón ◆ (no reinó)","m.1906"],["Carlos I","m.1922"]];
+
+const Y0=1020,Y1=1925;
+const river=document.getElementById('river'),panel=document.getElementById('panel');
+const fy=v=>Math.floor(v);
+const yrs=r=>{if(r.y)return r.y;const m=[];for(const s of r.s){const l=m[m.length-1];if(l&&l[1]==s[0])l[1]=s[1];else m.push([s[0],s[1]])}return m.map(s=>`${fy(s[0])}–${fy(s[1])}`).join(', ')};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+// header stats
+const crown=CR.filter(c=>c[2]=='k').reduce((s,c)=>s+c[1]-c[0],0);
+document.getElementById('hs').innerHTML=[[`${1918-1025}`,'años, de c. 1025 a 1918'],[Object.keys(B).length,'líneas y ramas dibujadas'],[J.length,'veces una herencia saltó de rama'],[Math.round(crown),'años en el trono del Sacro Imperio']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+// overview: proportional horizontal strip
+{const ov=document.getElementById('ov'),pc=y=>(y-1025)/(1918.86-1025)*100;ov.style.height='46px';
+ let h='';for(const r of R)for(const s of r.s){const b=B[s[2]],ln=(s[3]&&s[3].ln!=null)?s[3].ln:b[2];h+=`<i style="top:${5+ln*10}px;left:${pc(s[0])}%;width:${Math.max(.15,pc(s[1])-pc(s[0]))}%;background:${b[1]};${s[3]&&s[3].h?'opacity:.5':''}"></i>`}
+ ov.innerHTML=h;document.getElementById('ovx').innerHTML=[[1025,'c. 1025'],[1200,'1200'],[1400,'1400'],[1600,'1600'],[1800,'1800'],[1918.86,'1918']].map(([y,l])=>`<span style="left:${pc(y)}%">${l}</span>`).join('');}
+// key
+{const seen=new Set(),k=[];for(const id in B){const [n,c]=B[id];const g=n.replace(/^Younger /,'').replace(/ and Further Austria/,'').replace(/^Inner Austria$/,'Línea estiria (de Austria Interior)').replace(/^Tyrolean line$/,'Tirol');if(seen.has(c))continue;seen.add(c);k.push(`<span><i style="background:${c}"></i>${({sty:'Leopoldina, estiria, de Austria Interior',leo:'Leopoldina, estiria, de Austria Interior',tyr:'Tirol (tres líneas)'})[id]||n}</span>`)}
+ k.push('<span><b class="th"></b>Línea de ascendencia de Carlos I</span>','<span><b class="kc"></b>Emperador o rey de romanos Habsburgo</span>','<span><b class="kj">1</b>La herencia salta de rama</span>','<span><i class="hz"></i>Pretensión o exilio</span>');
+ document.getElementById('keys').innerHTML=k.join('');}
+
+// river layout
+let ppy=5,lastW=0;
+const Yp=y=>30+(y-Y0)*ppy;
+function place(items,gap){ // cluster layout: keeps each group centred on its wanted positions, never overlapping
+ items.sort((a,b)=>a.d-b.d);const cl=[];
+ const calc=c=>{let off=0,s=0;for(const it of c.its){s+=it.d-off;off+=it.h+gap}c.h=off;c.top=s/c.its.length;if(c.min!=null)c.top=Math.max(c.top,c.min)};
+ for(const it of items){const c={its:[it]};calc(c);cl.push(c);
+  while(cl.length>1){const p=cl[cl.length-2],q=cl[cl.length-1];if(p.top+p.h<=q.top)break;p.its=p.its.concat(q.its);cl.pop();calc(p)}}
+ let fl=0;for(const c of cl){c.top=Math.max(c.top,fl);let y=c.top;for(const it of c.its){it.y=y;y+=it.h+gap}fl=y}
+}
+function draw(){
+ const W=river.clientWidth;if(!W)return;
+ ppy=innerWidth<600?4:5;
+ const evw=W>=640?Math.min(200,Math.round(W*.24)):0, ax=innerWidth<380?40:innerWidth<600?48:62, lanes=4;
+ const lw=(W-evw-ax-8)/lanes, bw=innerWidth<600?7:12;
+ const lx=i=>evw+ax+8+i*lw;
+ const H=Yp(Y1)+20;river.style.height=H+'px';
+ let html='',svg='';
+ // grid and years
+ for(let y=1050;y<=1900;y+=50){const c=y%100==0;html+=`<div class="gl${c?' c':''}" style="left:${evw}px;top:${Yp(y)}px;${c?'':'width:'+(ax-6)+'px;right:auto'}"></div><div class="yr${c?' c':''}" style="left:${evw}px;top:${Yp(y)-7}px">${y}</div>`}
+ // crown strip
+ for(const [a,b,t] of CR)html+=`<div class="cr ${t}" style="left:${evw+ax-3}px;top:${Yp(a)}px;height:${(b-a)*ppy}px" title="${t=='a'?'Emperador de Austria':t=='r'?'Rey de romanos disputado':'Rey de romanos o emperador Habsburgo'}"></div>`;
+ // blocks and labels per column
+ const per=[[],[],[],[]];
+ R.forEach((r,i)=>r.s.forEach((s,si)=>{const b=B[s[2]],o=s[3]||{},ln=o.ln!=null?o.ln:b[2];
+  html+=`<button class="blk${o.h?' hz':''}" data-i="${i}" aria-label="${esc(r.n)}, ${yrs(r)}" style="left:${lx(ln)+2}px;width:${bw}px;top:${Yp(s[0])}px;height:${Math.max(3,(s[1]-s[0])*ppy)}px;background:${b[1]}"></button>`;
+  if(si==0||(r.s[si-1][2]!=s[2]&&B[r.s[si-1][2]][2]!=ln))per[ln].push({k:'r',i,ln,d:Yp(s[0])-2,at:Yp(s[0]),bt:Math.min(Yp(s[1]),Yp(s[0])+8)});
+ }));
+ for(const id in B){const b=B[id];per[b[2]].push({k:'b',id,ln:b[2],d:Yp(b[3])-26,at:Yp(b[3]),bt:Yp(b[3])+4})}
+ // measure labels
+ const meas=document.createElement('div');meas.style.cssText='position:absolute;visibility:hidden;left:0;top:0';river.innerHTML='';river.appendChild(meas);
+ const lab=it=>{if(it.k=='b'){const b=B[it.id];return `<div class="lb tag" style="border-color:${b[1]};POS">${esc(b[0])}<small>${fy(b[3])}–${fy(b[4])}</small></div>`}
+  const r=R[it.i];return `<div class="lb" style="POS"><button class="nm" data-i="${it.i}">${esc(innerWidth<600&&r.sn||r.n).replace(/(Maximi|Segis)/g,'$1\u00AD')}</button><small>${yrs(r).split(', ').map(t=>t.replace(/([0-9–]+)$/,'<span class="nw">$1</span>')).join(', ')}</small></div>`};
+ const labW=lw-bw-(innerWidth<600?9:12);
+ for(const col of per){for(const it of col){it.html=lab(it)}
+  meas.innerHTML=col.map(it=>it.html.replace('POS','width:'+labW+'px;position:static')).join('');
+  [...meas.children].forEach((el,j)=>{if(el.scrollWidth>el.clientWidth+1){el.classList.add('sq');col[j].html=col[j].html.replace('class="lb','class="sq lb')}});
+  [...meas.children].forEach((el,j)=>col[j].h=el.offsetHeight);
+  // branch tag goes above its first ruler: give tags a tiny priority by nudging wanted position
+  place(col,3);
+  for(const it of col){const x=lx(it.ln)+bw+(innerWidth<600?4:6);html+=it.html.replace('POS','left:'+x+'px;top:'+it.y+'px;width:'+labW+'px');
+   const mid=it.y+Math.min(9,it.h/2);if(Math.abs(it.y+2-it.at)>5&&it.k=='r')svg+=`<path d="M${lx(it.ln)+2+bw} ${it.at+2}L${x} ${mid}" stroke="currentColor" stroke-opacity=".45" fill="none"/>`}}
+ meas.remove();
+ // thread
+ let p='';const cx=ln=>lx(ln)-2;
+ for(let k=0;k<TH.length-1;k++){const [y,ln]=TH[k],[y2,ln2]=TH[k+1];p+=(k?'L':'M')+cx(ln)+' '+Yp(y)+'L'+cx(ln)+' '+Yp(y2);if(ln2!=ln)p+='L'+cx(ln2)+' '+Yp(y2)}
+ svg=`<path d="${p}" stroke="var(--bg)" stroke-width="7" fill="none" stroke-linejoin="round"/><path d="${p}" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linejoin="round"/>`+svg;
+ // jump markers on the year axis
+ J.forEach((j,n)=>{html+=`<button class="jm" data-j="${n}" aria-label="Salto ${n+1}: ${esc(j[1])}, ${fy(j[0])}" style="left:${evw+ax-(innerWidth<600?23:28)}px;top:${Yp(j[0])}px">${n+1}</button>`});
+ // events
+ if(evw){const ev=EV.map(([y,t])=>({y0:y,t,d:Yp(y)-9,j:0})).concat(J.map((j,n)=>({y0:j[0],t:`<b>${n+1}. ${esc(j[1])}</b>`,d:Yp(j[0])-9,j:1})));
+  meas.innerHTML='';river.appendChild(meas);meas.innerHTML=ev.map(e=>`<div class="ev" style="position:static;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`).join('');[...meas.children].forEach((el,j)=>ev[j].h=el.offsetHeight);meas.remove();
+  place(ev,4);for(const e of ev)html+=`<div class="ev${e.j?' j':''}" style="top:${e.y}px;width:${evw-14}px">${fy(e.y0)} ${e.t}</div>`;}
+ river.innerHTML=`<svg width="${W}" height="${H}" style="color:var(--mute)">${svg}</svg>`+html;
+ document.getElementById('ppy').textContent=`${ppy} píxeles por cada año en esta pantalla, así que un siglo son ${ppy*100} píxeles.`;
+ document.getElementById('scl').textContent=`Escala: un año = ${ppy} px, un siglo = ${ppy*100} px, igual de arriba abajo.`;
+ if(sel!=null)mark();
+}
+let sel=null,selJ=null;
+function mark(){river.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));
+ if(sel!=null)river.querySelectorAll(`[data-i="${sel}"]`).forEach(e=>e.classList.add('sel'));
+ if(selJ!=null)river.querySelectorAll(`[data-j="${selJ}"]`).forEach(e=>e.classList.add('sel'))}
+function show(i,open){const r=R[i];sel=i;selJ=null;mark();
+ const bs=[...new Set(r.s.map(s=>s[2]))];
+ document.getElementById('p-n').textContent=r.n;
+ document.getElementById('p-m').innerHTML=`<b>${yrs(r)}</b><br>`+bs.map(b=>`<span class="tag2"><span class="sw" style="background:${B[b][1]}"></span>${esc(B[b][0])}</span>`).join('')+(r.an?`<span class="tag2">Antepasado de Carlos I${r.ys?' · hijo menor':r.dt?' · hija':''}</span>`:'');
+ document.getElementById('p-d').innerHTML=[['Títulos y reinado',r.t],r.k?['Rey de romanos o emperador',r.k]:null,['Cómo le llegó',r.a],['Cómo terminó',r.e],['Rama',bs.map(b=>`${esc(B[b][0])}: ${esc(B[b][5])}`).join('<br>')]].filter(Boolean).map(([a,b])=>`<dt>${a}</dt><dd>${b.startsWith('<')||b.includes('<br>')?b:esc(b)}</dd>`).join('');
+ if(open)panel.classList.add('on')}
+function showJ(n){const j=J[n];sel=null;selJ=n;mark();
+ document.getElementById('p-n').textContent=`${n+1}. ${j[1]}`;document.getElementById('p-m').innerHTML=`<b>${fy(j[0])}</b>`;
+ document.getElementById('p-d').innerHTML=`<dt>Qué pasó</dt><dd>${esc(j[2])}</dd>`;panel.classList.add('on')}
+river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)return show(+b.dataset.i,true);const j=ev.target.closest('[data-j]');if(j)showJ(+j.dataset.j)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+document.getElementById('jl').innerHTML=J.map((j,n)=>`<li><span class="n">${n+1}</span><div><b>${fy(j[0])}: ${esc(j[1])}</b>${esc(j[2])}</div></li>`).join('');
+document.getElementById('anc').innerHTML=ANC.map(([a,b])=>`<li>${esc(a)} <span style="color:var(--mute)">${b}</span></li>`).join('');
+draw();
+if(document.fonts)document.fonts.ready.then(draw);
+let rt;addEventListener('resize',()=>{if(river.clientWidth==lastW)return;clearTimeout(rt);rt=setTimeout(()=>{lastW=river.clientWidth;draw()},120)});
+if(matchMedia('(min-width:1000px)').matches)show(R.findIndex(r=>r.n=='Rodolfo I'),false);
+}
+</script>
+</body>
+</html>
