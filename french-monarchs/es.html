@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/*lang*/{const h=location.hash,p={"#en":"./","#fr":"fr.html"}[h];if(p)location.replace(p)}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monarcas franceses desde Clodoveo</title>
+<meta name="claude:search" content="Cronología vertical a escala de los reyes de los francos y de Francia y de los emperadores de los franceses, de Clodoveo I (c. 481) a Luis Felipe (1848), con los reyes de las particiones, los correyes y los pretendientes rivales en columnas laterales. Cada reinado es un bloque coloreado según la dinastía: merovingios, carolingios, robertianos, bosónidas, Capetos, Valois y sus ramas, Borbones, Bonaparte y Orleans. Toca un reinado para ver fechas, duración, parentesco con el rey anterior y cómo se ganó y se perdió el poder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#1b1416,#f3eeee);--mute:light-dark(#62585a,#b3a8aa);--red:light-dark(#a3141c,#6e0f15);--gold:light-dark(#a87604,#e5b53c);--line:light-dark(#e7e1e2,#30282a);--soft:light-dark(#f7f2f2,#1f191b);--ev:0px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sitebar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px max(4vw,16px);font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;border-bottom:1px solid rgba(128,128,128,.3)}
+.sitebar a{color:inherit;text-underline-offset:3px}
+.sitebar .langs{display:flex;gap:6px}
+.sitebar .langs>*{min-width:36px;padding:2px 8px;text-align:center;border:1px solid rgba(128,128,128,.4);border-radius:99px;text-decoration:none}
+.sitebar .langs [aria-current]{border-color:currentColor;border-width:2px;padding:1px 7px}
+</style>
+<nav class="sitebar" aria-label="Sitio"><a href="https://juanjuanvalencia-commits.github.io/">← Todas las cronologías</a><span class="langs" aria-label="Idioma"><a href="./" lang="en" hreflang="en">EN</a><b aria-current="true" lang="es">ES</b><a href="fr.html" lang="fr" hreflang="fr">FR</a></span></nav>
+
+<style>
+header{background:var(--red);color:#fff}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{max-width:68ch;margin:12px 0 0;font-size:17px}
+#find{font-size:clamp(19px,2.2vw,23px);font-weight:600;line-height:1.35}
+header .src{font-size:14px;opacity:.88}
+#ov{display:flex;height:34px;margin-top:22px;border-radius:4px;overflow:hidden;background:#fff;border:3px solid #fff;cursor:pointer}
+#ov i{display:block;height:100%;border-right:1px solid rgba(0,0,0,.18)}
+#ovx{position:relative;height:20px;font-size:13px;margin-top:4px;opacity:.9}#ovx span{position:absolute;transform:translateX(-50%)}#ovx span:first-child{transform:none}#ovx span:last-child{transform:translateX(-100%)}
+</style>
+<header class="band"><div class="in">
+<h1>Monarcas franceses desde Clodoveo</h1>
+<p id="find"></p>
+<p class="src">Fechas de reinado comprobadas en las listas de reyes francos y monarcas franceses de Wikipedia*; las fechas merovingias suelen ser solo aproximadas y se marcan con c. Los parentescos, las categorías y las notas de los acontecimientos son un resumen de Claude a partir de conocimientos generales. La franja de abajo es todo el periodo; tócala para saltar.</p>
+<div id="ov" role="img" aria-label="Todos los reinados de Clodoveo a Luis Felipe, coloreados según la dinastía"></div>
+<div id="ovx"></div>
+</div></header>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl>span{font-weight:700;min-width:8.5em}
+.chip{min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(100%,300px)}
+#keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-top:6px}
+#keys i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+</style>
+<section class="band" style="padding-bottom:12px"><div class="in">
+<div class="ctl" id="f-acc"><span>Llegó al poder por</span></div>
+<div class="ctl" id="f-end"><span>El reinado terminó por</span></div>
+<div class="ctl"><span>Buscar</span><input id="q" type="search" placeholder="Escribe un nombre y pulsa Intro" aria-label="Buscar un rey"></div>
+<div id="keys"></div>
+</div></section>
+
+<style>
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px);padding-bottom:48px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 360px}}
+@media(min-width:760px){:root{--ev:190px}}
+#river{position:relative;overflow-x:clip}
+#river svg{position:absolute;inset:0;pointer-events:none}
+.ck{position:absolute;left:var(--ev);width:52px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.ck.c{border-top:2px solid var(--ink);font-family:Cinzel,Georgia,serif;font-size:18px;font-weight:700;color:var(--ink)}
+.ck.c::after{content:"";position:absolute;left:52px;width:2000px;border-top:1px dashed var(--line);top:-1px}
+.era{position:absolute;left:var(--ev);width:52px;font-size:13px;font-weight:700;color:var(--gold);border-top:2px solid var(--gold);padding-top:2px}
+.blk{position:absolute;left:calc(var(--ev) + 58px);width:40px;min-height:3px;border:0;padding:0;border-radius:2px;cursor:pointer;transition:opacity .2s}
+.blk.side{left:calc(var(--ev) + 102px + var(--ln,0) * 16px);width:14px}
+.blk.k{background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.45) 4px 8px)}
+.blk.int{background:repeating-linear-gradient(45deg,var(--line) 0 5px,transparent 5px 10px);cursor:default}
+.lb{position:absolute;left:calc(var(--ev) + 156px);right:0;border:0;background:none;text-align:left;padding:2px 6px;border-radius:4px;cursor:pointer;line-height:1.25;transition:opacity .2s}
+.lb b{font-size:17px}
+.lb.sd b{font-size:15px;font-weight:600}
+.lb.sd small{font-size:13px;display:inline;margin-left:6px}
+.lb small{display:block;font-size:14px;color:var(--mute)}
+.lb.k b{font-style:italic;font-weight:600}
+.lb.int{cursor:default;color:var(--mute)}
+.lb:hover,.lb.sel{background:var(--soft)}
+.blk.sel{outline:3px solid var(--gold);outline-offset:1px;z-index:2}
+.dim{opacity:.18}
+.ev{position:absolute;left:0;width:calc(var(--ev) - 12px);text-align:right;font-size:14px;line-height:1.25;color:var(--mute);display:none}
+.ev b{color:var(--ink);font-weight:700}
+@media(min-width:760px){.ev{display:block}}
+</style>
+<div class="wrap">
+<div id="river" aria-label="Cronología de los reinados, del más antiguo arriba"></div>
+
+<style>
+#panel{background:var(--soft);border-top:4px solid var(--red);padding:20px;border-radius:0 0 6px 6px}
+@media(min-width:1000px){#panel{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}#x{display:none}}
+@media(max-width:999px){#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow:auto;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s}#panel.on{transform:none}}
+#x{float:right;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);cursor:pointer}
+#p-n{font-size:clamp(28px,3.5vw,38px)}
+#p-m{margin:8px 0 14px}
+#panel dl{margin:0}
+#panel dt{font-weight:700;color:var(--mute);font-size:14px;margin-top:12px}
+#panel dd{margin:2px 0 0}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:0 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line);margin-right:6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px}
+</style>
+<aside id="panel" aria-live="polite">
+<button id="x" aria-label="Cerrar">✕</button>
+<h2 id="p-n" style="margin:0"></h2>
+<p id="p-m"></p>
+<dl>
+<dt>Parentesco con el predecesor</dt><dd id="p-r"></dd>
+<dt>Llegada al poder</dt><dd id="p-a"></dd>
+<dt>Fin del reinado</dt><dd id="p-e"></dd>
+</dl>
+</aside>
+</div>
+
+<style>
+#stats{background:var(--soft)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 40px}
+.big{font-family:Cinzel,Georgia,serif;font-size:clamp(40px,5vw,58px);font-weight:700;line-height:1;color:var(--red)}
+:root[data-theme=dark] .big{color:#ff6b6b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:#ff6b6b}}
+.br{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 2em;gap:10px;align-items:center;margin:7px 0;font-size:15px}
+.br i{display:block;height:16px;background:var(--ink);border-radius:2px}
+.br i.hi{background:var(--red)}
+.br em{font-style:normal;font-weight:700;text-align:right}
+</style>
+<section class="band" id="stats"><div class="in">
+<h2>Cómo pasó de verdad la corona</h2>
+<p style="margin-top:0;color:var(--mute)"><span id="succ-n"></span> Las categorías son la lectura que hace Claude de cada caso, así que los recuentos son una hipótesis: mover un caso dudoso (Odón frente al niño Carlos, Felipe VI frente a Eduardo III) los cambia.</p>
+<div class="g3">
+<div><div class="big" id="s1"></div><p id="s1t" style="margin:6px 0 12px"></p><div id="b-rel"></div></div>
+<div><div class="big" id="s2"></div><p id="s2t" style="margin:6px 0 12px"></p><div id="b-acc"></div></div>
+<div><div class="big" id="s3"></div><p id="s3t" style="margin:6px 0 12px"></p><div id="b-end"></div></div>
+</div>
+</div></section>
+
+<style>
+#notes p{max-width:75ch}
+#notes h3{font-size:20px;margin:22px 0 6px}
+#evl{columns:2 300px;padding-left:18px}
+#evl li{margin-bottom:4px;break-inside:avoid}
+</style>
+<section class="band" id="notes"><div class="in">
+<h2>Qué cuenta y qué deja fuera</h2>
+<h3>Reino y títulos</h3>
+<p>Reyes de los francos desde Clodoveo I, a quien la tradición francesa cuenta como primer rey de Francia; luego reyes de la Francia Occidental desde el Tratado de Verdún (843), reyes de Francia y emperadores de los franceses. Felipe II fue el primero en titularse rey de Francia; Luis XVI desde 1791 y Luis Felipe fueron reyes de los franceses. La cronología se detiene con la caída de Luis Felipe en febrero de 1848, así que Napoleón III (1852-1870) no se incluye. 737-743, 840-843 y 1792-1804 son huecos rayados sin rey.</p>
+<h3>La columna principal</h3>
+<p>La costumbre franca repartía el reino entre los hijos del rey, así que durante largos periodos hubo dos, tres o cuatro reyes merovingios a la vez. La columna principal sigue a un rey cada vez: el rey único cuando lo hubo y, si no, el rey de Soissons y después de Neustria, la línea que reunificó a los francos en 558 y 613. Los demás reyes de las particiones están en las columnas laterales, sólidos y marcados como correyes, y no se cuentan. Cuando un rey de la columna principal reinó antes como subrey o rival, ese tramo anterior figura en la columna lateral a su lado: Dagoberto I en Austrasia, Childerico II en Austrasia, Carlomán II junto a su hermano Luis III y Carlos el Simple como rival de Odón desde 893.</p>
+<h3>Correyes y rivales</h3>
+<p>Los primeros Capetos hacían coronar a su heredero en vida, de Roberto II en 987 a Felipe II en 1179; esos años aparecen como un bloque lateral sólido junto al padre y no cuentan en la duración del reinado. Hugo y Felipe fueron coronados del mismo modo, pero murieron antes que sus padres. Los gobernantes disputados están rayados y no se cuentan: Gundovaldo, Childeberto el Adoptado, Clodoveo III, Clotario IV, Pipino II de Aquitania, Luis el Germánico, Bosón, Carlos de Baja Lorena, Enrique VI de Inglaterra según el Tratado de Troyes, el «Carlos X» de la Liga Católica, Luis XVII, Napoleón II, Luis XIX, Enrique V y el nieto de Luis Felipe en 1848. Se dejan fuera rivales menores en Aquitania y Borgoña (como Ranulfo y Guido de Espoleto en 888).</p>
+<h3>Dinastías y ramas</h3>
+<p>Los robertianos y los Capetos son una misma línea masculina: Odón y Roberto I eran tío abuelo y abuelo de Hugo Capeto. Todos los reyes de Hugo Capeto a Luis Felipe, salvo Napoleón, descienden de él por línea masculina; los Valois, los Borbones y los Orleans son ramas menores que tomaron la corona cuando la línea mayor se quedó sin hijos varones. Valois-Orleans (Luis XII) y Valois-Angulema (de Francisco I a Enrique III) aparecen como tonos distintos de Valois para que se vean los saltos entre ramas. Childeberto el Adoptado era hijo del mayordomo Grimoaldo, de la familia pipínida, llamada luego carolingia.</p>
+<h3>Nombres</h3>
+<p>Childeberto III es el rey de 695-711; algunas listas recientes lo numeran Childeberto IV porque cuentan a Childeberto el Adoptado como III. Carlos el Gordo no se cuenta en la numeración francesa de los Carlos, y por eso Carlos el Simple es Carlos III.</p>
+<h3>Acontecimientos junto al río</h3>
+<ul id="evl"></ul>
+<h3>Fuentes y hasta qué punto fiarse</h3>
+<p>Fechas de reinado: Wikipedia*, «List of Frankish kings» y «List of French monarchs» [*editada colectivamente; comprobado en diciembre de 2026]. Antes de alrededor de 700 muchas fechas solo se conocen por el año, o se discuten entre dos años (la muerte de Teoderico I en 533 o 534, la de Childeberto II en 595 o 596); se marcan con c. y se sitúan en el punto más probable. La deposición de Childerico III se sitúa en noviembre de 751, la fecha más citada. Las fechas de los acontecimientos, los parentescos y las notas sobre cómo cada rey ganó y perdió el poder son un resumen de Claude a partir de conocimientos generales, no comprobado en una sola fuente.</p>
+</div></section>
+
+<script>
+{
+const H={mer:['Merovingios','#8a5a2c'],pip:['Pipínidas','#b07fb8'],car:['Carolingios','#7d3a8c'],rob:['Robertianos','#d08a2a'],bos:['Bosónidas','#9a8f85'],cap:['Capetos','#2457b0'],val:['Valois','#1f8f84'],valo:['Valois-Orleans','#6cc4b8'],vala:['Valois-Angulema','#145e57'],lan:['Lancaster (Inglaterra)','#d2453f'],bour:['Borbón','#a3141c'],bon:['Bonaparte','#2e7d32'],orl:['Orleans','#d4688f']};
+const A={inh:'Herencia',byp:'Saltándose a un pretendiente más cercano',force:'Fuerza, rebelión o golpe',elec:'Elegido por nobles, asamblea o tratado'};
+const E={nat:'Muerte en el trono',acc:'Accidente',kill:'Muerte violenta',exec:'Ejecución',dep:'Deposición o expulsión',abd:'Abdicación'};
+const R={child:'Hijo',grand:'Nieto o bisnieto',sib:'Hermano',uncle:'Tío',cous:'Primo',none:'Sin lazo de sangre por línea masculina',unk:'Desconocido'};
+// Dates: '~YYYY-MM-DD' known only to the year (shown c. YYYY); '^YYYY-MM-01' known to the month.
+// Span: [from,to,opts] opts s=side column, k=rival (striped), c=co-king, l=label.
+// Row: name, house, spans, acc, acc note, end, end note, relation key, relation text, flags (k=contested, c=co-king: whole record in side column, not counted), opts {du:duration text}
+const S={s:1,c:1},K={s:1,k:1};
+const M=[
+['Clodoveo I','mer',[['~481-01-01','511-11-27']],'inh','Sucedió a su padre Childerico I como rey de los francos salios en torno a Tournai. Derrotó a Siagrio en Soissons (486) y a los visigodos en Vouillé (507), y mató a los reyes francos rivales; hacia 509 reinaba sobre todos los francos.','nat','Murió en París; el reino se repartió entre sus cuatro hijos.','none','Hijo de Childerico I, rey de los francos salios.'],
+['Teoderico I','mer',[['^511-12-01','~534-01-01']],'inh','Hijo mayor, de una unión anterior; recibió la parte oriental, con sede en Reims (luego Austrasia).','nat','Murió en 533 o 534.','child','Hijo de Clodoveo I. Rey en Reims.','c'],
+['Clodomiro','mer',[['^511-12-01','524-06-21']],'inh','Parte con sede en Orleans.','kill','Muerto luchando contra los burgundios en Vézeronce; sus hermanos Childeberto y Clotario asesinaron a sus hijos pequeños y se repartieron su parte.','child','Hijo de Clodoveo I. Rey en Orleans.','c'],
+['Childeberto I','mer',[['^511-12-01','558-12-23']],'inh','Parte con sede en París; tomó parte de Orleans en 524.','nat','Murió sin hijos varones; Clotario I se quedó su parte.','child','Hijo de Clodoveo I. Rey en París.','c'],
+['Clotario I','mer',[['^511-12-01','^561-12-01']],'inh','Hijo menor; parte con sede en Soissons. Tomó Austrasia en 555 y París en 558 y reunificó a todos los francos.','nat','Murió en Compiègne; el reino volvió a repartirse entre sus cuatro hijos.','child','Hijo de Clodoveo I. Rey en Soissons y de todos los francos en 558-561.'],
+['Teodeberto I','mer',[['~534-01-01','~548-01-01']],'inh','Sucedió en Reims y se impuso a sus tíos.','nat','Murió en el trono.','child','Hijo de Teoderico I. Rey de Austrasia.','c'],
+['Teodebaldo','mer',[['~548-01-01','^555-12-01']],'inh','Sucedió siendo niño.','nat','Murió de enfermedad sin hijos varones; Clotario I tomó Austrasia.','child','Hijo de Teodeberto I. Rey de Austrasia.','c'],
+['Cariberto I','mer',[['^561-12-01','^567-12-01']],'inh','Hijo mayor; parte con sede en París.','nat','Murió sin hijos varones; sus hermanos se repartieron su parte.','child','Hijo de Clotario I. Rey en París.','c'],
+['Gontrán','mer',[['^561-12-01','592-03-28']],'inh','Parte con sede en Orleans y luego Borgoña.','nat','Murió en el trono; dejó su reino a su sobrino Childeberto II. Venerado como santo.','child','Hijo de Clotario I. Rey de Borgoña.','c'],
+['Sigeberto I','mer',[['^561-12-01','^575-12-01']],'inh','Parte con sede en Reims y Metz (Austrasia).','kill','Asesinado en Vitry durante su guerra con Chilperico, según se dijo por orden de la reina Fredegunda.','child','Hijo de Clotario I. Rey de Austrasia.','c'],
+['Chilperico I','mer',[['^561-12-01','^584-09-01']],'inh','Parte con sede en Soissons (Neustria); tomó parte de París en 567.','kill','Apuñalado en Chelles; se desconoce quién lo ordenó.','child','Hijo de Clotario I.'],
+['Childeberto II','mer',[['^575-12-01','^595-11-01']],'inh','Sucedió a su padre asesinado con cinco años; heredó Borgoña de Gontrán en 592.','nat','Murió en 595 o 596, quizá envenenado.','neph','Hijo de Sigeberto I. Rey de Austrasia y, desde 592, de Borgoña.','c'],
+['Gundovaldo','mer',[['~584-06-01','~585-06-01']],'force','Afirmaba ser hijo de Clotario I; alzado en el suroeste con dinero bizantino.','kill','Traicionado y muerto en el asedio de Saint-Bertrand-de-Comminges.','unk','Afirmaba ser hijo de Clotario I.','k'],
+['Clotario II','mer',[['^584-09-01','^629-09-01']],'inh','Rey de Neustria siendo bebé, bajo su madre Fredegunda. En 613 tomó los demás reinos, hizo ejecutar a Brunilda y matar a Sigeberto II, y reinó sobre todos los francos.','nat','Murió en el trono.','child','Hijo de Chilperico I. Rey de Neustria y de todos los francos en 613-629.'],
+['Teodeberto II','mer',[['~596-01-01','~612-01-01']],'inh','Recibió Austrasia siendo niño, bajo su abuela Brunilda.','dep','Derrotado por su hermano Teoderico II, enviado a un monasterio y asesinado.','child','Hijo de Childeberto II. Rey de Austrasia.','c'],
+['Teoderico II','mer',[['~596-01-01','~613-01-01']],'inh','Recibió Borgoña; tomó Austrasia a su hermano en 612.','nat','Murió en Metz de disentería.','child','Hijo de Childeberto II. Rey de Borgoña y, desde 612, de Austrasia.','c'],
+['Sigeberto II','mer',[['~613-01-01','~613-06-01']],'inh','Criado de niño por su bisabuela Brunilda.','kill','Capturado y muerto por Clotario II en pocos meses.','child','Hijo de Teoderico II.','c',{du:'unos meses'}],
+['Dagoberto I','mer',[['^623-02-01','^629-09-01',{s:1,c:1,l:'rey en Austrasia bajo su padre'}],['^629-09-01','639-01-19']],'inh','Su padre lo hizo rey de Austrasia en 623; sucedió en Neustria y Borgoña en 629, y en todo el reino franco a la muerte de su hermano Cariberto en 632.','nat','Murió en Saint-Denis, el primer rey enterrado allí. El último merovingio que gobernó además de reinar.','child','Hijo de Clotario II.'],
+['Cariberto II','mer',[['^629-09-01','~632-04-01']],'inh','Su hermano Dagoberto le dio un reino en torno a Toulouse.','nat','Murió en 631 o 632, de muerte natural o asesinado.','child','Hijo de Clotario II. Rey en Aquitania.','c'],
+['Sigeberto III','mer',[['~633-01-01','656-02-01']],'inh','Su padre lo hizo rey de Austrasia de muy niño.','nat','Murió en el trono hacia los 26 años.','child','Hijo de Dagoberto I. Rey de Austrasia.','c'],
+['Clodoveo II','mer',[['639-01-19','^657-10-01']],'inh','Rey de Neustria y Borgoña siendo niño; el poder real estaba en manos de los mayordomos de palacio.','nat','Murió con poco más de veinte años.','child','Hijo de Dagoberto I. Rey de Neustria y Borgoña.'],
+['Childeberto el Adoptado','pip',[['~656-02-01','~662-01-01']],'byp','Hijo del mayordomo Grimoaldo, adoptado por Sigeberto III y sentado en el trono en lugar del propio hijo de Sigeberto, Dagoberto, que fue enviado a Irlanda. La cronología se discute.','exec','Grimoaldo y su hijo fueron derrocados y ejecutados.','none','Hijo adoptivo de Sigeberto III; hijo del mayordomo Grimoaldo.','k'],
+['Clotario III','mer',[['^657-10-01','^673-04-01']],'inh','Sucedió siendo niño, bajo su madre Batilde y el mayordomo Ebroíno.','nat','Murió de repente con poco más de veinte años.','child','Hijo de Clodoveo II.'],
+['Childerico II','mer',[['~662-01-01','^673-04-01',{s:1,c:1,l:'rey en Austrasia'}],['^673-04-01','^675-10-01']],'force','Rey de Austrasia desde 662. En 673 los nobles neustrios se alzaron contra Ebroíno, que había elevado a Teoderico III sin consultarlos, y llamaron a Childerico como rey de todos los francos.','kill','Asesinado junto con su reina mientras cazaba cerca de Chelles.','sib','Hermano de Clotario III.'],
+['Teoderico III','mer',[['^675-10-01','~691-03-01']],'inh','Elevado brevemente en 673 y depuesto en pocos meses; restaurado tras el asesinato de Childerico II. Rey de todos los francos desde 679, pero tras Tertry (687) el poder estuvo en manos de Pipino de Heristal.','nat','Murió en el trono.','sib','Hermano de Childerico II.'],
+['Clodoveo III','mer',[['^675-10-01','~676-06-01']],'force','Un niño presentado por Ebroíno como hijo de Clotario III; a menudo se omite en las listas.','dep','Descartado cuando Ebroíno volvió a Teoderico III.','unk','Presunto hijo de Clotario III.','k'],
+['Dagoberto II','mer',[['^676-05-01','679-12-23']],'inh','Exiliado a Irlanda de niño en 656; llamado de vuelta por los austrasianos.','kill','Asesinado, probablemente por orden del mayordomo Ebroíno.','child','Hijo de Sigeberto III. Rey de Austrasia.','c'],
+['Clodoveo IV','mer',[['~691-03-01','~695-03-01']],'inh','Un niño bajo Pipino de Heristal.','nat','Murió hacia los 14 años.','child','Hijo de Teoderico III.'],
+['Childeberto III','mer',[['~695-03-01','711-04-14']],'inh','Sucedió a su hermano; Pipino de Heristal tenía el poder.','nat','Murió en el trono.','sib','Hermano de Clodoveo IV.'],
+['Dagoberto III','mer',[['711-04-14','~715-12-01']],'inh','Sucedió siendo niño.','nat','Murió hacia los 17 años.','child','Hijo de Childeberto III.'],
+['Chilperico II','mer',[['~715-12-01','721-02-13']],'byp','Sacado de un monasterio por el mayordomo neustrio Ragenfrido en lugar del hijo pequeño de Dagoberto III. Luchó contra Carlos Martel, perdió y fue aceptado por él en 719.','nat','Murió en Noyon.','cous','Primo segundo de Dagoberto III (primo hermano de su padre).'],
+['Clotario IV','mer',[['~717-06-01','~719-01-01']],'force','Puesto como rey en Austrasia por Carlos Martel frente a Chilperico II. Se desconoce su ascendencia.','nat','Murió en el trono; Carlos aceptó entonces a Chilperico.','unk','Ascendencia desconocida.','k'],
+['Teoderico IV','mer',[['721-02-13','~737-04-01']],'inh','Sacado de la abadía de Chelles por Carlos Martel.','nat','Murió en el trono. Carlos Martel dejó el trono vacío.','cous','Primo de Chilperico II (dos generaciones por debajo).'],
+['Childerico III','mer',[['^743-02-01','^751-11-01']],'elec','Instalado tras seis años sin rey por los mayordomos Pipino y Carlomán, hijos de Carlos Martel.','dep','Depuesto por Pipino, tonsurado y enviado a la abadía de Saint-Bertin.','unk','Ascendencia incierta; quizá hijo de Chilperico II o de Teoderico IV.'],
+['Pipino el Breve','car',[['^751-11-01','768-09-24']],'force','Mayordomo de palacio; depuso a Childerico III con la aprobación del papa y fue elegido rey en Soissons. Ungido de nuevo por el papa Esteban II en 754.','nat','Murió en Saint-Denis; el reino se repartió entre sus hijos.','none','Hijo del mayordomo Carlos Martel; no era del linaje real.'],
+['Carlomán I','car',[['768-09-24','771-12-04']],'inh','Recibió la parte en torno a Soissons, junto a su hermano.','nat','Murió de repente; Carlomagno tomó su parte y sus hijos fueron apartados.','child','Hijo de Pipino el Breve.','c'],
+['Carlomagno','car',[['768-09-24','814-01-28']],'inh','Compartió el reino con su hermano hasta 771 y luego reinó solo. Coronado emperador en Roma el 25 de diciembre de 800.','nat','Murió en Aquisgrán.','child','Hijo de Pipino el Breve.'],
+['Luis el Piadoso','car',[['814-01-28','833-10-01'],['834-03-01','840-06-20']],'inh','Único hijo superviviente; su padre lo coronó coemperador en 813.','nat','Depuesto por sus hijos el 1 de octubre de 833 y restaurado el 1 de marzo de 834. Murió cerca de Ingelheim; siguieron tres años de guerra civil.','child','Hijo de Carlomagno.'],
+['Carlos el Calvo','car',[['843-08-10','877-10-06']],'inh','Designado heredero del oeste en 838; confirmado en la Francia Occidental por el Tratado de Verdún tras la guerra civil. Emperador desde 875.','nat','Murió cruzando los Alpes.','child','Hijo de Luis el Piadoso.'],
+['Pipino II de Aquitania','car',[['~845-01-01','~852-01-01']],'inh','Reclamó Aquitania como heredero de su padre Pipino I; Carlos el Calvo tuvo que reconocerlo en 845.','dep','Capturado en 852 y enviado a un monasterio; escapó, pero nunca recuperó su reino.','cous','Sobrino de Carlos el Calvo. Rey rival en Aquitania.','k'],
+['Luis el Germánico','car',[['^858-08-01','^860-06-01']],'force','Rey de la Francia Oriental; invadió el reino de su hermano llamado por nobles rebeldes.','dep','Expulsado, renunció a su pretensión por tratado en 860.','sib','Hermano de Carlos el Calvo. Rival desde la Francia Oriental.','k'],
+['Luis el Tartamudo','car',[['877-10-06','879-04-10']],'inh','Hijo mayor superviviente.','nat','Murió en Compiègne tras un reinado de 18 meses.','child','Hijo de Carlos el Calvo.'],
+['Luis III','car',[['879-04-10','882-08-05']],'inh','Compartió el reino con su hermano y se quedó el norte.','acc','Murió tras chocar a caballo con el dintel de una puerta mientras perseguía a una muchacha, según los cronistas.','child','Hijo de Luis el Tartamudo.'],
+['Carlomán II','car',[['879-04-10','882-08-05',{s:1,c:1,l:'correy en el sur'}],['882-08-05','884-12-06']],'inh','Compartió el reino con su hermano y se quedó el sur; rey único desde 882.','acc','Murió tras un accidente de caza, según se dijo por la lanza de un compañero.','sib','Hermano de Luis III.'],
+['Bosón','bos',[['879-10-15','887-01-11']],'elec','Elegido rey en Provenza por sus obispos y nobles; el primer no carolingio que reclamó una corona en el oeste.','nat','Murió en Provenza; solo dominó el sureste.','none','Cuñado de Carlos el Calvo. Rey rival en Provenza.','k'],
+['Carlos el Gordo','car',[['884-12-12','887-11-11']],'byp','Ya rey de la Francia Oriental y emperador; llamado por los nobles occidentales en lugar del niño Carlos, de cinco años, hijo póstumo de Luis el Tartamudo. El último que gobernó todas las tierras francas.','dep','Depuesto por los nobles de la Francia Oriental en noviembre de 887; murió dos meses después.','cous','Primo de Carlomán II (una generación por encima).'],
+['Odón','rob',[['888-02-29','898-01-03']],'byp','Conde de París y su defensor frente a los vikingos en 885-886; elegido rey por los nobles en lugar del niño Carlos.','nat','Murió en La Fère; en 897 había aceptado que Carlos le sucediera.','none','No era de la línea carolingia. Hijo de Roberto el Fuerte.'],
+['Carlos el Simple','car',[['893-01-28','898-01-03',{s:1,k:1,l:'rey rival de Odón'}],['898-01-03','922-06-29']],'elec','Coronado en Reims en 893 como rival de Odón; le sucedió según su acuerdo de 897. Cedió Normandía a Rollón en 911.','dep','Depuesto por los nobles, que eligieron a Roberto I. Capturado en 923 por Heriberto de Vermandois, murió en prisión en 929.','none','Sin lazo por línea masculina con Odón. Hijo póstumo de Luis el Tartamudo.'],
+['Roberto I','rob',[['922-06-29','923-06-15']],'force','Elegido por los nobles rebeldes cuando Carlos el Simple aún era rey.','kill','Muerto luchando contra Carlos en Soissons, el único rey francés muerto en batalla; su bando ganó.','none','Sin lazo por línea masculina con Carlos el Simple. Hermano de Odón.'],
+['Rodolfo','bos',[['923-06-15','936-01-14']],'byp','Duque de Borgoña; elegido por los nobles cuando el depuesto Carlos el Simple vivía cautivo.','nat','Murió de enfermedad en Auxerre, sin hijos varones.','none','Yerno de Roberto I.'],
+['Luis IV','car',[['936-06-19','954-09-10']],'elec','Llamado del exilio en Inglaterra, de ahí «de Ultramar», por Hugo el Grande y los nobles.','acc','Murió tras una caída del caballo cerca de Reims.','none','Sin lazo con Rodolfo. Hijo de Carlos el Simple.'],
+['Lotario','car',[['954-09-10','986-03-02']],'inh','Hijo mayor; coronado a los 13 años con el apoyo de Hugo el Grande.','nat','Murió en Laon.','child','Hijo de Luis IV.'],
+['Carlos de Baja Lorena','car',[['~978-10-01','~980-07-01'],['987-06-01','~991-03-30']],'force','Proclamado rey por el emperador germánico Otón II en 978. Reclamó de nuevo el trono en 987 como último carolingio, frente a Hugo Capeto.','dep','Entregado a Hugo por el obispo de Laon en 991; murió en prisión.','sib','Hermano de Lotario. Rey rival.','k'],
+['Luis V','car',[['979-06-08','986-03-02',{s:1,c:1,l:'coronado correy'}],['986-03-02','987-05-22']],'inh','Coronado en vida de su padre, en 979.','acc','Murió tras una caída cazando, hacia los 20 años, sin hijos. El último rey carolingio.','child','Hijo de Lotario.'],
+['Hugo Capeto','cap',[['987-06-01','996-10-24']],'byp','Duque de los francos; elegido por los nobles en Senlis frente a Carlos de Baja Lorena, el último carolingio.','nat','Murió en el trono.','none','Sin lazo por línea masculina con Luis V. Nieto de Roberto I y sobrino nieto de Odón.'],
+['Roberto II','cap',[['987-12-25','996-10-24',{s:1,c:1,l:'coronado correy en la Navidad de 987'}],['996-10-24','1031-07-20']],'inh','Coronado en vida de su padre, meses después de la elección de este.','nat','Murió en Melun.','child','Hijo de Hugo Capeto.'],
+['Hugo','cap',[['1017-06-19','1025-09-17']],'inh','Coronado correy en Compiègne hacia los diez años.','acc','Murió, según se dice, tras caerse del caballo, enemistado con su padre.','child','Hijo de Roberto II. Rey asociado.','c'],
+['Enrique I','cap',[['1027-05-14','1031-07-20',{s:1,c:1,l:'coronado correy'}],['1031-07-20','1060-08-04']],'inh','Coronado en Reims en 1027 contra la voluntad de su madre, que prefería a su hermano menor.','nat','Murió en Vitry-aux-Loges.','child','Hijo de Roberto II.'],
+['Felipe I','cap',[['1059-05-23','1060-08-04',{s:1,c:1,l:'coronado correy'}],['1060-08-04','1108-07-29']],'inh','Coronado en Reims a los siete años.','nat','Murió en Melun.','child','Hijo de Enrique I.'],
+['Luis VI','cap',[['1108-07-29','1137-08-01']],'inh','Designado heredero en vida de su padre.','nat','Murió de disentería.','child','Hijo de Felipe I.'],
+['Felipe','cap',[['1129-04-14','1131-10-13']],'inh','Coronado correy en Reims.','acc','Derribado cuando un cerdo se metió entre las patas de su caballo en París.','child','Hijo de Luis VI. Rey asociado.','c'],
+['Luis VII','cap',[['1131-10-25','1137-08-01',{s:1,c:1,l:'coronado correy'}],['1137-08-01','1180-09-18']],'inh','Coronado en Reims doce días después de la muerte de su hermano Felipe.','nat','Murió en París.','child','Hijo de Luis VI.'],
+['Felipe II','cap',[['1179-11-01','1180-09-18',{s:1,c:1,l:'coronado correy'}],['1180-09-18','1223-07-14']],'inh','Coronado en Reims en 1179, el último rey coronado en vida de su padre.','nat','Murió en Mantes.','child','Hijo de Luis VII.'],
+['Luis VIII','cap',[['1223-07-14','1226-11-08']],'inh','El primer Capeto no coronado antes de la muerte de su padre.','nat','Murió de disentería al volver de la cruzada albigense.','child','Hijo de Felipe II.'],
+['Luis IX','cap',[['1226-11-08','1270-08-25']],'inh','Rey a los doce años, bajo su madre Blanca de Castilla.','nat','Murió de enfermedad en Túnez, en cruzada. Canonizado en 1297.','child','Hijo de Luis VIII.'],
+['Felipe III','cap',[['1270-08-25','1285-10-05']],'inh','Proclamado en el campamento de Túnez.','nat','Murió de fiebre en Perpiñán, tras la fracasada cruzada contra Aragón.','child','Hijo de Luis IX.'],
+['Felipe IV','cap',[['1285-10-05','1314-11-29']],'inh','Hijo mayor superviviente.','nat','Murió en Fontainebleau tras un ataque sufrido cazando.','child','Hijo de Felipe III.'],
+['Luis X','cap',[['1314-11-29','1316-06-05']],'inh','Hijo mayor.','nat','Murió de repente, quizá de un enfriamiento tras un partido de pelota; dejó una hija, Juana, y una reina embarazada.','child','Hijo de Felipe IV.'],
+['Juan I','cap',[['1316-11-15','1316-11-19']],'inh','Rey desde su nacimiento.','nat','Murió a los cinco días.','child','Hijo póstumo de Luis X.'],
+['Felipe V','cap',[['1316-11-20','1322-01-03']],'byp','Regente desde junio; tomó la corona en lugar de su sobrina Juana, hija de Luis X. Una asamblea lo respaldó en febrero de 1317: la primera exclusión de una mujer.','nat','Murió en Longchamp, dejando solo hijas.','uncle','Tío de Juan I.'],
+['Carlos IV','cap',[['1322-01-03','1328-02-01']],'byp','Tomó la corona en lugar de las hijas de Felipe V por el precedente de 1316.','nat','Murió dejando una reina embarazada, que dio a luz una niña. Fin de la línea directa de los Capetos.','sib','Hermano de Felipe V.'],
+['Felipe VI','val',[['1328-04-01','1350-08-22']],'byp','Regente; elegido por los barones frente a Eduardo III de Inglaterra, sobrino de Carlos IV por su hermana Isabel, con el argumento de que un derecho no podía transmitirse por una mujer. Más tarde se llamó ley sálica.','nat','Murió en Nogent-le-Roi.','cous','Primo hermano de Carlos IV.'],
+['Juan II','val',[['1350-08-22','1364-04-08']],'inh','Hijo mayor.','nat','Capturado en Poitiers (1356); liberado, volvió al cautiverio en Londres cuando un rehén huyó, y murió allí.','child','Hijo de Felipe VI.'],
+['Carlos V','val',[['1364-04-08','1380-09-16']],'inh','Hijo mayor; regente durante el cautiverio de su padre.','nat','Murió en Nogent-sur-Marne.','child','Hijo de Juan II.'],
+['Carlos VI','val',[['1380-09-16','1422-10-21']],'inh','Rey a los once años, bajo sus tíos.','nat','Murió en París tras treinta años de locura recurrente.','child','Hijo de Carlos V.'],
+['Enrique VI de Inglaterra','lan',[['1422-10-21','1453-10-19']],'elec','Heredero de Francia según el Tratado de Troyes (1420), que desheredó al delfín; coronado en Notre-Dame en 1431.','dep','Expulsado de Francia paso a paso; la guerra de los Cien Años terminó en 1453 con solo Calais en manos inglesas.','grand','Nieto de Carlos VI, por su madre Catalina de Valois.','k'],
+['Carlos VII','val',[['1422-10-21','1461-07-22']],'inh','Desheredado por el Tratado de Troyes, pero dominaba el sur; coronado en Reims en 1429 después de que Juana de Arco liberara Orleans.','nat','Murió en Mehun-sur-Yèvre.','child','Hijo de Carlos VI.'],
+['Luis XI','val',[['1461-07-22','1483-08-30']],'inh','Hijo mayor, largo tiempo en rebeldía contra su padre.','nat','Murió en Plessis-lès-Tours.','child','Hijo de Carlos VII.'],
+['Carlos VIII','val',[['1483-08-30','1498-04-07']],'inh','Rey a los trece años, bajo su hermana Ana de Beaujeu.','acc','Se golpeó la cabeza con el dintel de una puerta en Amboise y murió horas después, sin hijos supervivientes.','child','Hijo de Luis XI.'],
+['Luis XII','valo',[['1498-04-07','1515-01-01']],'inh','Duque de Orleans, el heredero más cercano por línea masculina.','nat','Murió en París, dejando solo hijas.','cous','Primo de Carlos VIII (en segundo grado, una generación por encima) y su cuñado.'],
+['Francisco I','vala',[['1515-01-01','1547-03-31']],'inh','Conde de Angulema, el heredero más cercano por línea masculina; casado con Claudia, hija de Luis XII.','nat','Murió en Rambouillet.','cous','Primo (una generación por debajo) y yerno de Luis XII.'],
+['Enrique II','vala',[['1547-03-31','1559-07-10']],'inh','Heredero desde la muerte de su hermano mayor en 1536.','acc','Una astilla de lanza le atravesó el ojo en un torneo.','child','Hijo de Francisco I.'],
+['Francisco II','vala',[['1559-07-10','1560-12-05']],'inh','Hijo mayor, de quince años; gobernaban los Guisa.','nat','Murió de una infección de oído, a los dieciséis años.','child','Hijo de Enrique II.'],
+['Carlos IX','vala',[['1560-12-05','1574-05-30']],'inh','Rey a los diez años, bajo su madre Catalina de Médici.','nat','Murió de tuberculosis.','sib','Hermano de Francisco II.'],
+['Enrique III','vala',[['1574-05-30','1589-08-02']],'inh','Ya elegido rey de Polonia; dejó Polonia para tomar la corona francesa.','kill','Apuñalado por el fraile Jacques Clément en Saint-Cloud. El último Valois.','sib','Hermano de Carlos IX.'],
+['«Carlos X» de la Liga','bour',[['1589-08-02','1590-05-09']],'elec','El cardenal de Borbón, proclamado rey por la Liga Católica frente al protestante Enrique de Navarra, aunque era prisionero de Enrique.','nat','Murió en cautiverio.','cous','Tío de Enrique IV. Rey rival.','k'],
+['Enrique IV','bour',[['1589-08-02','1610-05-14']],'inh','Heredero según la regla de varonía como jefe de los Borbones, pero protestante; ganó el reino por la guerra y convirtiéndose al catolicismo en 1593.','kill','Apuñalado por François Ravaillac en París.','cous','Cuñado y primo segundo de Enrique III; por línea masculina, pariente en noveno grado a través de Luis IX.'],
+['Luis XIII','bour',[['1610-05-14','1643-05-14']],'inh','Rey a los ocho años, bajo su madre María de Médici.','nat','Murió en Saint-Germain-en-Laye.','child','Hijo de Enrique IV.'],
+['Luis XIV','bour',[['1643-05-14','1715-09-01']],'inh','Rey a los cuatro años, bajo su madre Ana de Austria y Mazarino.','nat','Murió en Versalles tras 72 años en el trono.','child','Hijo de Luis XIII.'],
+['Luis XV','bour',[['1715-09-01','1774-05-10']],'inh','Rey a los cinco años; su abuelo y su padre habían muerto en 1711 y 1712.','nat','Murió de viruela en Versalles.','grand','Bisnieto de Luis XIV.'],
+['Luis XVI','bour',[['1774-05-10','1792-09-21']],'inh','Su padre, el delfín Luis, había muerto en 1765.','dep','Suspendido el 10 de agosto de 1792 y depuesto cuando la Convención abolió la monarquía; guillotinado el 21 de enero de 1793.','grand','Nieto de Luis XV.'],
+['Luis XVII','bour',[['1793-01-21','1795-06-08']],'inh','Rey para los realistas tras la ejecución de su padre.','nat','Murió prisionero en el Temple, a los diez años.','child','Hijo de Luis XVI.','k'],
+['Napoleón I','bon',[['1804-05-18','1814-04-02'],['1815-03-20','1815-06-22']],'elec','Primer cónsul desde el golpe de 1799; proclamado emperador de los franceses por el Senado, confirmado por plebiscito, coronado el 2 de diciembre de 1804.','abd','Declarado depuesto por el Senado en abril de 1814, abdicó; volvió de Elba para los Cien Días y abdicó de nuevo tras Waterloo.','none','Sin lazo con Luis XVI.'],
+['Napoleón II','bon',[['1814-04-04','1814-04-06'],['1815-06-22','1815-07-07']],'inh','Designado en las abdicaciones de su padre, en 1814 y de nuevo en 1815.','dep','Nunca reconocido por los aliados; volvieron los Borbones.','child','Hijo de Napoleón I.','k',{du:'unos 17 días'}],
+['Luis XVIII','bour',[['1814-05-03','1815-03-20'],['1815-07-08','1824-09-16']],'elec','Rey en el exilio desde 1795 para los realistas; llamado por el Senado bajo los aliados en 1814. Huyó al regreso de Napoleón y volvió tras Waterloo.','nat','Murió en las Tullerías, el último monarca francés muerto en el trono.','none','Sin lazo con Napoleón. Hermano de Luis XVI.'],
+['Carlos X','bour',[['1824-09-16','1830-08-02']],'inh','Hermano y heredero; coronado en Reims en 1825, la última coronación allí.','abd','Abdicó en la Revolución de Julio en favor de su nieto.','sib','Hermano de Luis XVIII.'],
+['Luis XIX','bour',[['1830-08-02','1830-08-02']],'inh','Rey para los legitimistas durante los minutos entre la abdicación de su padre y la suya.','abd','Firmó su propia abdicación el mismo día.','child','Hijo de Carlos X.','k',{du:'unos 20 minutos'}],
+['Enrique V','bour',[['1830-08-02','1830-08-09']],'inh','Designado por la abdicación de su abuelo, a los nueve años.','dep','Apartado cuando la Cámara de Diputados eligió a Luis Felipe.','grand','Nieto de Carlos X.','k'],
+['Luis Felipe I','orl',[['1830-08-09','1848-02-24']],'elec','Duque de Orleans; hecho rey de los franceses por las Cámaras tras la Revolución de Julio, en lugar del nieto de Carlos X.','abd','Abdicó en la Revolución de Febrero y huyó a Inglaterra.','cous','Primo en quinto grado de Carlos X por línea masculina; ambos descienden de Luis XIII.'],
+['Nieto de Luis Felipe','orl',[['1848-02-24','1848-02-26']],'inh','Felipe, conde de París, designado por la abdicación de su abuelo.','dep','La Cámara proclamó en su lugar la Segunda República.','grand','Nieto de Luis Felipe I.','k']
+].map(r=>{const f=r[9]||'',o=r[10]||{};const all=f.includes('k')||f.includes('c');return {n:r[0],h:r[1],s:r[2].map(([a,b,x])=>({a,b,x:Object.assign(all?{s:1,k:f.includes('k')?1:0,c:f.includes('c')?1:0}:{},x||{})})),a:r[3],an:r[4],e:r[5],en:r[6],r:r[7],rn:r[8],k:f.includes('k'),co:f.includes('c'),side:all,du:o.du}});
+R.neph='Sobrino';
+
+const GAP=[['~737-04-01','^743-02-01','Interregno','sin rey; Carlos Martel y luego sus hijos gobiernan como mayordomos'],['840-06-20','843-08-10','Guerra civil','los hijos de Luis el Piadoso luchan hasta el Tratado de Verdún'],['1792-09-21','1804-05-18','Primera República','sin monarca: Convención, Directorio, Consulado']];
+
+const EV=[
+['486','Soissons','Clodoveo derrota a Siagrio'],
+['507','Vouillé','los visigodos, expulsados de Aquitania'],
+['511','Primera partición','el reino se reparte entre cuatro hijos'],
+['613','Ejecución de Brunilda','Clotario II reunifica a los francos'],
+['687','Tertry','gobiernan los mayordomos de Pipino de Heristal'],
+['732','Poitiers','Carlos Martel detiene a un ejército omeya'],
+['751','Deposición de Childerico III','Pipino, rey con el respaldo del papa'],
+['800','Carlomagno, emperador','coronado en Roma'],
+['843','Tratado de Verdún','la Francia Occidental, núcleo de Francia'],
+['885','Asedio de París','el conde Odón resiste a los vikingos'],
+['911','Saint-Clair-sur-Epte','Normandía, cedida a Rollón'],
+['987','Senlis','los nobles eligen a Hugo Capeto'],
+['1214','Bouvines','Felipe II vence a los aliados de Juan'],
+['1317','Asamblea de 1317','las mujeres, excluidas de la corona'],
+['1328','Sucesión Valois','Eduardo III, apartado'],
+['1337','Guerra de los Cien Años','Eduardo III reclama Francia'],
+['1420','Tratado de Troyes','el delfín, desheredado'],
+['1429','Reims','Carlos VII coronado tras Orleans'],
+['1453','Castillon','los ingleses, expulsados'],
+['1572','Noche de San Bartolomé','matanza de protestantes'],
+['1589','Asesinato de Enrique III','la corona salta a los Borbones'],
+['1598','Edicto de Nantes','tolerancia para los protestantes'],
+['1648','La Fronda','nobles y tribunales contra la corona'],
+['1685','Edicto de Fontainebleau','revocación del de Nantes'],
+['1789','Revolución','Estados Generales, la Bastilla'],
+['1792','Abolición de la monarquía','Primera República'],
+['1804','Primer Imperio','Napoleón, emperador'],
+['1815','Waterloo','segunda caída de Napoleón'],
+['1830','Revolución de Julio','fuera los Borbones, entran los Orleans'],
+['1848','Revolución de Febrero','Segunda República']
+];
+
+const PX=7,TOP=14;
+const cum=[0,31,59,90,120,151,181,212,243,273,304,334];
+const cl=d=>d.replace(/^[~^]/,'');
+const fy=d=>{const[y,m,dd]=cl(d).split('-').map(Number);return y+(cum[m-1]+dd-1)/365.25};
+const Y0=480,Y1=1849;
+const Y=y=>TOP+(y-Y0)*PX;
+const utc=d=>{const[y,m,dd]=cl(d).split('-').map(Number);const t=new Date(0);t.setUTCFullYear(y,m-1,dd);t.setUTCHours(0,0,0,0);return t.getTime()};
+const isMain=s=>!s.x.s;
+const reignSpans=m=>m.side?m.s:m.s.filter(isMain);
+const days=m=>reignSpans(m).reduce((t,s)=>t+(utc(s.b)-utc(s.a))/864e5,0);
+const appx=m=>reignSpans(m).some(s=>/^[~^]/.test(s.a)||/^[~^]/.test(s.b));
+const fmt=d=>{const y=Math.floor(d/365.2425),mo=Math.floor((d-y*365.2425)/30.44);if(!y&&!mo)return Math.round(d)+(Math.round(d)==1?' día':' días');return[y?y+(y==1?' año':' años'):'',mo?mo+(mo==1?' mes':' meses'):''].filter(Boolean).join(' ')};
+const dur=m=>m.du||((appx(m)?'unos ':'')+fmt(days(m)));
+const MN=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const fd=d=>{const[y,m,dd]=cl(d).split('-').map(Number);return d[0]=='~'?'c. '+y:d[0]=='^'?MN[m-1]+' de '+y:dd+' de '+MN[m-1]+' de '+y};
+const y4=d=>(d[0]=='~'?'c. ':'')+String(+cl(d).split('-')[0]);
+const yr=s=>{const a=y4(s.a),b=y4(s.b);return a==b?a:a+'–'+b.replace(/^c\. /,(a.startsWith('c.')?'':'c. '))};
+const st={a:'all',e:'all',sel:-1};
+const ok=m=>(st.a=='all'||m.a==st.a)&&(st.e=='all'||m.e==st.e);
+const tag=m=>m.k?' · disputado':m.co?' · correy':'';
+
+/* succession set */
+const core=M.filter(m=>!m.side).map(m=>({m,t:fy(m.s.find(isMain).a)})).sort((a,b)=>a.t-b.t).map(o=>o.m),succ=core.slice(1);
+const nChild=succ.filter(m=>m.r=='child').length;
+const CAP=['cap','val','valo','vala','bour','orl'];
+const jumps=succ.map((m,i)=>[core[i],m]).filter(([p,m])=>p.h!=m.h);
+const capJ=jumps.filter(([p,m])=>CAP.includes(p.h)&&CAP.includes(m.h));
+const words=n=>({2:'dos',3:'tres',4:'cuatro',5:'cinco',6:'seis',7:'siete',8:'ocho',9:'nueve',10:'diez',11:'once',12:'doce',13:'trece',14:'catorce',15:'quince'}[n]||n);
+const cap1=s=>s[0].toUpperCase()+s.slice(1);
+const jy=([p,m])=>`${H[m.h][0].replace(/ \(.*/,"")} ${y4(m.s.find(isMain).a)}`;
+document.getElementById('find').textContent=`La corona pasó de padre a hijo en ${nChild} de ${succ.length} sucesiones de Clodoveo a Luis Felipe. ${cap1(words(jumps.length))} veces saltó a otra casa o rama, y ${words(capJ.length)} de esos saltos se quedaron dentro de la línea masculina de los Capetos: ${capJ.map(jy).join(', ')}.`;
+document.getElementById('succ-n').textContent=`En las ${succ.length} sucesiones de la columna principal, de ${succ[0].n} a ${succ[succ.length-1].n}; sin contar reyes de las particiones, correyes ni rivales.`;
+
+/* overview strip */
+const ov=document.getElementById('ov');
+const segs=core.flatMap(m=>m.s.filter(isMain).map(s=>[s.a,s.b,m.h])).concat(GAP.map(g=>[g[0],g[1],''])).sort((a,b)=>fy(a[0])-fy(b[0]));
+let cur=Y0,ovh='';
+segs.forEach(([a,b,h])=>{const fa=fy(a),fb=fy(b);if(fa>cur)ovh+=`<i style="width:${(fa-cur)/(Y1-Y0)*100}%;background:transparent"></i>`;if(fb>cur){ovh+=`<i style="width:${(fb-Math.max(fa,cur))/(Y1-Y0)*100}%;background:${h?H[h][1]:'transparent'}"></i>`;cur=fb}});
+ov.innerHTML=ovh;
+document.getElementById('ovx').innerHTML=[[481,'481'],[750,'750'],[1000,'1000'],[1250,'1250'],[1500,'1500'],[1750,'1750'],[1848,'1848']].map(([y,l])=>`<span style="left:${(y-Y0)/(Y1-Y0)*100}%">${l}</span>`).join('');
+ov.addEventListener('click',ev=>{const r=ov.getBoundingClientRect();const y=Y0+(ev.clientX-r.left)/r.width*(Y1-Y0);const rv=document.getElementById('river');window.scrollTo({top:rv.getBoundingClientRect().top+scrollY+Y(y)-80,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+
+document.getElementById('keys').innerHTML=Object.values(H).map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')+'<span><i style="background:repeating-linear-gradient(45deg,#999 0 3px,transparent 3px 6px)"></i>Disputado</span>';
+
+/* river */
+const river=document.getElementById('river');
+const H1=Y(Y1)+60;let H2=H1;
+river.style.height=H1+'px';
+let html='<svg id="lines"></svg>';
+for(let y=490;y<Y1;y+=10){if(y%100)html+=`<div class="ck" style="top:${Y(y)}px">${y%50?'':y}</div>`}
+for(let y=500;y<Y1;y+=100)html+=`<div class="ck c" style="top:${Y(y)}px">${y}</div>`;
+html+=EV.map(([y,t,d],i)=>`<div class="ev" data-e="${i}" style="top:${Y(+y)}px"><b>${y} ${t}</b><br>${d}</div>`).join('');
+// side lanes
+const sides=[];M.forEach((m,i)=>m.s.forEach((s,j)=>{if(s.x.s)sides.push({i,j,a:fy(s.a),b:Math.max(fy(s.b),fy(s.a)+.5)})}));
+sides.sort((p,q)=>p.a-q.a);const laneEnd=[];
+sides.forEach(o=>{let l=laneEnd.findIndex(e=>e<=o.a+1e-6);if(l<0){l=laneEnd.length;laneEnd.push(0)}laneEnd[l]=o.b;M[o.i].s[o.j].ln=l});
+const items=[];
+M.forEach((m,i)=>m.s.forEach((s,j)=>{const top=Y(fy(s.a)),h=Math.max(3,Y(fy(s.b))-top);
+ html+=`<button class="blk${s.x.s?' side':''}${s.x.k?' k':''}" data-i="${i}" style="top:${top}px;height:${h}px;background-color:${H[m.h][1]}${s.x.s?';--ln:'+s.ln:''}" aria-label="${m.n}, ${yr(s)}${s.x.l?', '+s.x.l:''}"></button>`;
+ const firstMain=m.side?0:m.s.findIndex(isMain);
+ if(s.x.s&&!m.side)items.push({i,j,top,h,side:1,ln:s.ln,sub:`${yr(s)} · ${s.x.l}`});
+ else if(j==firstMain||(!s.x.s&&j>firstMain)){
+  const sub=j>firstMain?`${m.n=='Luis el Piadoso'?'Restaurado':'De vuelta en el trono'} ${yr(s)}`:m.side?`${m.s.map(yr).join(', ')}${tag(m)}`:`${m.s.filter(isMain).map(yr).join(', ')} · ${dur(m)}<br>${m.rn.replace(/\.$/,'')}`;
+  items.push({i,j,top,h,side:m.side?1:0,ln:m.side?s.ln:0,sub});
+ }else if(m.side&&j>0)items.push({i,j,top,h,side:1,ln:s.ln,sub:`de nuevo ${yr(s)}`});
+}));
+GAP.forEach(([a,b,t,d])=>{const g0=Y(fy(a)),g1=Y(fy(b));html+=`<div class="blk int" style="top:${g0}px;height:${g1-g0}px"></div>`;items.push({int:1,top:g0,h:g1-g0,t,d:`${y4(a)}–${y4(b)} · ${d}`})});
+items.sort((a,b)=>a.top-b.top||(a.side?1:0)-(b.side?1:0));
+html+=items.map((o,n)=>{if(o.int)return `<div class="lb int" data-n="${n}"><b>${o.t}</b><small>${o.d}</small></div>`;
+ const m=M[o.i];
+ return `<button class="lb${m.k||m.s[o.j].x.k?' k':''}${o.side?' sd':''}" data-i="${o.i}" data-n="${n}"><b>${m.n}</b><small>${o.sub}</small></button>`}).join('');
+river.innerHTML=html;
+const lbs=[...river.querySelectorAll('.lb')];
+const evs=[...river.querySelectorAll('.ev')];
+const svg=document.getElementById('lines');
+
+function layout(){
+ let last=-1e9;
+ lbs.forEach(l=>{const o=items[l.dataset.n];const want=o.top-3;const y=Math.max(want,last+3);l.style.top=y+'px';last=y+l.offsetHeight});
+ river.style.height=Math.max(H1,last+20)+'px';
+ let le=-1e9;
+ evs.forEach(e=>{const base=Y(+EV[e.dataset.e][0])-3;const y=Math.max(base,le+6);e.style.top=y+'px';le=y+e.offsetHeight});
+ const W=river.clientWidth;svg.setAttribute('width',W);svg.setAttribute('height',H1);svg.setAttribute('viewBox',`0 0 ${W} ${H1}`);
+ const lx=lbs[0]?lbs[0].offsetLeft:0;
+ const blkL=river.querySelector('.blk:not(.side)').offsetLeft;
+ svg.innerHTML=lbs.map(l=>{const o=items[l.dataset.n];const x1=o.side?blkL+44+o.ln*16+14:blkL+40;const y1=o.top+Math.min(o.h/2,8);const y2=l.offsetTop+12;return `<path d="M${x1} ${y1} L${lx-6} ${y2} L${lx} ${y2}" fill="none" stroke="var(--mute)" stroke-width="1" opacity=".55"/>`}).join('')+
+ evs.map(e=>{const y=Y(+EV[e.dataset.e][0]);const ye=e.offsetTop+10;const x0=e.offsetLeft+e.offsetWidth+3;return e.offsetWidth?`<path d="M${x0} ${ye} L${blkL-8} ${y}" fill="none" stroke="var(--gold)" stroke-width="1.5"/><circle cx="${blkL-8}" cy="${y}" r="3" fill="var(--gold)"/>`:''}).join('');
+}
+const ro=new ResizeObserver(()=>layout());ro.observe(river);
+(document.fonts?document.fonts.ready:Promise.resolve()).then(layout);
+
+/* filters */
+const mkChips=(id,obj,key)=>{const el=document.getElementById(id);el.insertAdjacentHTML('beforeend',[['all','Todos'],...Object.entries(obj)].map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k=='all'}">${l}</button>`).join(''));el.addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;st[key]=b.dataset.k;el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==b));paint()})};
+mkChips('f-acc',A,'a');mkChips('f-end',E,'e');
+function paint(){river.querySelectorAll('[data-i]').forEach(b=>{const i=+b.dataset.i;b.classList.toggle('dim',!ok(M[i]));b.classList.toggle('sel',i==st.sel)})}
+
+/* panel */
+const panel=document.getElementById('panel');
+function show(i,open){
+ st.sel=i;const m=M[i];
+ document.getElementById('p-n').textContent=m.n;
+ const main=reignSpans(m).map(s=>fd(s.a)+(s.b==s.a?'':' al '+fd(s.b))).join(';<br>');
+ const extra=m.side?'':m.s.filter(s=>s.x.s).map(s=>`<br><small>Antes, ${s.x.l}: del ${fd(s.a)} al ${fd(s.b)}</small>`).join('');
+ document.getElementById('p-m').innerHTML=`<i class="sw" style="background:${H[m.h][1]}"></i>${m.h=='lan'?'':'Dinastía: '}${H[m.h][0]}${tag(m)}<br>`+main+`<br><b>${dur(m)}</b> en el trono`+extra;
+ document.getElementById('p-r').textContent=m.rn;
+ document.getElementById('p-a').innerHTML=`<span class="tag">${A[m.a]}</span>`+m.an;
+ document.getElementById('p-e').innerHTML=`<span class="tag">${E[m.e]}</span>`+m.en;
+ if(open)panel.classList.add('on');
+ paint();
+}
+river.addEventListener('click',ev=>{const b=ev.target.closest('[data-i]');if(b)show(+b.dataset.i,true)});
+document.getElementById('x').addEventListener('click',()=>panel.classList.remove('on'));
+const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+document.getElementById('q').addEventListener('keydown',ev=>{if(ev.key!='Enter')return;const q=fold(ev.target.value.trim());if(!q)return;let i=M.findIndex(m=>fold(m.n)==q);if(i<0)i=M.findIndex(m=>fold(m.n).includes(q));if(i<0)return;show(i,true);const l=river.querySelector(`.lb[data-i="${i}"]`);l.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});l.focus({preventScroll:true})});
+
+/* stats */
+const bars=(obj,key,hi,set)=>{const c=Object.keys(obj).map(k=>[k,set.filter(m=>m[key]==k).length]).filter(x=>x[1]);const mx=Math.max(...c.map(x=>x[1]));return c.map(([k,n])=>`<div class="br"><span>${obj[k]}</span><i class="${hi.includes(k)?'hi':''}" style="width:${n/mx*100}%"></i><em>${n}</em></div>`).join('')};
+document.getElementById('b-rel').innerHTML=bars(R,'r',['sib','neph','uncle','cous','none','unk'],succ);
+document.getElementById('b-acc').innerHTML=bars(A,'a',['byp','force','elec'],core);
+document.getElementById('b-end').innerHTML=bars(E,'e',['kill','exec','dep','abd'],core);
+document.getElementById('s1').textContent=nChild+' de '+succ.length;
+document.getElementById('s1t').textContent='sucesiones pasaron de padre a hijo.';
+const notInh=core.filter(m=>m.a!='inh').length,lost=core.filter(m=>['kill','exec','dep','abd'].includes(m.e)).length;
+document.getElementById('s2').textContent=notInh+' de '+core.length;
+document.getElementById('s2t').textContent=`reyes tomaron la corona por la fuerza, saltándose a un heredero más cercano o por elección o tratado. La casa cambió ${words(jumps.length)} veces: ${jumps.map(jy).join(', ')}.`;
+document.getElementById('s3').textContent=lost+' de '+core.length;
+document.getElementById('s3t').textContent='perdieron la corona, o la vida, por deposición, abdicación o muerte violenta.';
+document.getElementById('evl').innerHTML=EV.map(([y,t,d])=>`<li><b>${y}</b> ${t}: ${d}</li>`).join('');
+
+if(matchMedia('(min-width:1000px)').matches)show(M.findIndex(m=>m.n=='Hugo Capeto'),false);
+}
+</script>
+</body>
+</html>
